@@ -20,6 +20,7 @@
 - [교통비노트 - K패스 모두의카드 환급 계산](https://jdjhaha4.github.io/transitnote/): 대중교통을 탈 때 한 번 눌러 기록하면 K-패스 환급 세 방식(기본형·일반형·플러스형) 중 얼마 받을지 바로 계산해 주는 교통비 환급 계산기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.transit_note)
 - [청년미래적금노트 - 만기 수령액 계산](https://jdjhaha4.github.io/youthsavingsnote/): 청년미래적금에 매달 넣은 돈을 기록하면 정부기여금·이자·만기 수령액을 계산 과정까지 보여 주고, 우대형 여부와 중도해지 손익까지 알려 주는 적금 노트 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.youth_savings_note)
 - [예적금노트 - 예금 적금 이자 계산기](https://jdjhaha4.github.io/depositnote/): 예금·적금 이자를 세전·세후로 계산하고, 여러 은행 예적금 통장의 만기일과 만기 수령액을 한 화면에서 챙겨 주는 이자 계산기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.deposit_note)
+- [금노트 - 금시세 금값 계산기](https://jdjhaha4.github.io/goldnote/): 오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.gold_note)
 
 ## 게임
 
@@ -27,6 +28,7 @@
 - [묵검전 - 붓으로 그리는 무협 RPG](https://jdjhaha4.github.io/mukgeomjeon/): 손가락으로 그린 획이 무공이 된다. 스무 가지 비급을 모아 천마를 막아라! (Google Play: https://play.google.com/store/apps/details?id=com.muhyeop.mukgeomjeon)
 - [천운강호 - 무협 로그라이크 디펜스](https://jdjhaha4.github.io/cheonungangho/): 3×3 기연반을 굴려 문파 제자를 모으고, 전수로 키워 마교의 습격에서 산문을 지키는 무협 디펜스 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.cheonun_gangho)
 - [장문인은 빚이 많다 - 무협 문파 전략](https://jdjhaha4.github.io/jangmunin/): 멸문한 문파를 물려받았더니 빚이 5,000냥! 제자를 모으고 진을 펼쳐 문파를 다시 일으키는 무협 실시간 전략 (Google Play: https://play.google.com/store/apps/details?id=com.muhyeop.jangmunin)
+- [요괴봉인록 - 부적 퍼즐 RPG](https://jdjhaha4.github.io/yogoebonginrok/): 부적을 맞춰 요괴를 쓰러뜨리고, 봉인한 요괴를 식신으로! 한국 설화 속 요괴 23종과 함께하는 매치3 퍼즐 RPG (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.yogoebonginrok)
 
 ## 문의
 

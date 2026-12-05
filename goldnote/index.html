@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금노트 - 금시세 금값 계산기 | 안드로이드 앱</title>
+<meta name="description" content="오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 집에 있는 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기">
+<meta name="keywords" content="금시세, 금값, 오늘 금시세, 금 한돈 가격, 금값 계산기, 돌반지 시세, 18K 금값, 14K 금값, 골드바 시세, 금 팔때 가격">
+<meta name="author" content="jjdev">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://jdjhaha4.github.io/goldnote/">
+<link rel="icon" href="/icons/goldnote.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="jjdev 앱 소개">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="금노트 - 금시세 금값 계산기 | 안드로이드 앱">
+<meta property="og:description" content="오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 집에 있는 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기">
+<meta property="og:url" content="https://jdjhaha4.github.io/goldnote/">
+<meta property="og:image" content="https://jdjhaha4.github.io/images/goldnote-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="금노트 - 금시세 금값 계산기 | 안드로이드 앱">
+<meta name="twitter:description" content="오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 집에 있는 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기">
+<meta name="twitter:image" content="https://jdjhaha4.github.io/images/goldnote-feature.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "금노트 - 금시세 금값 계산기",
+   "alternateName": "금노트",
+   "description": "오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 집에 있는 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기",
+   "url": "https://jdjhaha4.github.io/goldnote/",
+   "sameAs": "https://play.google.com/store/apps/details?id=com.jjdev.gold_note",
+   "operatingSystem": "Android",
+   "applicationCategory": "FinanceApplication",
+   "image": "https://jdjhaha4.github.io/icons/goldnote.png",
+   "screenshot": "https://jdjhaha4.github.io/images/goldnote-feature.jpg",
+   "contentRating": "전체이용가",
+   "inLanguage": "ko",
+   "author": {
+    "@type": "Person",
+    "name": "JI DONG JIN",
+    "alternateName": "jjdev",
+    "url": "https://jdjhaha4.github.io/",
+    "email": "mailto:jdjhaha1@gmail.com"
+   },
+   "installUrl": "https://play.google.com/store/apps/details?id=com.jjdev.gold_note",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "앱의 금 시세는 실시간인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 공공데이터포털에 공개되는 KRX 금시장 종가를 쓰기 때문에 영업일마다 하루 늦게(다음 영업일 오후) 반영됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "팔 때 가격이 금은방에서 받는 금액과 같나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "일반적인 매입 공제율과 부가세로 계산한 추정치입니다. 실제 가격은 매장과 상품(공임, 감정 등)에 따라 다릅니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "18K, 14K도 계산되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 순금 24K와 18K·14K를 돈·g 단위로 계산하고, 계산 과정을 단계별로 보여 줍니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "회원가입이 필요한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 로그인이나 회원가입 없이 바로 쓸 수 있습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "입력한 보유 금 정보가 서버로 전송되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 보관함과 목표가 기록은 휴대폰 안에만 저장됩니다."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "jjdev 앱 소개",
+     "item": "https://jdjhaha4.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "금노트",
+     "item": "https://jdjhaha4.github.io/goldnote/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  :root { --bg:#f6f8f9; --card:#ffffff; --fg:#1d2327; --muted:#5f6b72; --line:#dfe5e8;
+          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --goldnote:#a87a00; --yogoe:#7b3fb3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111415; --card:#1a1f21; --fg:#e4e9eb; --muted:#9aa7ad; --line:#2a3134;
+            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --goldnote:#e6bd4f; --yogoe:#c59af0; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
+         font-family:-apple-system, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:48px 16px 64px; }
+  header h1 { margin:0; font-size:1.8rem; line-height:1.3; }
+  header p { margin:6px 0 0; color:var(--muted); }
+  h2.section { margin:40px 0 0; font-size:1.05rem; color:var(--muted); font-weight:600; }
+  .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:20px; margin-top:16px; }
+  .app { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+         border-top:4px solid var(--accent); display:flex; flex-direction:column; }
+  .head { display:flex; gap:14px; align-items:center; }
+  .head img { width:56px; height:56px; border-radius:14px; flex:none; border:1px solid var(--line); }
+  .app h3 { margin:0; font-size:1.25rem; line-height:1.3; }
+  .app h3 a { color:inherit; text-decoration:none; }
+  .cat { font-size:.82rem; color:var(--muted); }
+  .tagline { margin:14px 0 12px; color:var(--accent); font-weight:600; }
+  .app ul { margin:0 0 16px; padding-left:1.1em; }
+  .app li { margin:2px 0; }
+  .note { margin:0 0 20px; font-size:.88rem; color:var(--muted); }
+  .links { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { text-decoration:none; padding:8px 14px; border-radius:10px; font-size:.92rem;
+             border:1px solid var(--line); color:var(--fg); }
+  .links a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  nav.crumb { font-size:.9rem; color:var(--muted); margin-bottom:20px; }
+  nav.crumb a { color:inherit; }
+  .hero { display:flex; gap:18px; align-items:center; }
+  .hero img { width:88px; height:88px; border-radius:20px; border:1px solid var(--line); flex:none; }
+  .feature { width:100%; height:auto; border-radius:16px; border:1px solid var(--line); margin:24px 0 8px; display:block; }
+  article.detail { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--accent);
+                   border-radius:16px; padding:8px 24px 24px; margin-top:24px; }
+  article.detail h2 { font-size:1.15rem; margin:28px 0 8px; color:var(--accent); }
+  article.detail ul { margin:0; padding-left:1.1em; }
+  dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 16px; margin:0; }
+  dl.facts dt { color:var(--muted); }
+  dl.facts dd { margin:0; }
+  .faq h3 { font-size:1rem; margin:20px 0 4px; }
+  .faq p { margin:0; }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<main style="--accent:var(--goldnote)">
+  <nav class="crumb"><a href="/">jjdev 앱 소개</a> › 금노트</nav>
+  <header class="hero">
+    <img src="/icons/goldnote.png" alt="금노트 아이콘" width="88" height="88">
+    <div>
+      <h1>금노트 - 금시세 금값 계산기</h1>
+      <p>오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 집에 있는 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기</p>
+    </div>
+  </header>
+  <img class="feature" src="/images/goldnote-feature.jpg" alt="금노트 소개 이미지" width="1024" height="500">
+  <div class="links" style="margin-top:16px">
+    <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.gold_note" style="background:var(--accent);border-color:var(--accent)">Google Play에서 설치</a>
+      <a href="/gold-note-policy/">개인정보처리방침</a>
+  </div>
+
+  <article class="detail">
+<p>무료 앱입니다. 회원가입 없이 바로 쓸 수 있고, 기록은 내 휴대폰에만 저장됩니다.</p>
+<p>금노트는 오늘 금 한 돈 시세를 확인하고, 집에 있는 돌반지·골드바·금통장이 지금 얼마인지 계산해 주는 앱입니다.</p>
+<h2>주요 기능</h2>
+<ul><li>오늘 금 시세: 순금 1돈(3.75g) 기준가와 전일 대비 등락</li><li>순금 24K · 18K · 14K, 내가 팔 때와 살 때 예상가</li><li>금값 계산기: 돈·g 단위와 순도별 계산, 기준가 → 순도 → 매입 공제 순서로 계산 과정 공개</li><li>돌반지 · 반 돈 · 18K 반지 · 골드바처럼 자주 쓰는 무게 바로 선택</li><li>내 금 보관함: 반지·골드바·장신구·금통장·KRX 금현물 등록, 지금 팔면 받을 돈과 손익</li><li>산 값을 몰라도 산 날의 시세로 추정</li></ul>
+<h2>이런 점이 편해요</h2>
+<ul><li>1주 · 1달 · 3달 · 1년 시세 그래프와 기간 최고가 · 최저가</li><li>목표가 알림: 정한 가격 이상·이하가 되면 한 번 알려 드려요</li><li>평가 결과를 이미지로 공유</li><li>백업 파일로 휴대폰을 바꿔도 기록 그대로</li></ul>
+<h2>이런 분께 추천해요</h2>
+<ul><li>서랍 속 돌반지가 지금 얼마인지 궁금한 분</li><li>금을 팔기 전에 대략 얼마를 받을지 알고 싶은 분</li><li>골드바·금통장·KRX 금현물을 한곳에서 보고 싶은 분</li><li>금값이 원하는 가격에 닿으면 알림을 받고 싶은 분</li></ul>
+<h2>시세 출처</h2>
+<ul><li>금융위원회_일반상품시세정보(공공데이터포털, 저작자표시). KRX 금시장 금 99.99_1kg 종가를 원/g 단위로 씁니다.</li><li>실시간 시세가 아니며, 영업일마다 하루 늦게(다음 영업일 오후) 반영됩니다.</li></ul>
+<h2>개인정보 보호</h2>
+<ul><li>회원가입 없이 바로 쓸 수 있습니다.</li><li>보유 금과 목표가 기록은 휴대폰 안에만 저장되고 서버로 보내지 않습니다.</li></ul>
+<h2>안내</h2>
+<ul><li>앱 안에 광고가 표시됩니다.</li><li>팔 때·살 때 가격은 일반적인 매입 공제율과 부가세로 계산한 추정치이며, 실제 거래 가격은 매장과 상품(공임, 감정 등)에 따라 다릅니다.</li><li>금노트는 한국거래소·금융기관·금 거래소와 관련 없는 개인 개발 앱이며, 금 매매나 투자를 중개하지 않습니다.</li></ul>
+
+    <h2>앱 정보</h2>
+    <dl class="facts">
+      <dt>플랫폼</dt><dd>Android (Google Play)</dd>
+      <dt>분류</dt><dd>금융 · 계산기</dd>
+      <dt>가격</dt><dd>무료 (광고 포함)</dd>
+      <dt>이용 등급</dt><dd>전체이용가</dd>
+      <dt>개발자</dt><dd>jjdev</dd>
+      <dt>패키지명</dt><dd>com.jjdev.gold_note</dd>
+    </dl>
+  </article>
+
+  <section class="faq">
+    <h2 class="section">자주 묻는 질문</h2>
+    <h3>앱의 금 시세는 실시간인가요?</h3>
+    <p>아니요. 공공데이터포털에 공개되는 KRX 금시장 종가를 쓰기 때문에 영업일마다 하루 늦게(다음 영업일 오후) 반영됩니다.</p>
+    <h3>팔 때 가격이 금은방에서 받는 금액과 같나요?</h3>
+    <p>일반적인 매입 공제율과 부가세로 계산한 추정치입니다. 실제 가격은 매장과 상품(공임, 감정 등)에 따라 다릅니다.</p>
+    <h3>18K, 14K도 계산되나요?</h3>
+    <p>네. 순금 24K와 18K·14K를 돈·g 단위로 계산하고, 계산 과정을 단계별로 보여 줍니다.</p>
+    <h3>회원가입이 필요한가요?</h3>
+    <p>아니요. 로그인이나 회원가입 없이 바로 쓸 수 있습니다.</p>
+    <h3>입력한 보유 금 정보가 서버로 전송되나요?</h3>
+    <p>아니요. 보관함과 목표가 기록은 휴대폰 안에만 저장됩니다.</p>
+  </section>
+
+  <footer>
+    개발자: jjdev · 문의: <a href="mailto:jdjhaha1@gmail.com">jdjhaha1@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
