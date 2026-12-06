@@ -21,6 +21,7 @@
 - [청년미래적금노트 - 만기 수령액 계산](https://jdjhaha4.github.io/youthsavingsnote/): 청년미래적금에 매달 넣은 돈을 기록하면 정부기여금·이자·만기 수령액을 계산 과정까지 보여 주고, 우대형 여부와 중도해지 손익까지 알려 주는 적금 노트 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.youth_savings_note)
 - [예적금노트 - 예금 적금 이자 계산기](https://jdjhaha4.github.io/depositnote/): 예금·적금 이자를 세전·세후로 계산하고, 여러 은행 예적금 통장의 만기일과 만기 수령액을 한 화면에서 챙겨 주는 이자 계산기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.deposit_note)
 - [금노트 - 금시세 금값 계산기](https://jdjhaha4.github.io/goldnote/): 오늘 금 한 돈 시세와 팔 때·살 때 예상가를 확인하고, 돌반지·골드바·금통장 평가액과 손익을 계산하는 금값 계산기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.gold_note)
+- [기일노트 - 음력 생일 제사 알림](https://jdjhaha4.github.io/memorialnote/): 부모님 음력 생신과 제삿날을 해마다 양력 날짜로 계산해 미리 알려 주고, 지방 쓰기·차례상 차림·49재 계산까지 돕는 가족 행사 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.memorial_note)
 
 ## 게임
 
