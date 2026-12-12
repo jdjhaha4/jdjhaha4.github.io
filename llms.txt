@@ -30,6 +30,7 @@
 - [천운강호 - 무협 로그라이크 디펜스](https://jdjhaha4.github.io/cheonungangho/): 3×3 기연반을 굴려 문파 제자를 모으고, 전수로 키워 마교의 습격에서 산문을 지키는 무협 디펜스 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.cheonun_gangho)
 - [장문인은 빚이 많다 - 무협 문파 전략](https://jdjhaha4.github.io/jangmunin/): 멸문한 문파를 물려받았더니 빚이 5,000냥! 제자를 모으고 진을 펼쳐 문파를 다시 일으키는 무협 실시간 전략 (Google Play: https://play.google.com/store/apps/details?id=com.muhyeop.jangmunin)
 - [요괴봉인록 - 부적 퍼즐 RPG](https://jdjhaha4.github.io/yogoebonginrok/): 부적을 맞춰 요괴를 쓰러뜨리고, 봉인한 요괴를 식신으로! 한국 설화 속 요괴 23종과 함께하는 매치3 퍼즐 RPG (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.yogoebonginrok)
+- [요괴 퇴마행 - 한 손 퇴마 서바이벌](https://jdjhaha4.github.io/yogoetoemahaeng/): 한 손가락으로 요괴 떼를 헤치고, 약해진 요괴를 봉인해 식신으로! 한국 설화 속 하룻밤 퇴마 서바이벌 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.yogoetoemahaeng)
 
 ## 문의
 
