@@ -44,6 +44,7 @@
 - [돌봄노트 - 장기요양 갱신·형제 비용 분담](https://jdjhaha4.github.io/carenote/): 부모님 장기요양 등급 갱신 D-day, 월 한도 · 본인부담, 병원 동행 · 복약, 형제 할 일과 비용 정산을 한곳에 모아 단톡방에 이미지로 보내는 돌봄 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.care_note)
 - [개인회생노트 - 변제금 계산·채무조정 비교](https://jdjhaha4.github.io/rehabnote/): 개인회생 변제금을 공개 기준으로 미리 계산하고, 신속채무조정 · 개인워크아웃 · 개인회생 · 파산 조건을 스스로 비교하고, 인가 뒤 36회 납입을 기록하는 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.rehab_note)
 - [어지럼노트 - 이석증·메니에르 어지럼 기록](https://jdjhaha4.github.io/dizzynote/): 어지러운 순간 버튼 하나로 시작 · 지속 시간 · 강도를 기록하고, 진료 때 보여 줄 4주 요약을 만드는 어지럼 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.dizzy_note)
+- [VulnLens - 오픈소스 취약점·CVE 점검](https://jdjhaha4.github.io/vulnlens/): 패키지 버전만 넣으면 CVE · CISA KEV · EPSS로 무엇부터 고칠지 알려 주는 오픈소스 취약점 점검 앱. 엑셀 · SBOM 목록 일괄 점검까지 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.vulnlens)
 
 ## 게임
 
