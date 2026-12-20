@@ -324,6 +324,12 @@
      "position": 47,
      "url": "https://jdjhaha4.github.io/dizzynote/",
      "name": "어지럼노트 - 이석증·메니에르 어지럼 기록"
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "url": "https://jdjhaha4.github.io/lantern/",
+     "name": "랜턴: 합체 보스전 - 로봇 리듬 보스전"
     }
    ]
   }
@@ -332,10 +338,10 @@
 </script>
 <style>
   :root { --bg:#f6f8f9; --card:#ffffff; --fg:#1d2327; --muted:#5f6b72; --line:#dfe5e8;
-          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --cpap:#0f8a8a; --dental:#1a7fb0; --injury:#a3600a; --gout:#1e776e; --thyroid:#6f4585; --scholar:#607f21; --childsup:#4153a1; --loanback:#1f8759; --care:#be5d36; --rehab:#2e4e9d; --dizzy:#3d52a1; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
+          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --cpap:#0f8a8a; --dental:#1a7fb0; --injury:#a3600a; --gout:#1e776e; --thyroid:#6f4585; --scholar:#607f21; --childsup:#4153a1; --loanback:#1f8759; --care:#be5d36; --rehab:#2e4e9d; --dizzy:#3d52a1; --lantern:#d0611c; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
   @media (prefers-color-scheme: dark) {
     :root { --bg:#111415; --card:#1a1f21; --fg:#e4e9eb; --muted:#9aa7ad; --line:#2a3134;
-            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --cpap:#5fd0cc; --dental:#6cc8ec; --injury:#f0b050; --gout:#5fc9bd; --thyroid:#c39ad8; --scholar:#b4d46a; --childsup:#9fb0f0; --loanback:#5fd39c; --care:#f0a07e; --rehab:#8fa8ec; --dizzy:#9fb0f0; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
+            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --cpap:#5fd0cc; --dental:#6cc8ec; --injury:#f0b050; --gout:#5fc9bd; --thyroid:#c39ad8; --scholar:#b4d46a; --childsup:#9fb0f0; --loanback:#5fd39c; --care:#f0a07e; --rehab:#8fa8ec; --dizzy:#9fb0f0; --lantern:#fa9a5a; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
@@ -1291,6 +1297,25 @@
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.muhyeop.murimchejeon">Google Play에서 보기</a>
         <a href="murimchejeon/">자세히 보기</a>
         <a href="/murim-chejeon-policy/">개인정보처리방침</a>
+      </div>
+    </article>
+    <article class="app" style="--accent:var(--lantern)">
+      <div class="head">
+        <img src="icons/lantern.png" alt="랜턴: 합체 보스전 아이콘" width="56" height="56">
+        <div><h3><a href="lantern/">랜턴: 합체 보스전</a></h3><div class="cat">합체 로봇 리듬 보스전 (액션)</div></div>
+      </div>
+      <p class="tagline">합체하고, 노트를 따라 거대 기계를 쓰러뜨려라!</p>
+      <ul>
+        <li>트럭 · 경찰차 · 구조차 세 대가 합체하는 수호 로봇</li>
+        <li>회피 · 차지 · 연타 노트로 보스 공격을 받아치기</li>
+        <li>패턴이 다른 거대 기계 보스 네 대, 반피 폭주</li>
+        <li>부품 11가지 중 골라 랜턴 개조</li>
+      </ul>
+      <p class="note">현금 결제 없음. 오프라인 플레이 가능. 보상형 광고는 원할 때만 보고, 작전 사이에 가끔 짧은 광고가 나옵니다.</p>
+      <div class="links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.lantern">Google Play에서 보기</a>
+        <a href="lantern/">자세히 보기</a>
+        <a href="/lantern-privacy/">개인정보처리방침</a>
       </div>
     </article>
   </section>
