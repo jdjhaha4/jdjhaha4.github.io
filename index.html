@@ -294,6 +294,12 @@
      "position": 42,
      "url": "https://jdjhaha4.github.io/scholarshipnote/",
      "name": "장학금노트 - 국가장학금 신청 마감·기록"
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "url": "https://jdjhaha4.github.io/childsupportnote/",
+     "name": "양육비노트 - 양육비 계산·미지급 기록·면접교섭"
     }
    ]
   }
@@ -302,10 +308,10 @@
 </script>
 <style>
   :root { --bg:#f6f8f9; --card:#ffffff; --fg:#1d2327; --muted:#5f6b72; --line:#dfe5e8;
-          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --cpap:#0f8a8a; --dental:#1a7fb0; --injury:#a3600a; --gout:#1e776e; --thyroid:#6f4585; --scholar:#607f21; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
+          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --cpap:#0f8a8a; --dental:#1a7fb0; --injury:#a3600a; --gout:#1e776e; --thyroid:#6f4585; --scholar:#607f21; --childsup:#4153a1; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
   @media (prefers-color-scheme: dark) {
     :root { --bg:#111415; --card:#1a1f21; --fg:#e4e9eb; --muted:#9aa7ad; --line:#2a3134;
-            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --cpap:#5fd0cc; --dental:#6cc8ec; --injury:#f0b050; --gout:#5fc9bd; --thyroid:#c39ad8; --scholar:#b4d46a; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
+            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --cpap:#5fd0cc; --dental:#6cc8ec; --injury:#f0b050; --gout:#5fc9bd; --thyroid:#c39ad8; --scholar:#b4d46a; --childsup:#9fb0f0; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
@@ -1029,6 +1035,25 @@
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.scholarship_note">Google Play에서 보기</a>
         <a href="scholarshipnote/">자세히 보기</a>
         <a href="/scholarship-note-policy/">개인정보처리방침</a>
+      </div>
+    </article>
+    <article class="app" style="--accent:var(--childsup)">
+      <div class="head">
+        <img src="icons/childsupportnote.png" alt="양육비노트 아이콘" width="56" height="56">
+        <div><h3><a href="childsupportnote/">양육비노트</a></h3><div class="cat">양육비 계산 · 미지급 기록</div></div>
+      </div>
+      <p class="tagline">이번 달 양육비, 또 안 들어왔어요</p>
+      <ul>
+        <li>2021년 양육비 산정기준표로 표준양육비 계산</li>
+        <li>받은 돈 · 못 받은 누계 · 연속 미지급 달 기록</li>
+        <li>미지급 내역표 한 장, 못 받을 때 순서 안내</li>
+        <li>양육비 선지급 요건 확인과 면접교섭 기록</li>
+      </ul>
+      <p class="note">공개 자료를 정리한 개인 기록 앱이며 법원 · 양육비이행관리원 앱이 아니고 법률 자문이나 신청 대행을 하지 않습니다.</p>
+      <div class="links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.childsupport_note">Google Play에서 보기</a>
+        <a href="childsupportnote/">자세히 보기</a>
+        <a href="/childsupport-note-policy/">개인정보처리방침</a>
       </div>
     </article>
   </section>
