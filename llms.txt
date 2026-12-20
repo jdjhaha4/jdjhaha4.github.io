@@ -36,6 +36,7 @@
 - [양압기노트 - 양압기 순응 기록·마스크 교체 알림](https://jdjhaha4.github.io/cpapnote/): 매일 밤 양압기 사용 시간만 적으면 건강보험 순응 통과까지 남은 밤을 계산하고, 마스크 · 필터 교체일까지 알려 주는 양압기 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.cpap_note)
 - [치과노트 - 임플란트·스케일링·치아보험 기록](https://jdjhaha4.github.io/dentalnote/): 임플란트 · 신경치료 단계와 다음 예약, 남은 치과비, 건강보험 스케일링 연 1회, 치아보험 면책 · 감액 기간을 치아 번호별로 한곳에 기록하는 치과 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.dental_note)
 - [산재노트 - 휴업급여 계산·산재 신청·진료 기록](https://jdjhaha4.github.io/injurynote/): 사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.injury_note)
+- [통풍노트 - 통풍 발작·요산 수치 기록](https://jdjhaha4.github.io/goutnote/): 통풍 발작과 요산 수치, 매일 먹는 약 · 물 · 술을 기록하고 진료 때 보여 줄 6개월 요약을 만드는 통풍 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.gout_note)
 
 ## 게임
 
