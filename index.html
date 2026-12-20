@@ -258,6 +258,12 @@
      "position": 36,
      "url": "https://jdjhaha4.github.io/funeralnote/",
      "name": "장례노트 - 장례 절차·사망신고·부의금 장부"
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "url": "https://jdjhaha4.github.io/cpapnote/",
+     "name": "양압기노트 - 양압기 순응 기록·마스크 교체 알림"
     }
    ]
   }
@@ -266,10 +272,10 @@
 </script>
 <style>
   :root { --bg:#f6f8f9; --card:#ffffff; --fg:#1d2327; --muted:#5f6b72; --line:#dfe5e8;
-          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
+          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --ink:#3d4f7c; --gold:#9a6a12; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --realestate:#0e8c8c; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --debt:#8a4b1c; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --baby:#b9502a; --lipid:#b3322f; --vat:#2b6cb0; --accident:#c75a12; --credit:#3b4fb8; --procedure:#c2477a; --funeral:#3d4a5c; --cpap:#0f8a8a; --endo:#1E88A8; --checkup:#2F6FDB; --rent:#1F7A6C; --vaccine:#5B4FD6; }
   @media (prefers-color-scheme: dark) {
     :root { --bg:#111415; --card:#1a1f21; --fg:#e4e9eb; --muted:#9aa7ad; --line:#2a3134;
-            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
+            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --ink:#9fb3e6; --gold:#e0b04a; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --realestate:#4fc9c4; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --debt:#e3a26a; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --baby:#f5a07c; --lipid:#f08a80; --vat:#8ab8f0; --accident:#f5a05f; --credit:#a0aef5; --procedure:#f29ac0; --funeral:#b5bfcc; --cpap:#5fd0cc; --endo:#6cc3dd; --checkup:#8fb3f5; --rent:#6cc7b6; --vaccine:#aaa2f5; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
@@ -879,6 +885,25 @@
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.funeral_note">Google Play에서 보기</a>
         <a href="funeralnote/">자세히 보기</a>
         <a href="/funeral-note-policy/">개인정보처리방침</a>
+      </div>
+    </article>
+    <article class="app" style="--accent:var(--cpap)">
+      <div class="head">
+        <img src="icons/cpapnote.png" alt="양압기노트 아이콘" width="56" height="56">
+        <div><h3><a href="cpapnote/">양압기노트</a></h3><div class="cat">양압기 사용 기록 · 순응 계산</div></div>
+      </div>
+      <p class="tagline">양압기 순응, 며칠 남았지?</p>
+      <ul>
+        <li>순응기간 90일 D-day와 "18/21일, 3밤 더" 표시</li>
+        <li>아침 1분 사용 시간 · AHI · 불편한 점 기록</li>
+        <li>마스크 · 필터 · 호스 교체 알림</li>
+        <li>진료 때 보여 줄 사용 요약 공유</li>
+      </ul>
+      <p class="note">개인 기록 앱이며 의료기기 · 진단 앱이 아니고 기기 제조사와 관련이 없습니다.</p>
+      <div class="links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.cpap_note">Google Play에서 보기</a>
+        <a href="cpapnote/">자세히 보기</a>
+        <a href="/cpap-note-policy/">개인정보처리방침</a>
       </div>
     </article>
   </section>
