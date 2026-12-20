@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산재노트 - 휴업급여 계산·산재 신청·진료 기록 | 안드로이드 앱</title>
+<meta name="description" content="사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱">
+<meta name="keywords" content="산재노트, 휴업급여 계산기, 산재 신청 절차, 산재 평균임금 계산, 산재 요양급여, 산재 시효, 산재 진료 기록">
+<meta name="author" content="jjdev">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://jdjhaha4.github.io/injurynote/">
+<link rel="icon" href="/icons/injurynote.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="jjdev 앱 소개">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="산재노트 - 휴업급여 계산·산재 신청·진료 기록 | 안드로이드 앱">
+<meta property="og:description" content="사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱">
+<meta property="og:url" content="https://jdjhaha4.github.io/injurynote/">
+<meta property="og:image" content="https://jdjhaha4.github.io/images/injurynote-feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="산재노트 - 휴업급여 계산·산재 신청·진료 기록 | 안드로이드 앱">
+<meta name="twitter:description" content="사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱">
+<meta name="twitter:image" content="https://jdjhaha4.github.io/images/injurynote-feature.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "산재노트 - 휴업급여 계산·산재 신청·진료 기록",
+   "alternateName": "산재노트",
+   "description": "사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱",
+   "url": "https://jdjhaha4.github.io/injurynote/",
+   "sameAs": "https://play.google.com/store/apps/details?id=com.jjdev.injury_note",
+   "operatingSystem": "Android",
+   "applicationCategory": "BusinessApplication",
+   "image": "https://jdjhaha4.github.io/icons/injurynote.png",
+   "screenshot": "https://jdjhaha4.github.io/images/injurynote-feature.jpg",
+   "contentRating": "전체이용가",
+   "inLanguage": "ko",
+   "author": {
+    "@type": "Person",
+    "name": "JI DONG JIN",
+    "alternateName": "jjdev",
+    "url": "https://jdjhaha4.github.io/",
+    "email": "mailto:jdjhaha1@gmail.com"
+   },
+   "installUrl": "https://play.google.com/store/apps/details?id=com.jjdev.injury_note",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "산재 승인 여부나 장해 등급을 알려 주나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 산재 승인이나 장해 등급은 예측하지 않습니다. 공개 기준으로 휴업급여를 참고 계산하고, 신청 단계와 기록을 정리하는 앱입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "근로복지공단이 만든 앱인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 개인 개발자가 만든 기록 앱이며 근로복지공단 · 고용노동부 등 정부 기관과 관련이 없습니다. 법률 · 노무 자문이나 신청 대행을 하지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "회원가입이 필요한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 로그인이나 회원가입 없이 바로 쓸 수 있습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "임금과 진료 기록이 서버로 전송되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아니요. 임금 · 진료 · 연락 기록은 이 휴대폰 안에만 저장됩니다."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "jjdev 앱 소개",
+     "item": "https://jdjhaha4.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "산재노트",
+     "item": "https://jdjhaha4.github.io/injurynote/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  :root { --bg:#f6f8f9; --card:#ffffff; --fg:#1d2327; --muted:#5f6b72; --line:#dfe5e8;
+          --pill:#e86a4a; --ping:#00796b; --speed:#1e6fd9; --memo:#4444b8; --salary:#2f5bea; --work:#0b8a55; --loan:#1f3fd1; --freelancer:#0c7f86; --game:#b23a2e; --split:#2e6be6; --yearend:#6c4ce0; --unemp:#c9501f; --pension:#a86206; --transit:#0e9384; --youth:#3b5bdb; --deposit:#0f9d8a; --goldnote:#a87a00; --yogoe:#7b3fb3; --memorial:#34507a; --injury:#a3600a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111415; --card:#1a1f21; --fg:#e4e9eb; --muted:#9aa7ad; --line:#2a3134;
+            --pill:#f08a6e; --ping:#4db6ac; --speed:#6aa8f5; --memo:#a9a7ff; --salary:#7f9bff; --work:#4fd39a; --loan:#9db2ff; --freelancer:#5fd0d0; --game:#e0705f; --split:#9db8ff; --yearend:#a993ff; --unemp:#ff9466; --pension:#f2b04a; --transit:#4fd1c0; --youth:#8da4ff; --deposit:#5fd4c0; --goldnote:#e6bd4f; --yogoe:#c59af0; --memorial:#9fb6dc; --injury:#f0b050; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); line-height:1.65;
+         font-family:-apple-system, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:48px 16px 64px; }
+  header h1 { margin:0; font-size:1.8rem; line-height:1.3; }
+  header p { margin:6px 0 0; color:var(--muted); }
+  h2.section { margin:40px 0 0; font-size:1.05rem; color:var(--muted); font-weight:600; }
+  .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:20px; margin-top:16px; }
+  .app { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+         border-top:4px solid var(--accent); display:flex; flex-direction:column; }
+  .head { display:flex; gap:14px; align-items:center; }
+  .head img { width:56px; height:56px; border-radius:14px; flex:none; border:1px solid var(--line); }
+  .app h3 { margin:0; font-size:1.25rem; line-height:1.3; }
+  .app h3 a { color:inherit; text-decoration:none; }
+  .cat { font-size:.82rem; color:var(--muted); }
+  .tagline { margin:14px 0 12px; color:var(--accent); font-weight:600; }
+  .app ul { margin:0 0 16px; padding-left:1.1em; }
+  .app li { margin:2px 0; }
+  .note { margin:0 0 20px; font-size:.88rem; color:var(--muted); }
+  .links { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { text-decoration:none; padding:8px 14px; border-radius:10px; font-size:.92rem;
+             border:1px solid var(--line); color:var(--fg); }
+  .links a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  nav.crumb { font-size:.9rem; color:var(--muted); margin-bottom:20px; }
+  nav.crumb a { color:inherit; }
+  .hero { display:flex; gap:18px; align-items:center; }
+  .hero img { width:88px; height:88px; border-radius:20px; border:1px solid var(--line); flex:none; }
+  .feature { width:100%; height:auto; border-radius:16px; border:1px solid var(--line); margin:24px 0 8px; display:block; }
+  article.detail { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--accent);
+                   border-radius:16px; padding:8px 24px 24px; margin-top:24px; }
+  article.detail h2 { font-size:1.15rem; margin:28px 0 8px; color:var(--accent); }
+  article.detail ul { margin:0; padding-left:1.1em; }
+  dl.facts { display:grid; grid-template-columns:max-content 1fr; gap:6px 16px; margin:0; }
+  dl.facts dt { color:var(--muted); }
+  dl.facts dd { margin:0; }
+  .faq h3 { font-size:1rem; margin:20px 0 4px; }
+  .faq p { margin:0; }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<main style="--accent:var(--injury)">
+  <nav class="crumb"><a href="/">jjdev 앱 소개</a> › 산재노트</nav>
+  <header class="hero">
+    <img src="/icons/injurynote.png" alt="산재노트 아이콘" width="88" height="88">
+    <div>
+      <h1>산재노트 - 휴업급여 계산·산재 신청·진료 기록</h1>
+      <p>사고일과 임금만 넣으면 휴업급여를 계산하고, 산재 신청 8단계와 진료 · 영수증 · 연락 기록, 시효 D-day까지 한곳에서 챙기는 산재 기록 앱</p>
+    </div>
+  </header>
+  <img class="feature" src="/images/injurynote-feature.jpg" alt="산재노트 소개 이미지" width="1024" height="500">
+  <div class="links" style="margin-top:16px">
+    <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.injury_note" style="background:var(--accent);border-color:var(--accent)">Google Play에서 설치</a>
+      <a href="/injury-note-policy/">개인정보처리방침</a>
+  </div>
+
+  <article class="detail">
+<p>무료 앱입니다. 회원가입 없이 바로 쓸 수 있고, 기록은 내 휴대폰에만 저장됩니다.</p>
+<p>"일하다 다쳤는데, 휴업급여는 얼마고 언제 청구하지?" 사고일과 임금만 넣으면 하루 휴업급여와 다음 청구할 기간 · 금액을 보여 드립니다.</p>
+<h2>휴업급여 계산</h2>
+<ul><li>사고일 전 3개월 임금으로 평균임금 계산 (상여금 · 연차수당 3/12 포함)</li><li>평균임금의 70%, 저소득이면 90% · 최저 보상기준 80% · 최저임금액 비교</li><li>최고 보상기준 상한, 61세 이후 감액과 2년 유예까지</li><li>계산 과정을 한 줄씩 보여 주고, 결과는 이미지로 저장</li></ul>
+<h2>산재 신청 8단계</h2>
+<ul><li>첫 진료 → 회사에 알리기 → 요양급여 신청 → 공단 결정 → 휴업급여 청구 → 요양 연장 → 종결 → 장해급여 청구</li><li>지금 단계와 다음에 할 일을 홈에서 바로</li></ul>
+<h2>청구 · 진료 · 연락 기록</h2>
+<ul><li>청구할 기간을 자동으로 제안, 받은 돈 · 청구할 돈 합계</li><li>통원 · 입원 · 약 · 검사 기록, 본인 부담금, 통증 메모, 영수증 사진 묶어 보내기</li><li>회사 · 공단 · 병원과 언제 무슨 말을 했는지, 할 일과 날짜</li></ul>
+<h2>놓치면 안 되는 기한</h2>
+<ul><li>요양 승인 끝, 휴업급여 시효 3년, 장해급여 5년, 심사청구 90일을 D-day로</li><li>기한 전에 알림</li></ul>
+<h2>이런 분께 추천해요</h2>
+<ul><li>일하다 다쳐 산재 신청을 준비하는 분</li><li>휴업급여가 얼마인지, 언제 청구할지 궁금한 분</li><li>진료 영수증과 연락 기록을 한곳에 모아 두고 싶은 분</li></ul>
+<h2>개인정보 보호</h2>
+<ul><li>회원가입 없이 바로 쓸 수 있습니다.</li><li>기록은 휴대폰 안에만 저장되고 서버로 보내지 않습니다.</li><li>앱 잠금(지문 · PIN), 화면 캡처 막기, 백업 파일 내보내기 · 복원을 지원합니다.</li></ul>
+<h2>정보 출처</h2>
+<ul><li><a href="https://www.law.go.kr">국가법령정보센터 (산업재해보상보험법 · 시행령, 근로기준법)</a></li><li><a href="https://www.comwel.or.kr">근로복지공단</a></li></ul>
+<h2>안내</h2>
+<ul><li>앱 안에 광고가 표시됩니다.</li><li>공개 자료를 정리한 개인 기록 앱이며 근로복지공단 앱이 아니고 신청 대행을 하지 않습니다.</li><li>계산은 공개 기준(고용노동부 고시 최고 · 최저 보상기준 금액 등)에 따른 참고값이며, 산재 승인과 실제 지급액은 근로복지공단이 결정합니다. 산재 승인이나 장해 등급은 예측하지 않습니다. 절차는 근로복지공단(1588-0075)이나 공인노무사 · 변호사에게 확인하세요.</li></ul>
+
+    <h2>앱 정보</h2>
+    <dl class="facts">
+      <dt>플랫폼</dt><dd>Android (Google Play)</dd>
+      <dt>분류</dt><dd>휴업급여 계산 · 산재 신청 기록</dd>
+      <dt>가격</dt><dd>무료 (광고 포함)</dd>
+      <dt>이용 등급</dt><dd>전체이용가</dd>
+      <dt>개발자</dt><dd>jjdev</dd>
+      <dt>패키지명</dt><dd>com.jjdev.injury_note</dd>
+    </dl>
+  </article>
+
+  <section class="faq">
+    <h2 class="section">자주 묻는 질문</h2>
+    <h3>산재 승인 여부나 장해 등급을 알려 주나요?</h3>
+    <p>아니요. 산재 승인이나 장해 등급은 예측하지 않습니다. 공개 기준으로 휴업급여를 참고 계산하고, 신청 단계와 기록을 정리하는 앱입니다.</p>
+    <h3>근로복지공단이 만든 앱인가요?</h3>
+    <p>아니요. 개인 개발자가 만든 기록 앱이며 근로복지공단 · 고용노동부 등 정부 기관과 관련이 없습니다. 법률 · 노무 자문이나 신청 대행을 하지 않습니다.</p>
+    <h3>회원가입이 필요한가요?</h3>
+    <p>아니요. 로그인이나 회원가입 없이 바로 쓸 수 있습니다.</p>
+    <h3>임금과 진료 기록이 서버로 전송되나요?</h3>
+    <p>아니요. 임금 · 진료 · 연락 기록은 이 휴대폰 안에만 저장됩니다.</p>
+  </section>
+
+  <footer>
+    개발자: jjdev · 문의: <a href="mailto:jdjhaha1@gmail.com">jdjhaha1@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
