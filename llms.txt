@@ -42,6 +42,7 @@
 - [양육비노트 - 양육비 계산·미지급 기록·면접교섭](https://jdjhaha4.github.io/childsupportnote/): 서울가정법원 양육비 산정기준표로 양육비를 계산하고, 못 받은 양육비를 달마다 기록해 이행관리원 · 선지급 순서까지 정리하는 양육비 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.childsupport_note)
 - [받을돈노트 - 차용증·빌려준 돈 기록·지급명령](https://jdjhaha4.github.io/loanbacknote/): 빌려준 돈과 받은 돈을 기록하고 차용증을 이미지 · PDF로 만들며, 이자 · 소멸시효 D-day와 내용증명 · 지급명령 순서까지 정리하는 받을 돈 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.loanback_note)
 - [돌봄노트 - 장기요양 갱신·형제 비용 분담](https://jdjhaha4.github.io/carenote/): 부모님 장기요양 등급 갱신 D-day, 월 한도 · 본인부담, 병원 동행 · 복약, 형제 할 일과 비용 정산을 한곳에 모아 단톡방에 이미지로 보내는 돌봄 기록 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.care_note)
+- [개인회생노트 - 변제금 계산·채무조정 비교](https://jdjhaha4.github.io/rehabnote/): 개인회생 변제금을 공개 기준으로 미리 계산하고, 신속채무조정 · 개인워크아웃 · 개인회생 · 파산 조건을 스스로 비교하고, 인가 뒤 36회 납입을 기록하는 앱 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.rehab_note)
 
 ## 게임
 
