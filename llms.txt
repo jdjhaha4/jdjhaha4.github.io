@@ -56,6 +56,7 @@
 - [무림체전 - 난장 무협 비무 대회](https://jdjhaha4.github.io/murimchejeon/): 다섯 문파가 뇌대에 올랐다! 주먹·발차기·잡기로 겨루는 3D 난장 무협 격투 체전 (Google Play: https://play.google.com/store/apps/details?id=com.muhyeop.murimchejeon)
 - [랜턴: 합체 보스전 - 로봇 리듬 보스전](https://jdjhaha4.github.io/lantern/): 차량 세 대가 합체한 거대 로봇 랜턴! 내려오는 노트에 맞춰 회피 · 차지 · 연타로 거대 기계를 쓰러뜨리는 보스전 액션 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.lantern)
 - [요괴 주막 - 단골 요괴를 배웅하는 밤](https://jdjhaha4.github.io/yogoejumak/): 정든 요괴 단골에게 밥을 짓고 사연을 듣다가, 때가 오면 등불 들고 고개 너머로 배웅하는 주막 경영 이야기 (Google Play: https://play.google.com/store/apps/details?id=com.jjdev.yogoejumak)
+- [머지 드롭 디펜스 - 로그라이트 머지 디펜스](https://jdjhaha4.github.io/mergedropdefense/): 구슬을 떨어뜨려 합치고, 태어난 병사로 성벽을 지키는 로그라이트 머지 디펜스 (Google Play: https://play.google.com/store/apps/details?id=com.mergedrop.defense)
 
 ## 문의
 
