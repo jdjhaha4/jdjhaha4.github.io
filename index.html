@@ -400,6 +400,16 @@
   .faq p { margin:0; }
   footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
   footer a { color:inherit; }
+  .calcs { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 24px 24px; margin-top:16px; }
+  .calcs p { margin:0; word-break:keep-all; }
+  .calcs ul { list-style:none; margin:16px 0 20px; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:0 24px; }
+  .calcs li { display:flex; justify-content:space-between; align-items:center; gap:12px; border-top:1px solid var(--line); word-break:keep-all; }
+  .calcs li a { color:inherit; text-decoration:none; }
+  .calcs .go { flex:1; padding:12px 0; line-height:1.45; }
+  .calcs .go b { display:block; color:var(--vat); }
+  .calcs .go span { font-size:.88rem; color:var(--muted); }
+  .calcs .to-app { flex:none; padding:12px 0 12px 8px; font-size:.82rem; color:var(--muted); text-decoration:underline; text-underline-offset:3px; }
+  .app { scroll-margin-top:16px; }
 </style>
 </head>
 <body>
@@ -408,6 +418,20 @@
     <h1>jjdev 앱 소개</h1>
     <p>일상을 조금 더 편하게 만드는 작은 안드로이드 앱과 게임을 만듭니다. 모든 앱은 무료이고, 회원가입 없이 바로 쓸 수 있습니다.</p>
   </header>
+
+  <h2 class="section">웹 계산기</h2>
+  <section class="calcs">
+    <p>설치 없이 웹에서 바로 계산합니다. 기록과 알림이 필요하면 옆의 앱을 써 보세요.</p>
+    <ul>
+      <li><a class="go" href="calc/yearend.html"><b>연말정산 환급 계산기</b><span>돌려받을 돈, 더 낼 돈</span></a><a class="to-app" href="#yearendnote" aria-label="연말정산노트 앱 카드 보기">연말정산노트</a></li>
+      <li><a class="go" href="calc/vat.html"><b>부가세 계산기</b><span>1월·7월에 낼 부가세</span></a><a class="to-app" href="#vatnote" aria-label="부가세노트 앱 카드 보기">부가세노트</a></li>
+      <li><a class="go" href="calc/salary.html"><b>연봉 실수령액 계산기</b><span>4대보험·소득세 뗀 월급</span></a><a class="to-app" href="#salarynote" aria-label="급여노트 앱 카드 보기">급여노트</a></li>
+      <li><a class="go" href="calc/loan.html"><b>대출 이자 계산기</b><span>매달 내는 돈과 총이자</span></a><a class="to-app" href="#loannote" aria-label="대출노트 앱 카드 보기">대출노트</a></li>
+      <li><a class="go" href="calc/dsr.html"><b>DSR 계산기</b><span>소득으로 보는 대출 한도</span></a><a class="to-app" href="#loannote" aria-label="대출노트 앱 카드 보기">대출노트</a></li>
+      <li><a class="go" href="calc/unemployment.html"><b>실업급여 계산기</b><span>하루 금액과 받는 날수</span></a><a class="to-app" href="#unemploymentnote" aria-label="실업급여노트 앱 카드 보기">실업급여노트</a></li>
+    </ul>
+    <div class="links"><a href="calc/">계산기 28개 모두 보기</a></div>
+  </section>
 
   <h2 class="section">앱</h2>
   <section class="apps">
@@ -450,7 +474,7 @@
       </div>
     </article>
 
-    <article class="app" style="--accent:var(--salary)">
+    <article id="salarynote" class="app" style="--accent:var(--salary)">
       <div class="head">
         <img src="icons/salarynote.png" alt="급여노트 아이콘" width="56" height="56">
         <div><h3><a href="salarynote/">급여노트</a></h3><div class="cat">급여 계산기 · 퇴직금 · 실수령액</div></div>
@@ -466,6 +490,7 @@
       <div class="links">
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.salary_note">Google Play에서 보기</a>
         <a href="salarynote/">자세히 보기</a>
+        <a href="calc/salary.html">연봉 실수령액 웹 계산기</a>
         <a href="/salary-note-policy/">개인정보처리방침</a>
       </div>
     </article>
@@ -490,7 +515,7 @@
       </div>
     </article>
 
-    <article class="app" style="--accent:var(--loan)">
+    <article id="loannote" class="app" style="--accent:var(--loan)">
       <div class="head">
         <img src="icons/loannote.png" alt="대출노트 아이콘" width="56" height="56">
         <div><h3><a href="loannote/">대출노트</a></h3><div class="cat">대출이자 계산기 · DSR · 상환 관리</div></div>
@@ -506,6 +531,8 @@
       <div class="links">
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.loan_note">Google Play에서 보기</a>
         <a href="loannote/">자세히 보기</a>
+        <a href="calc/loan.html">대출 이자 웹 계산기</a>
+        <a href="calc/dsr.html">DSR 웹 계산기</a>
         <a href="/loan-note-policy/">개인정보처리방침</a>
       </div>
     </article>
@@ -590,7 +617,7 @@
       </div>
     </article>
 
-    <article class="app" style="--accent:var(--yearend)">
+    <article id="yearendnote" class="app" style="--accent:var(--yearend)">
       <div class="head">
         <img src="icons/yearendnote.png" alt="연말정산노트 아이콘" width="56" height="56">
         <div><h3><a href="yearendnote/">연말정산노트</a></h3><div class="cat">연말정산 계산기 · 13월의 월급</div></div>
@@ -606,11 +633,12 @@
       <div class="links">
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.yearend_note">Google Play에서 보기</a>
         <a href="yearendnote/">자세히 보기</a>
+        <a href="calc/yearend.html">연말정산 환급 웹 계산기</a>
         <a href="/yearend-note-policy/">개인정보처리방침</a>
       </div>
     </article>
 
-    <article class="app" style="--accent:var(--unemp)">
+    <article id="unemploymentnote" class="app" style="--accent:var(--unemp)">
       <div class="head">
         <img src="icons/unemploymentnote.png" alt="실업급여노트 아이콘" width="56" height="56">
         <div><h3><a href="unemploymentnote/">실업급여노트</a></h3><div class="cat">실업급여 계산기 · 실업인정일 관리</div></div>
@@ -626,6 +654,7 @@
       <div class="links">
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.unemployment_note">Google Play에서 보기</a>
         <a href="unemploymentnote/">자세히 보기</a>
+        <a href="calc/unemployment.html">실업급여 웹 계산기</a>
         <a href="/unemployment-note-policy/">개인정보처리방침</a>
       </div>
     </article>
@@ -876,7 +905,7 @@
         <a href="/lipid-note-policy/">개인정보처리방침</a>
       </div>
     </article>
-    <article class="app" style="--accent:var(--vat)">
+    <article id="vatnote" class="app" style="--accent:var(--vat)">
       <div class="head">
         <img src="icons/vatnote.png" alt="부가세노트 아이콘" width="56" height="56">
         <div><h3><a href="vatnote/">부가세노트</a></h3><div class="cat">부가세 계산 · 매출 매입 장부</div></div>
@@ -892,6 +921,7 @@
       <div class="links">
         <a class="primary" href="https://play.google.com/store/apps/details?id=com.jjdev.vat_note">Google Play에서 보기</a>
         <a href="vatnote/">자세히 보기</a>
+        <a href="calc/vat.html">부가세 웹 계산기</a>
         <a href="/vat-note-policy/">개인정보처리방침</a>
       </div>
     </article>
