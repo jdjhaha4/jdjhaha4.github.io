@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>실업급여 계산기 2027 | 하루 금액·받는 날수·총액 - 바로셈</title>
+<meta name="description" content="퇴사일, 나이, 고용보험 가입 기간, 최근 3개월 임금으로 실업급여 하루 금액과 받는 날수, 총액을 계산합니다. 2027년 하한액 68,480원을 반영합니다.">
+<link rel="canonical" href="https://jdjhaha4.github.io/calc/unemployment.html">
+<meta property="og:url" content="https://jdjhaha4.github.io/calc/unemployment.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로셈">
+<meta property="og:title" content="실업급여 계산기 2027 | 하루 금액·받는 날수·총액 - 바로셈">
+<meta property="og:description" content="퇴사일, 나이, 고용보험 가입 기간, 최근 3개월 임금으로 실업급여 하루 금액과 받는 날수, 총액을 계산합니다. 2027년 하한액 68,480원을 반영합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#eef2f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230a6448%22%2F%3E%3Cpath%20d%3D%22M8%2012h16M8%2020h16%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#eef2f0;--paper:#fff;--ink:#15211c;--dim:#55635c;--line:#d5ddd8;--main:#0a6448;--soft:#e2efe8;--plus:#0a6448;--minus:#b02a1c;--warn:#fdeedd;--warnink:#7a3d00;--r:10px}*{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}[hidden]{display:none!important}a{color:var(--main)}h1,h2,h3{line-height:1.3;letter-spacing:-.02em;text-wrap:balance}:focus-visible{outline:3px solid #f0a429;outline-offset:2px}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}.top{padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.top .name{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.03em}.top .all{font-size:15px;padding:8px 0}h1{font-size:26px;margin:10px 0 6px}.lead{margin:0 0 18px;color:var(--dim);max-width:44em}.grid{display:grid;gap:18px}form{background:var(--paper);border-radius:var(--r);padding:16px;min-width:0}.tools{display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px}button{font:inherit;cursor:pointer}.tools button,.chips button,.add,.del{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:14px;min-height:36px}.tools button:hover,.chips button:hover,.add:hover,.del:hover{border-color:var(--main)}.f{margin:0 0 16px;min-width:0;border:0;padding:0}.f>label,.f>legend{display:block;font-weight:700;font-size:15px;padding:0;margin-bottom:6px}.in{display:flex;align-items:center;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;padding-right:12px}.in:focus-within{border-color:var(--main);box-shadow:0 0 0 3px var(--soft)}.in input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:18px;padding:11px 12px;text-align:right;font-variant-numeric:tabular-nums;outline:0;color:inherit}.in input::placeholder{color:#7d8a83}.in span{color:var(--dim);font-size:15px}input[type=date],select{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;color:inherit;min-height:50px}.read{margin:4px 2px 0;font-size:14px;color:var(--main);text-align:right}.read:empty{display:none}.help{margin:5px 2px 0;font-size:14px;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg label{flex:1 1 auto;position:relative}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:block;text-align:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;font-size:15px;background:#fff}.seg input:checked+span{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid #f0a429;outline-offset:2px}.check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px}.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--main)}.check small{display:block;color:var(--dim);font-size:14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}form details{border-top:1px solid var(--line)}form summary{padding:13px 2px;font-weight:700;cursor:pointer}form summary small{font-weight:400;color:var(--dim);font-size:14px;margin-left:6px}form details[open]{padding-bottom:4px}.row{display:flex;gap:8px;margin-bottom:8px;align-items:center}.row select{flex:1;min-width:0}.row .in{flex:1.2;min-width:0}.wide .row{flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}.wide .row select{flex:1 0 100%}.wide .row .in:nth-of-type(1){flex:1 0 100%}.del{flex:none}.side{min-width:0}#out{background:var(--paper);border-radius:var(--r) var(--r) 0 0;padding:20px 18px 28px;position:relative;--z:radial-gradient(circle at 8px 100%,#0000 6px,#000 6.5px) 0 0/16px 100%;-webkit-mask:var(--z);mask:var(--z)}#out.empty{color:var(--dim);text-align:center;padding:40px 18px 48px}#out p{margin:0}#out h3{font-size:16px;margin:22px 0 4px}.label{font-weight:700}.value{font-size:clamp(28px,9vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}.plus{color:var(--plus)}.minus{color:var(--minus)}.sub{color:var(--dim);font-size:15px}.cards{display:flex;flex-wrap:wrap;gap:0 14px;margin:16px 0 14px;border-block:1px dashed #a9b6af}.cards div{padding:10px 0;flex:1 1 auto}.cards dt{font-size:13px;color:var(--dim)}.cards dd{margin:0;font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}#out .note{font-size:14.5px;line-height:1.55;padding:9px 12px;border-radius:8px;background:#f1f4f2;margin-bottom:8px}#out .note.warn{background:var(--warn);color:var(--warnink)}#out .note.good{background:var(--soft);color:#07452f}.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #e8edea;font-size:15px}.steps small{display:block;color:var(--dim);font-size:13px;line-height:1.45}.steps .v{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.steps .strong{font-weight:700}.steps .strong small{font-weight:400}.tbl{margin-top:6px}.tbl summary{font-weight:700;padding:12px 0;cursor:pointer;border-bottom:1px solid #e8edea}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px 4px;border-bottom:1px solid #e8edea;text-align:right;font-weight:400}th:first-child{text-align:left}thead th{color:var(--dim);font-size:13px}tr.on{background:var(--soft)}tr.on th,tr.on td{font-weight:700}#bar{position:fixed;inset:auto 0 0;z-index:5;border:0;width:100%;background:var(--ink);color:#fff;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;transition:transform .18s}#bar.off{transform:translateY(110%);visibility:hidden}#bar .bl{font-size:14px}#bar .bv{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}#bar .bv.minus{color:#ffb4a8}#bar .bv.plus{color:#9be3c3}.text{max-width:720px;margin:34px 0 0}.text h2{font-size:20px;margin:30px 0 8px}.text h3{font-size:16px;margin:16px 0 2px}.text p{margin:0 0 10px}.scroll{overflow-x:auto;background:var(--paper);border-radius:var(--r);padding:4px 14px}.base td,.base th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;font-size:14.5px}.base tr:last-child>*{border-bottom:0}.base thead th{white-space:nowrap}.date{white-space:nowrap}.rel{list-style:none;padding:0;margin:0;background:var(--paper);border-radius:var(--r)}.rel li+li{border-top:1px solid #e8edea}.rel a{display:block;padding:13px 16px;text-decoration:none;color:var(--ink);font-weight:700}.rel a:hover{color:var(--main)}.rel small{display:block;font-weight:400;color:var(--dim);font-size:14px}.app{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:var(--r);padding:16px;margin-top:30px;max-width:720px}.app img{width:60px;height:60px;border-radius:14px;flex:none}.app h2{font-size:17px;margin:0 0 2px}.app p{margin:0;font-size:15px;color:var(--dim)}.app a{display:inline-block;margin-top:9px;background:var(--main);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px;font-size:15px}.near{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:var(--r);padding:11px 14px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}.near img{border-radius:9px;flex:none}.near small{display:block;font-weight:400;font-size:13px;color:var(--dim)}#out.empty+.near{display:none}.care{max-width:720px;font-size:14px;color:var(--dim);margin:26px 0 0}footer{margin-top:40px;border-top:1px solid var(--line);padding:18px 0 96px;font-size:14px;color:var(--dim)}footer a{margin-right:14px}.ad{display:none}.show-ads .ad{display:grid;place-items:center;min-height:250px;margin:28px 0;border:2px dashed #9aa8a0;border-radius:var(--r);color:var(--dim);max-width:720px;font-size:14px;text-align:center}.home h1{font-size:28px}.home h2{font-size:17px;margin:28px 0 8px}.home .eg{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:4px;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--main)}.home .eg small{font-size:13.5px}.home .eg b{white-space:nowrap}@media(max-width:599px){.base thead{display:none}.base tr{display:block;padding:10px 0;border-bottom:1px solid #e8edea}.base tr:last-child{border:0}.base td,.base th{display:block;padding:0;border:0}.base th{font-weight:700}.base .date::before{content:"확인한 날 "}.base .date{color:var(--dim)}.base.plain tr{display:flex}.base.plain tr>*{flex:1}}@media(min-width:860px){h1{font-size:32px}.home h1{font-size:34px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:24px}form{padding:22px}#out{padding:26px 26px 34px}#bar{display:none}.home .cols{columns:2;column-gap:24px}.home .cols section{break-inside:avoid;padding-top:28px}.home .cols h2{margin-top:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{form,#bar,.app,.near,footer,.rel{display:none}body{background:#fff}}.guide h2{font-size:20px;margin:26px 0 8px}.guide h3{font-size:16px;margin:16px 0 4px}.guide h4{font-size:15px;margin:12px 0 2px}.guide .meta{color:var(--dim);font-size:14px;margin:-4px 0 14px}.guide ul,.guide ol{margin:0 0 12px;padding-left:22px}.guide li{margin:3px 0}.guide blockquote{margin:12px 0;padding:8px 14px;background:var(--paper);border-left:4px solid var(--main);border-radius:var(--r);font-size:15px}.guide blockquote p{margin:4px 0}.guide pre{background:var(--paper);padding:12px 14px;border-radius:var(--r);overflow-x:auto;font-size:14px;line-height:1.6;white-space:pre-wrap}.gt{border-collapse:collapse;min-width:100%}.gt th,.gt td{overflow-wrap:normal;text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #e8edea;font-size:14px}.gt thead th{white-space:nowrap}.gt tr:last-child>*{border-bottom:0}.guide a{word-break:break-all}.guide .scroll{margin:0 0 14px}@media(max-width:599px){.guide .scroll{padding:4px 10px}.gt th,.gt td{font-size:13px;padding-right:8px}.gt tr>:last-child{padding-right:0}.gt thead th{white-space:normal}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"실업급여 계산기","description":"퇴사일, 나이, 고용보험 가입 기간, 최근 3개월 임금으로 실업급여 하루 금액과 받는 날수, 총액을 계산합니다. 2027년 하한액 68,480원을 반영합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-24","url":"https://jdjhaha4.github.io/calc/unemployment.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"언제 신청해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"퇴사한 다음 날부터 12개월 안에 받는 것까지 끝나야 해요. 늦게 신청하면 날수가 남아도 못 받을 수 있어요."}},{"@type":"Question","name":"처음 며칠은 안 나오나요?","acceptedAnswer":{"@type":"Answer","text":"실업을 신고한 날부터 7일은 대기기간이라 지급하지 않아요."}},{"@type":"Question","name":"2027년에 상한액이 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"고용노동부가 상한액을 올리는 개정을 추진하고 있지만 2026년 12월 24일까지 공포되지 않았어요. 개정안대로면 약 70,568원이에요. 확정되면 이 계산기도 고쳐요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"바로셈","item":"https://jdjhaha4.github.io/calc/"},{"@type":"ListItem","position":2,"name":"실업급여 계산기","item":"https://jdjhaha4.github.io/calc/unemployment.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="name" href="index.html">바로셈</a><a class="all" href="index.html">계산기 모두 보기</a></header>
+<main>
+<h1>실업급여 계산기</h1>
+<p class="lead">하루 금액과 받는 날수, 총액을 계산해요. 2027년에 퇴사하면 하루 68,480원(8시간 근무)이에요.</p>
+<div class="grid">
+<form id="calc" novalidate>
+<div class="tools"><button type="button" id="ex">예시 넣기</button><button type="button" id="clear">지우기</button></div>
+<div class="pair"><div class="f"><label for="unemployment-retire">퇴사일 (마지막 근무일)</label><input type="date" min="1970-01-01" max="2060-12-31" id="unemployment-retire" data-k="retire" data-t="date" data-ex="2026-12-31"></div><div class="f"><label for="unemployment-age">퇴사할 때 만 나이</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="unemployment-age" data-k="age" data-t="int" data-ex="34" placeholder="34" maxlength="2"><span aria-hidden="true">세</span></div></div><div class="f"><label for="unemployment-insuredYears">고용보험 가입 기간</label><select id="unemployment-insuredYears" data-k="insuredYears" data-t="select" data-ex="4" name="insuredYears"><option value="0">0년</option><option value="1" selected>1년</option><option value="2">2년</option><option value="3">3년</option><option value="4">4년</option><option value="5">5년</option><option value="6">6년</option><option value="7">7년</option><option value="8">8년</option><option value="9">9년</option><option value="10">10년</option><option value="11">11년</option><option value="12">12년</option><option value="13">13년</option><option value="14">14년</option><option value="15">15년</option><option value="16">16년</option><option value="17">17년</option><option value="18">18년</option><option value="19">19년</option><option value="20">20년</option><option value="21">21년</option><option value="22">22년</option><option value="23">23년</option><option value="24">24년</option><option value="25">25년</option><option value="26">26년</option><option value="27">27년</option><option value="28">28년</option><option value="29">29년</option><option value="30">30년 이상</option></select></div><div class="f"><label for="unemployment-insuredMonths">+ 개월</label><select id="unemployment-insuredMonths" data-k="insuredMonths" data-t="select" data-ex="2" name="insuredMonths"><option value="0">0개월</option><option value="1">1개월</option><option value="2">2개월</option><option value="3">3개월</option><option value="4">4개월</option><option value="5">5개월</option><option value="6">6개월</option><option value="7">7개월</option><option value="8">8개월</option><option value="9">9개월</option><option value="10">10개월</option><option value="11">11개월</option></select></div></div><div class="f"><label for="unemployment-wages3">최근 3개월 임금 합계 (세전)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="unemployment-wages3" data-k="wages3" data-t="money" data-ex="10200000" aria-describedby="unemployment-wages3-h" placeholder="10,200,000" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p><p class="help" id="unemployment-wages3-h">월급이 340만 원이면 1,020만 원이에요.</p></div><div class="f"><label for="unemployment-reason">퇴사 사유</label><select id="unemployment-reason" data-k="reason" data-t="select" data-ex="contractEnd" name="reason"><option value="dismissal">해고·권고사직</option><option value="contractEnd">계약 만료</option><option value="closure">폐업·도산</option><option value="voluntary">스스로 그만둠</option></select></div><label class="check" data-show="reason=voluntary"><input type="checkbox" data-k="exception" data-t="check"><span>임금 체불·괴롭힘·질병·먼 통근 같은 사유가 있어요</span></label><label class="check"><input type="checkbox" data-k="insuredOk" data-t="check" data-ex="1" checked><span>퇴사 전 18개월 중 고용보험에 든 날이 180일 이상이에요<small>주 5일 근무면 보통 7~8개월쯤 걸려요</small></span></label>
+<details><summary>상여·근무시간·장애 여부</summary><div class="pair"><div class="f"><label for="unemployment-bonus">최근 1년 상여금</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="unemployment-bonus" data-k="bonus" data-t="money" placeholder="0" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p></div><div class="f"><label for="unemployment-leavePay">최근 1년 연차수당</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="unemployment-leavePay" data-k="leavePay" data-t="money" placeholder="0" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p></div></div><div class="f"><label for="unemployment-dailyHours">하루 근무시간</label><select id="unemployment-dailyHours" data-k="dailyHours" data-t="select" name="dailyHours"><option value="8">8시간 이상</option><option value="7">7시간</option><option value="6">6시간</option><option value="5">5시간</option><option value="4">4시간</option><option value="3">3시간</option><option value="2">2시간</option><option value="1">1시간</option></select></div><label class="check"><input type="checkbox" data-k="disabled" data-t="check"><span>장애인이에요<small>받는 날수가 50세 이상과 같아요</small></span></label></details>
+<p class="help">입력한 값은 저장하거나 보내지 않아요.</p>
+</form>
+<div class="side"><section id="out" class="empty" aria-label="계산 결과"><p class="need">자바스크립트를 켜면 계산할 수 있어요.</p></section></div>
+</div>
+<p class="care">세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p>
+<!-- 광고 자리 1: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="1">광고 자리 1</div>
+<section class="text">
+<h2>계산 근거</h2>
+<h3>하루 금액</h3><p>1일 평균임금의 60%예요. 상한액보다 많으면 상한액, 하한액보다 적으면 하한액을 줘요. 하한액은 최저시급의 80% × 하루 근무시간(최대 8시간)이에요.</p>
+<h3>받는 날수</h3><p>나이와 고용보험 가입 기간에 따라 120~270일이에요. 50세 이상과 장애인은 1년 이상 가입했을 때 30일 더 길어요.</p>
+<h3>받는 날수표</h3><div class="scroll"><table class="base plain"><thead><tr><th scope="col">가입 기간</th><th scope="col">50세 미만</th><th scope="col">50세 이상·장애인</th></tr></thead><tbody><tr><th scope="row">1년 미만</th><td>120일</td><td>120일</td></tr><tr><th scope="row">1~3년</th><td>150일</td><td>180일</td></tr><tr><th scope="row">3~5년</th><td>180일</td><td>210일</td></tr><tr><th scope="row">5~10년</th><td>210일</td><td>240일</td></tr><tr><th scope="row">10년 이상</th><td>240일</td><td>270일</td></tr></tbody></table></div>
+<h2>기준값과 출처</h2>
+<div class="scroll"><table class="base"><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">출처</th><th scope="col">확인한 날</th></tr></thead><tbody><tr><th scope="row">지급률과 하한액 비율</th><td>평균임금 60%, 최저임금의 80%</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95" rel="noopener" target="_blank">고용보험법</a> 제45조·제46조</td><td class="date">2026-12-22</td></tr><tr><th scope="row">하루 상한액</th><td>68,100원 (2027년 인상안은 아직 확정 전)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="noopener" target="_blank">고용보험법 시행령</a> 제68조. 입법예고안은 최저시급 × 8시간 × 1.374의 60%(약 70,568원)</td><td class="date">2026-12-24</td></tr><tr><th scope="row">2027년 하루 하한액</th><td>10,700원 × 80% × 8시간 = 68,480원</td><td><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744" rel="noopener" target="_blank">고용노동부 발표</a></td><td class="date">2026-12-22</td></tr><tr><th scope="row">받는 날수</th><td>120~270일</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95" rel="noopener" target="_blank">고용보험법</a> 별표 1</td><td class="date">2026-12-22</td></tr></tbody></table></div>
+<h2>자주 묻는 질문</h2>
+<h3>언제 신청해야 하나요?</h3><p>퇴사한 다음 날부터 12개월 안에 받는 것까지 끝나야 해요. 늦게 신청하면 날수가 남아도 못 받을 수 있어요.</p>
+<h3>처음 며칠은 안 나오나요?</h3><p>실업을 신고한 날부터 7일은 대기기간이라 지급하지 않아요.</p>
+<h3>2027년에 상한액이 바뀌나요?</h3><p>고용노동부가 상한액을 올리는 개정을 추진하고 있지만 2026년 12월 24일까지 공포되지 않았어요. 개정안대로면 약 70,568원이에요. 확정되면 이 계산기도 고쳐요.</p>
+</section>
+<!-- 광고 자리 2: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="2">광고 자리 2</div>
+<section class="text"><h2>함께 읽으면 좋은 글</h2><ul class="rel"><li><a href="guide-unemployment-2027.html">2027 실업급여: 하한액·받는 기간·조건<small>2027년 구직급여 하한액과 수급 조건, 퇴사 사유별 가능성, 신청 순서를 정리했어요.</small></a></li></ul></section>
+<section class="text"><h2>이어서 계산하기</h2><ul class="rel"><li><a href="severance.html">퇴직금 계산기<small>퇴직금은 세금 떼고 얼마일까</small></a></li><li><a href="annual-leave.html">연차 계산기<small>내 연차는 며칠, 수당은 얼마</small></a></li><li><a href="weekly-pay.html">주휴수당·알바 급여 계산기<small>시급으로 한 달에 얼마 받을까</small></a></li></ul></section>
+<section class="app"><img src="icons/unemploymentnote.png" alt="" width="60" height="60"><div><h2>실업급여노트 앱</h2><p>실업인정일과 구직활동 횟수를 챙기고, 다음 인정일을 알림으로 받아요.</p><a href="https://play.google.com/store/apps/details?id=com.jjdev.unemployment_note&amp;referrer=utm_source%3Dwebcalc%26utm_medium%3Dweb%26utm_campaign%3Dunemployment" rel="noopener" target="_blank">Google Play에서 설치</a></div></section>
+</main>
+<footer><a href="guides.html">안내 글</a><a href="about.html">사이트 안내·개인정보</a><p>세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p></footer>
+</div>
+<button type="button" id="bar" class="off" hidden><span class="bl"></span><span class="bv"></span></button>
+<script>(function (g) {
+'use strict';
+const WC = (g.WC = g.WC || {});
+const idiv = (a, b) => (a - (a % b)) / b + 0;
+const mulDiv = (factors, d) => {
+const p = factors.reduce((a, b) => a * b, 1);
+if (Math.abs(p) <= Number.MAX_SAFE_INTEGER) return idiv(p, d);
+return Number(factors.reduce((a, b) => a * BigInt(b), 1n) / BigInt(d));
+};
+const rateOf = (milli, amount) => mulDiv([amount, milli], 100000);
+const floorTo10 = (v) => Math.trunc((v + 1e-6) / 10) * 10;
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+const DAY = 86400000;
+const date = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+const parseDate = (s) => {
+const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+if (!m || +m[1] < 1900) return null; // Date.UTC는 0~99년을 1900년대로 바꾼다. 연도를 치는 중인 값도 거른다
+const d = date(+m[1], +m[2], +m[3]);
+return d.getUTCMonth() + 1 === +m[2] && d.getUTCDate() === +m[3] ? d : null;
+};
+const iso = (d) => d.toISOString().slice(0, 10);
+const lastDay = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+const addDays = (d, n) => new Date(d.getTime() + n * DAY);
+const daysBetween = (a, b) => Math.round((b - a) / DAY);
+const addMonths = (d, n, day) => {
+const total = d.getUTCFullYear() * 12 + d.getUTCMonth() + n;
+const y = Math.floor(total / 12);
+const m = total - y * 12 + 1;
+return date(y, m, Math.min(day || d.getUTCDate(), lastDay(y, m)));
+};
+const fullMonthsBetween = (a, b) => {
+let m = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+if (b.getUTCDate() < a.getUTCDate()) m -= 1;
+return m;
+};
+const fullYearsBetween = (a, b) => idiv(fullMonthsBetween(a, b), 12);
+const anniversary = (d, n) => addMonths(d, n * 12);
+const BRACKETS = [
+[14000000, 6000, 0],
+[50000000, 15000, 1260000],
+[88000000, 24000, 5760000],
+[150000000, 35000, 15440000],
+[300000000, 38000, 19940000],
+[500000000, 40000, 25940000],
+[1000000000, 42000, 35940000],
+[Infinity, 45000, 65940000],
+];
+const bracketOf = (base) => BRACKETS.find((b) => base <= b[0]);
+const incomeTax = (base) => {
+if (base <= 0) return 0;
+const b = bracketOf(base);
+return Math.max(0, rateOf(b[1], base) - b[2]);
+};
+WC.core = {
+idiv, mulDiv, rateOf, floorTo10, clamp,
+date, parseDate, iso, lastDay, addDays, daysBetween, addMonths,
+fullMonthsBetween, fullYearsBetween, anniversary,
+BRACKETS, bracketOf, incomeTax,
+};
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const C = WC.core;
+const YEARS = { 2025: { upper: 66000, minWage: 10030 }, 2026: { upper: 68100, minWage: 10320 }, 2027: { upper: 68100, minWage: 10700 } };
+const DAYS_UNDER50 = [120, 150, 180, 210, 240];
+const DAYS_50 = [120, 180, 210, 240, 270];
+const amountsFor = (year) => {
+const keys = Object.keys(YEARS).map(Number).sort((a, b) => a - b);
+let pick = keys[0];
+for (const k of keys) if (k <= year) pick = k;
+return YEARS[pick];
+};
+const band = (m) => (m < 12 ? 0 : m < 36 ? 1 : m < 60 ? 2 : m < 120 ? 3 : 4);
+const prescribedDays = (age, months, disabled) => (age >= 50 || disabled ? DAYS_50 : DAYS_UNDER50)[band(months)];
+const lowerLimit = (year, hours) => C.idiv(amountsFor(year).minWage * 80 * C.clamp(hours, 1, 8), 100);
+const benefit = ({ retire, age, insuredMonths, wages3, bonus = 0, leavePay = 0, dailyHours = 8, disabled = false }) => {
+const next = C.addDays(retire, 1);
+const start = C.addMonths(next, -3);
+const periodDays = C.daysBetween(start, retire) + 1;
+const wageTotal = wages3 + C.idiv(bonus * 3, 12) + C.idiv(leavePay * 3, 12);
+const average = C.idiv(wageTotal, periodDays);
+const raw = C.idiv(average * 60, 100);
+const year = retire.getUTCFullYear();
+const upper = amountsFor(year).upper;
+const lower = lowerLimit(year, dailyHours);
+let daily = raw, cap = 'none';
+if (daily > upper) { daily = upper; cap = 'upper'; }
+if (daily < lower) { daily = lower; cap = 'lower'; }
+const days = prescribedDays(age, insuredMonths, disabled);
+return {
+start, periodDays, wageTotal, average, raw, upper, lower, daily, cap, days,
+total: daily * days, per28: daily * 28, deadline: C.addDays(C.addMonths(next, 12), -1),
+};
+};
+const likelihood = ({ insuredOk, reason, exception }) => {
+if (!insuredOk) return 'unlikely';
+if (reason !== 'voluntary') return 'likely';
+return exception ? 'needsCheck' : 'unlikely';
+};
+WC.unemployment = { benefit, prescribedDays, lowerLimit, likelihood, DAYS_UNDER50, DAYS_50, YEARS };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const comma = (v) => String(Math.abs(Math.round(v))).replace(/\B(?=(\d{3})+$)/g, ',');
+const won = (v) => (v < 0 ? '−' : '') + comma(v) + '원';
+const korean = (v) => {
+if (!v) return '';
+const eok = Math.floor(v / 1e8), man = Math.floor((v % 1e8) / 1e4), rest = v % 1e4;
+const parts = [];
+if (eok) parts.push(comma(eok) + '억');
+if (man) parts.push(comma(man) + '만');
+return parts.length ? parts.join(' ') + (rest ? ' ' + comma(rest) + '원' : ' 원') : comma(rest) + '원';
+};
+const ymd = (d) => `${d.getUTCFullYear()}년 ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+const trim = (n, digits) => String(+n.toFixed(digits));
+const milli = (m) => trim(m / 1000, 3) + '%';
+const bp = (b) => trim(b / 100, 2) + '%';
+const parseRate = (s, digits) => {
+const m = /^(\d{0,3})(?:\.(\d*))?$/.exec(String(s == null ? '' : s).trim());
+if (!m || (!m[1] && !m[2])) return null;
+return +(m[1] || 0) * 10 ** digits + +((m[2] || '') + '000').slice(0, digits);
+};
+const months = (n) => {
+const y = Math.floor(n / 12), m = n % 12;
+return [y ? y + '년' : '', m ? m + '개월' : ''].filter(Boolean).join(' ') || '0개월';
+};
+WC.fmt = { comma, won, korean, ymd, trim, milli, bp, parseRate, months };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const U = WC.unemployment;
+const { won, ymd } = WC.fmt;
+WC.view = (v) => {
+const insured = (+v.insuredYears || 0) * 12 + (+v.insuredMonths || 0);
+if (!v.retire || !v.age || !v.wages3 || !insured) return { need: '퇴사일, 나이, 가입 기간, 3개월 임금을 넣으면 계산해요.' };
+const r = U.benefit({
+retire: v.retire, age: v.age, insuredMonths: insured, wages3: v.wages3, bonus: v.bonus, leavePay: v.leavePay,
+dailyHours: +v.dailyHours, disabled: v.disabled,
+});
+const like = U.likelihood({ insuredOk: v.insuredOk, reason: v.reason, exception: v.exception });
+const year = v.retire.getUTCFullYear();
+const notes = [];
+if (like === 'likely') notes.push(['good', '받을 가능성이 있는 조건이에요. 최종 판단은 고용센터가 해요.']);
+else if (like === 'needsCheck') notes.push(['info', '자진 퇴사라도 인정되는 사유가 있으면 받을 수 있어요. 증빙을 준비해 고용센터에 확인하세요.']);
+else notes.push(['warn', v.insuredOk ? '스스로 그만둔 경우에는 보통 받을 수 없어요. 임금 체불·괴롭힘·질병 같은 사유가 있으면 확인란을 켜 보세요.' : '퇴사 전 18개월 동안 고용보험에 든 날(유급일)이 180일은 되어야 해요. 아래 금액은 조건을 채웠을 때의 예상이에요.']);
+if (year === 2027) notes.push(['info', '2027년 상한액을 올리는 개정안은 아직 공포되지 않아 지금 상한액 68,100원으로 계산했어요. 임금이 많으면 확정 뒤 금액이 늘 수 있어요.']);
+if (r.cap === 'upper') notes.push(['info', `하루 상한액 ${won(r.upper)}에 걸렸어요.`]);
+if (r.cap === 'lower') notes.push(['info', `하루 하한액 ${won(r.lower)}을 적용했어요(최저시급의 80% × ${Math.min(8, +v.dailyHours)}시간).${year >= 2027 && r.lower > r.upper ? ' 2027년에는 하한액이 상한액보다 커서 하한액을 줘요.' : ''}`]);
+return {
+label: '받을 수 있는 총액 (예상)',
+value: won(r.total),
+sub: `하루 ${won(r.daily)} × ${r.days}일`,
+cards: [['하루 금액', won(r.daily)], ['받는 날수', r.days + '일'], ['4주마다', won(r.per28)]],
+steps: [
+['평균임금 기간', r.periodDays + '일', `${ymd(r.start)} ~ ${ymd(v.retire)}`],
+['기간 임금', won(r.wageTotal), '3개월 임금 + 상여·연차수당의 3/12'],
+['1일 평균임금', won(r.average), `기간 임금 ÷ ${r.periodDays}일`],
+['평균임금의 60%', won(r.raw)],
+['상한액 / 하한액', `${won(r.upper)} / ${won(r.lower)}`, `${year}년 퇴사 기준`],
+['하루 금액', won(r.daily), '', 1],
+['받는 날수', r.days + '일', `${v.age >= 50 || v.disabled ? '50세 이상·장애인' : '50세 미만'} · 가입 ${WC.fmt.months(insured)}`],
+['총액', won(r.total), '', 1],
+['받을 수 있는 기한', ymd(r.deadline), '퇴사 다음 날부터 12개월. 늦게 신청하면 남은 날을 못 받아요'],
+],
+notes,
+};
+};
+})(globalThis);
+(function () {
+'use strict';
+const WC = globalThis.WC;
+const form = document.getElementById('calc');
+const out = document.getElementById('out');
+const bar = document.getElementById('bar');
+if (!form || !WC || !WC.view) return;
+const { comma, korean } = WC.fmt;
+const MAX = 1e10; // 100억 원
+const el = (tag, cls, text) => {
+const e = document.createElement(tag);
+if (cls) e.className = cls;
+if (text != null) e.textContent = text;
+return e;
+};
+const digits = (s) => s.replace(/[^\d]/g, '');
+const readOne = (i) => {
+const t = i.dataset.t, raw = i.value.trim();
+if (i.type === 'checkbox') return i.checked;
+if (t === 'money') return raw === '' ? ('null' in i.dataset ? null : 0) : Math.min(MAX, +digits(raw));
+if (t === 'int') return raw === '' ? null : +digits(raw);
+if (t === 'num') return raw === '' ? null : Math.max(0, parseFloat(raw) || 0);
+if (t === 'date') return WC.core.parseDate(raw);
+return raw;
+};
+const values = () => {
+const v = {};
+for (const i of form.querySelectorAll('[data-k]')) {
+if (i.closest('[data-list]')) continue;
+if (i.type === 'radio') { if (i.checked) v[i.dataset.k] = i.value; } else v[i.dataset.k] = readOne(i);
+}
+for (const l of form.querySelectorAll('[data-list]')) {
+v[l.dataset.list] = [...l.querySelectorAll('.row')].map((r) => Object.fromEntries([...r.querySelectorAll('[data-k]')].map((i) => [i.dataset.k, readOne(i)])));
+}
+return v;
+};
+const toggle = (v) => {
+for (const e of form.querySelectorAll('[data-show]')) {
+e.hidden = !e.dataset.show.split('&').every((c) => {
+const [k, want] = c.split('=');
+return want.split('|').includes(String(v[k]));
+});
+}
+};
+const formatMoney = (i) => {
+const before = i.value.slice(0, i.selectionStart ?? i.value.length).replace(/[^\d]/g, '').length;
+let d = digits(i.value).replace(/^0+(?=\d)/, '');
+if (+d > MAX) d = String(MAX);
+i.value = d === '' ? '' : comma(+d);
+let pos = 0, seen = 0;
+while (pos < i.value.length && seen < before) if (i.value[pos++] !== ',') seen++;
+if (document.activeElement === i) i.setSelectionRange(pos, pos);
+const read = i.closest('.f')?.querySelector('.read');
+if (read) read.textContent = +d >= 10000 ? korean(+d) : '';
+};
+const table = (t) => {
+const wrap = el(t.fold ? 'details' : 'div', 'tbl');
+wrap.append(el(t.fold ? 'summary' : 'h3', '', t.title));
+const tb = el('table'), hr = el('tr');
+t.head.forEach((h) => { const th = el('th', '', h); th.scope = 'col'; hr.append(th); });
+const head = el('thead'); head.append(hr);
+const body = el('tbody');
+t.rows.forEach((r, n) => {
+const tr = el('tr', t.mark === n ? 'on' : '');
+r.forEach((c, i) => { const td = el(i ? 'td' : 'th', '', c); if (!i) td.scope = 'row'; tr.append(td); });
+body.append(tr);
+});
+tb.append(head, body);
+wrap.append(tb);
+return wrap;
+};
+const draw = (r) => {
+const open = new Set([...out.querySelectorAll('details[open] > summary')].map((s) => s.textContent));
+out.textContent = '';
+out.classList.toggle('empty', !!r.need);
+bar.hidden = !!r.need;
+if (r.need) { out.append(el('p', 'need', r.need)); return; }
+out.append(el('p', 'label', r.label), el('p', 'value ' + (r.tone || ''), r.value));
+if (r.sub) out.append(el('p', 'sub', r.sub));
+const dl = el('dl', 'cards');
+for (const [l, x] of r.cards) { const d = el('div'); d.append(el('dt', '', l), el('dd', '', x)); dl.append(d); }
+out.append(dl);
+for (const [t, s] of r.notes) out.append(el('p', 'note ' + t, s));
+out.append(el('h3', '', '이렇게 계산했어요'));
+const ol = el('ol', 'steps');
+for (const [l, x, why, strong] of r.steps) {
+const li = el('li', strong ? 'strong' : '');
+const left = el('span', 'l', l);
+if (why) left.append(el('small', '', why));
+li.append(left, el('span', 'v', x === '−0원' ? '0원' : x));
+ol.append(li);
+}
+out.append(ol);
+for (const t of r.tables || []) {
+const e = table(t);
+if (open.has(t.title)) e.open = true;
+out.append(e);
+}
+bar.querySelector('.bl').textContent = r.label;
+const bv = bar.querySelector('.bv');
+bv.textContent = r.value;
+bv.className = 'bv ' + (r.tone || '');
+};
+const update = () => {
+const v = values();
+toggle(v);
+let r;
+try { r = WC.view(v); } catch (e) { console.error(e); r = { need: '계산하지 못했어요. 넣은 값을 확인해 주세요.' }; }
+draw(r);
+};
+const addRow = (list) => {
+const rows = list.querySelector('.rows');
+if (rows.children.length >= +list.dataset.max) return null;
+rows.append(list.querySelector('template').content.cloneNode(true));
+const row = rows.lastElementChild;
+const n = rows.children.length;
+row.querySelectorAll('[data-k]').forEach((i) => i.setAttribute('aria-label', `${n}번째 ${i.getAttribute('aria-label')}`));
+list.querySelector('.add').hidden = n >= +list.dataset.max;
+return row;
+};
+const setDefaults = () => {
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+for (const i of form.querySelectorAll('[data-default]')) {
+if (i.dataset.default === 'today') i.value = today;
+if (i.dataset.default === 'year' && +i.value === Math.min(2027, Math.max(2026, now.getFullYear()))) i.checked = true;
+}
+};
+const refreshMoney = () => form.querySelectorAll('[data-t=money]').forEach(formatMoney);
+const clear = () => {
+form.reset();
+form.querySelectorAll('.rows').forEach((r) => { r.textContent = ''; });
+form.querySelectorAll('.add').forEach((b) => { b.hidden = false; });
+setDefaults();
+refreshMoney();
+};
+const example = () => {
+const mode = form.querySelector('[data-k=mode]:checked')?.value;
+clear();
+if (mode) { const m = form.querySelector(`[data-k=mode][value="${mode}"]`); if (m) m.checked = true; }
+for (const i of form.querySelectorAll('[data-ex]')) {
+if (i.closest('template')) continue;
+if (i.type === 'checkbox') i.checked = true;
+else if (i.type === 'radio') i.checked = true;
+else i.value = i.dataset.ex;
+}
+for (const l of form.querySelectorAll('[data-list][data-exrows]')) {
+for (const data of JSON.parse(l.dataset.exrows)) {
+const row = addRow(l);
+for (const [k, x] of Object.entries(data)) row.querySelector(`[data-k=${k}]`).value = x;
+}
+}
+refreshMoney();
+update();
+};
+form.addEventListener('input', (e) => {
+if (e.target.dataset.t === 'money') formatMoney(e.target);
+if (e.target.dataset.t === 'int') e.target.value = digits(e.target.value);
+update();
+});
+form.addEventListener('change', update);
+form.addEventListener('submit', (e) => { e.preventDefault(); out.scrollIntoView({ behavior: 'smooth' }); });
+form.addEventListener('click', (e) => {
+const b = e.target.closest('button');
+if (!b) return;
+if (b.dataset.set) {
+const i = b.closest('.f').querySelector('[data-k]');
+i.value = b.dataset.set;
+if (i.dataset.t === 'money') formatMoney(i);
+} else if (b.classList.contains('add')) addRow(b.closest('[data-list]'))?.querySelector('[data-k]').focus();
+else if (b.classList.contains('del')) {
+const list = b.closest('[data-list]');
+b.closest('.row').remove();
+list.querySelector('.add').hidden = false;
+list.querySelector('.add').focus();
+} else if (b.id === 'ex') return example();
+else if (b.id === 'clear') clear();
+else return;
+update();
+});
+new IntersectionObserver(([x]) => bar.classList.toggle('off', x.isIntersecting || x.boundingClientRect.top < 0), { rootMargin: '0px 0px -90px 0px' }).observe(out);
+bar.addEventListener('click', () => out.scrollIntoView({ behavior: 'smooth' }));
+const q = new URLSearchParams(location.search);
+if (q.has('ads')) document.documentElement.classList.add('show-ads');
+setDefaults();
+const m = q.get('mode') && [...form.querySelectorAll('[data-k=mode]')].find((i) => i.value === q.get('mode'));
+if (m) m.checked = true;
+if (q.has('ex')) example(); else { refreshMoney(); update(); }
+})();</script>
+</body>
+</html>

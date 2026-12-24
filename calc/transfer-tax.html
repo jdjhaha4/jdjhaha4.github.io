@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>양도소득세 계산기 | 주택 양도세·비과세·장기보유특별공제 - 바로셈</title>
+<meta name="description" content="집을 산 값과 판 값, 보유·거주 기간을 넣으면 주택 양도소득세를 계산합니다. 1세대 1주택 비과세, 12억 초과, 2027년 다주택 중과 완화를 반영합니다.">
+<link rel="canonical" href="https://jdjhaha4.github.io/calc/transfer-tax.html">
+<meta property="og:url" content="https://jdjhaha4.github.io/calc/transfer-tax.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로셈">
+<meta property="og:title" content="양도소득세 계산기 | 주택 양도세·비과세·장기보유특별공제 - 바로셈">
+<meta property="og:description" content="집을 산 값과 판 값, 보유·거주 기간을 넣으면 주택 양도소득세를 계산합니다. 1세대 1주택 비과세, 12억 초과, 2027년 다주택 중과 완화를 반영합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#eef2f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230a6448%22%2F%3E%3Cpath%20d%3D%22M8%2012h16M8%2020h16%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#eef2f0;--paper:#fff;--ink:#15211c;--dim:#55635c;--line:#d5ddd8;--main:#0a6448;--soft:#e2efe8;--plus:#0a6448;--minus:#b02a1c;--warn:#fdeedd;--warnink:#7a3d00;--r:10px}*{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}[hidden]{display:none!important}a{color:var(--main)}h1,h2,h3{line-height:1.3;letter-spacing:-.02em;text-wrap:balance}:focus-visible{outline:3px solid #f0a429;outline-offset:2px}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}.top{padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.top .name{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.03em}.top .all{font-size:15px;padding:8px 0}h1{font-size:26px;margin:10px 0 6px}.lead{margin:0 0 18px;color:var(--dim);max-width:44em}.grid{display:grid;gap:18px}form{background:var(--paper);border-radius:var(--r);padding:16px;min-width:0}.tools{display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px}button{font:inherit;cursor:pointer}.tools button,.chips button,.add,.del{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:14px;min-height:36px}.tools button:hover,.chips button:hover,.add:hover,.del:hover{border-color:var(--main)}.f{margin:0 0 16px;min-width:0;border:0;padding:0}.f>label,.f>legend{display:block;font-weight:700;font-size:15px;padding:0;margin-bottom:6px}.in{display:flex;align-items:center;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;padding-right:12px}.in:focus-within{border-color:var(--main);box-shadow:0 0 0 3px var(--soft)}.in input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:18px;padding:11px 12px;text-align:right;font-variant-numeric:tabular-nums;outline:0;color:inherit}.in input::placeholder{color:#7d8a83}.in span{color:var(--dim);font-size:15px}input[type=date],select{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;color:inherit;min-height:50px}.read{margin:4px 2px 0;font-size:14px;color:var(--main);text-align:right}.read:empty{display:none}.help{margin:5px 2px 0;font-size:14px;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg label{flex:1 1 auto;position:relative}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:block;text-align:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;font-size:15px;background:#fff}.seg input:checked+span{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid #f0a429;outline-offset:2px}.check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px}.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--main)}.check small{display:block;color:var(--dim);font-size:14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}form details{border-top:1px solid var(--line)}form summary{padding:13px 2px;font-weight:700;cursor:pointer}form summary small{font-weight:400;color:var(--dim);font-size:14px;margin-left:6px}form details[open]{padding-bottom:4px}.row{display:flex;gap:8px;margin-bottom:8px;align-items:center}.row select{flex:1;min-width:0}.row .in{flex:1.2;min-width:0}.wide .row{flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}.wide .row select{flex:1 0 100%}.wide .row .in:nth-of-type(1){flex:1 0 100%}.del{flex:none}.side{min-width:0}#out{background:var(--paper);border-radius:var(--r) var(--r) 0 0;padding:20px 18px 28px;position:relative;--z:radial-gradient(circle at 8px 100%,#0000 6px,#000 6.5px) 0 0/16px 100%;-webkit-mask:var(--z);mask:var(--z)}#out.empty{color:var(--dim);text-align:center;padding:40px 18px 48px}#out p{margin:0}#out h3{font-size:16px;margin:22px 0 4px}.label{font-weight:700}.value{font-size:clamp(28px,9vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}.plus{color:var(--plus)}.minus{color:var(--minus)}.sub{color:var(--dim);font-size:15px}.cards{display:flex;flex-wrap:wrap;gap:0 14px;margin:16px 0 14px;border-block:1px dashed #a9b6af}.cards div{padding:10px 0;flex:1 1 auto}.cards dt{font-size:13px;color:var(--dim)}.cards dd{margin:0;font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}#out .note{font-size:14.5px;line-height:1.55;padding:9px 12px;border-radius:8px;background:#f1f4f2;margin-bottom:8px}#out .note.warn{background:var(--warn);color:var(--warnink)}#out .note.good{background:var(--soft);color:#07452f}.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #e8edea;font-size:15px}.steps small{display:block;color:var(--dim);font-size:13px;line-height:1.45}.steps .v{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.steps .strong{font-weight:700}.steps .strong small{font-weight:400}.tbl{margin-top:6px}.tbl summary{font-weight:700;padding:12px 0;cursor:pointer;border-bottom:1px solid #e8edea}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px 4px;border-bottom:1px solid #e8edea;text-align:right;font-weight:400}th:first-child{text-align:left}thead th{color:var(--dim);font-size:13px}tr.on{background:var(--soft)}tr.on th,tr.on td{font-weight:700}#bar{position:fixed;inset:auto 0 0;z-index:5;border:0;width:100%;background:var(--ink);color:#fff;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;transition:transform .18s}#bar.off{transform:translateY(110%);visibility:hidden}#bar .bl{font-size:14px}#bar .bv{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}#bar .bv.minus{color:#ffb4a8}#bar .bv.plus{color:#9be3c3}.text{max-width:720px;margin:34px 0 0}.text h2{font-size:20px;margin:30px 0 8px}.text h3{font-size:16px;margin:16px 0 2px}.text p{margin:0 0 10px}.scroll{overflow-x:auto;background:var(--paper);border-radius:var(--r);padding:4px 14px}.base td,.base th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;font-size:14.5px}.base tr:last-child>*{border-bottom:0}.base thead th{white-space:nowrap}.date{white-space:nowrap}.rel{list-style:none;padding:0;margin:0;background:var(--paper);border-radius:var(--r)}.rel li+li{border-top:1px solid #e8edea}.rel a{display:block;padding:13px 16px;text-decoration:none;color:var(--ink);font-weight:700}.rel a:hover{color:var(--main)}.rel small{display:block;font-weight:400;color:var(--dim);font-size:14px}.app{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:var(--r);padding:16px;margin-top:30px;max-width:720px}.app img{width:60px;height:60px;border-radius:14px;flex:none}.app h2{font-size:17px;margin:0 0 2px}.app p{margin:0;font-size:15px;color:var(--dim)}.app a{display:inline-block;margin-top:9px;background:var(--main);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px;font-size:15px}.near{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:var(--r);padding:11px 14px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}.near img{border-radius:9px;flex:none}.near small{display:block;font-weight:400;font-size:13px;color:var(--dim)}#out.empty+.near{display:none}.care{max-width:720px;font-size:14px;color:var(--dim);margin:26px 0 0}footer{margin-top:40px;border-top:1px solid var(--line);padding:18px 0 96px;font-size:14px;color:var(--dim)}footer a{margin-right:14px}.ad{display:none}.show-ads .ad{display:grid;place-items:center;min-height:250px;margin:28px 0;border:2px dashed #9aa8a0;border-radius:var(--r);color:var(--dim);max-width:720px;font-size:14px;text-align:center}.home h1{font-size:28px}.home h2{font-size:17px;margin:28px 0 8px}.home .eg{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:4px;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--main)}.home .eg small{font-size:13.5px}.home .eg b{white-space:nowrap}@media(max-width:599px){.base thead{display:none}.base tr{display:block;padding:10px 0;border-bottom:1px solid #e8edea}.base tr:last-child{border:0}.base td,.base th{display:block;padding:0;border:0}.base th{font-weight:700}.base .date::before{content:"확인한 날 "}.base .date{color:var(--dim)}.base.plain tr{display:flex}.base.plain tr>*{flex:1}}@media(min-width:860px){h1{font-size:32px}.home h1{font-size:34px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:24px}form{padding:22px}#out{padding:26px 26px 34px}#bar{display:none}.home .cols{columns:2;column-gap:24px}.home .cols section{break-inside:avoid;padding-top:28px}.home .cols h2{margin-top:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{form,#bar,.app,.near,footer,.rel{display:none}body{background:#fff}}.guide h2{font-size:20px;margin:26px 0 8px}.guide h3{font-size:16px;margin:16px 0 4px}.guide h4{font-size:15px;margin:12px 0 2px}.guide .meta{color:var(--dim);font-size:14px;margin:-4px 0 14px}.guide ul,.guide ol{margin:0 0 12px;padding-left:22px}.guide li{margin:3px 0}.guide blockquote{margin:12px 0;padding:8px 14px;background:var(--paper);border-left:4px solid var(--main);border-radius:var(--r);font-size:15px}.guide blockquote p{margin:4px 0}.guide pre{background:var(--paper);padding:12px 14px;border-radius:var(--r);overflow-x:auto;font-size:14px;line-height:1.6;white-space:pre-wrap}.gt{border-collapse:collapse;min-width:100%}.gt th,.gt td{overflow-wrap:normal;text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #e8edea;font-size:14px}.gt thead th{white-space:nowrap}.gt tr:last-child>*{border-bottom:0}.guide a{word-break:break-all}.guide .scroll{margin:0 0 14px}@media(max-width:599px){.guide .scroll{padding:4px 10px}.gt th,.gt td{font-size:13px;padding-right:8px}.gt tr>:last-child{padding-right:0}.gt thead th{white-space:normal}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"양도소득세 계산기","description":"집을 산 값과 판 값, 보유·거주 기간을 넣으면 주택 양도소득세를 계산합니다. 1세대 1주택 비과세, 12억 초과, 2027년 다주택 중과 완화를 반영합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-24","url":"https://jdjhaha4.github.io/calc/transfer-tax.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"언제까지 신고해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"예정신고는 판 날(잔금일)이 속한 달의 말일부터 2개월 안이에요. 기한을 넘기면 가산세가 붙어요."}},{"@type":"Question","name":"중과 유예는 지금 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"유예 적용은 계약일과 잔금일 요건이 복잡해서 계산에 넣지 않았어요. 해당될 것 같으면 ‘중과 배제·유예 대상’을 켜서 중과 없이 계산해 보고, 세무서나 세무사에게 확인하세요."}},{"@type":"Question","name":"2027년에 팔면 세금이 줄어드나요?","acceptedAnswer":{"@type":"Answer","text":"조정대상지역에 있는 다주택이라면 중과가 +20·+30%p에서 +5·+10%p로 낮아져 줄어들 수 있어요. 10년 이상 거주한 1주택도 기본공제가 커져요. 그 밖에는 2026년과 거의 같아요. 파는 날을 바꿔 넣어 비교해 보세요."}},{"@type":"Question","name":"분양권·입주권·토지도 되나요?","acceptedAnswer":{"@type":"Answer","text":"이 계산은 주택만 다뤄요. 분양권은 보유 기간에 따라 세율이 다르고, 토지는 장기보유 공제가 달라요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"바로셈","item":"https://jdjhaha4.github.io/calc/"},{"@type":"ListItem","position":2,"name":"양도소득세 계산기","item":"https://jdjhaha4.github.io/calc/transfer-tax.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="name" href="index.html">바로셈</a><a class="all" href="index.html">계산기 모두 보기</a></header>
+<main>
+<h1>양도소득세 계산기</h1>
+<p class="lead">집을 팔 때 내는 양도소득세를 계산해요. 1세대 1주택 비과세와 장기보유특별공제, 다주택 중과와 2027년에 바뀌는 규정까지 구분해서 보여 줘요.</p>
+<div class="grid">
+<form id="calc" novalidate>
+<div class="tools"><button type="button" id="ex">예시 넣기</button><button type="button" id="clear">지우기</button></div>
+<div class="f"><label for="transfer-tax-acquireDate">산 날 (취득일)</label><input type="date" min="1970-01-01" max="2060-12-31" id="transfer-tax-acquireDate" data-k="acquireDate" data-t="date" data-ex="2019-03-15"></div><div class="f"><label for="transfer-tax-acquirePrice">산 값 (취득 금액)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="transfer-tax-acquirePrice" data-k="acquirePrice" data-t="money" data-ex="500000000" placeholder="500,000,000" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p></div><div class="f"><label for="transfer-tax-transferDate">파는 날 (잔금일)</label><input type="date" min="1970-01-01" max="2060-12-31" id="transfer-tax-transferDate" data-k="transferDate" data-t="date" data-ex="2026-12-20" data-default="today"></div><div class="f"><label for="transfer-tax-transferPrice">파는 값 (양도 금액)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="transfer-tax-transferPrice" data-k="transferPrice" data-t="money" data-ex="900000000" placeholder="900,000,000" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p></div><div class="f"><label for="transfer-tax-expenses">필요경비 (취득세·중개수수료·새시 등)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="transfer-tax-expenses" data-k="expenses" data-t="money" data-ex="20000000" aria-describedby="transfer-tax-expenses-h" placeholder="0" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p><p class="help" id="transfer-tax-expenses-h">살 때와 팔 때 낸 취득세, 중개수수료, 집을 고친 큰 공사비예요. 영수증이 있는 것만 넣으세요.</p></div><fieldset class="f"><legend>세대의 집 상황</legend><div class="seg"><label><input type="radio" name="transfer-tax-situation" value="one" data-k="situation" data-t="seg" checked><span>1세대 1주택</span></label><label><input type="radio" name="transfer-tax-situation" value="multi" data-k="situation" data-t="seg" data-ex="1"><span>여러 채 (다주택)</span></label></div></fieldset><div class="f"><label for="transfer-tax-residenceMonths">실제 산 기간 (거주)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="transfer-tax-residenceMonths" data-k="residenceMonths" data-t="int" data-ex="0" aria-describedby="transfer-tax-residenceMonths-h" placeholder="0" maxlength="3"><span aria-hidden="true">개월</span></div><p class="help" id="transfer-tax-residenceMonths-h">직접 살았던 기간이에요. 조정대상지역 취득이면 2년(24개월) 거주가 필요해요.</p></div><label class="check" data-show="situation=one"><input type="checkbox" data-k="regulatedAtAcquire" data-t="check"><span>살 때 조정대상지역이었어요<small>2017년 8월 3일 이후 취득한 경우 비과세에 거주 2년이 필요해요</small></span></label><div class="f" data-show="situation=multi"><label for="transfer-tax-homes">파는 때 세대가 가진 주택 수</label><select id="transfer-tax-homes" data-k="homes" data-t="select" data-ex="2" name="homes"><option value="2">2주택</option><option value="3">3주택 이상</option></select></div><label class="check" data-show="situation=multi"><input type="checkbox" data-k="regulatedAtTransfer" data-t="check"><span>파는 집이 조정대상지역에 있어요</span></label><label class="check" data-show="situation=multi"><input type="checkbox" data-k="heavyExempt" data-t="check"><span>중과 배제·유예 대상이에요<small>장기임대주택 등 중과를 빼 주는 경우나 계약일 기준 유예예요. 확실하지 않으면 켜지 마세요</small></span></label><label class="check" data-show="situation=multi"><input type="checkbox" data-k="filedFrom2027" data-t="check"><span>2027년 1월 1일 이후에 신고해요<small>2026년 5월 10일~12월 31일에 판 집에만 쓰여요. 2027년에 예정신고나 확정신고(5월)를 하면 낮춘 중과를 적용해요</small></span></label>
+<p class="help">입력한 값은 저장하거나 보내지 않아요.</p>
+</form>
+<div class="side"><section id="out" class="empty" aria-label="계산 결과"><p class="need">자바스크립트를 켜면 계산할 수 있어요.</p></section></div>
+</div>
+<p class="care">세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p>
+<!-- 광고 자리 1: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="1">광고 자리 1</div>
+<section class="text">
+<h2>계산 근거</h2>
+<h3>양도차익</h3><p>판 값에서 산 값과 필요경비를 빼요. 12억 원을 넘는 1세대 1주택은 넘는 비율만큼만 과세해요.</p>
+<h3>장기보유특별공제</h3><p>3년 이상 보유하면 일반은 1년에 2%(최대 30%), 1세대 1주택으로 2년 이상 살았으면 보유 연 4%와 거주 연 4%를 합쳐 최대 80%예요. 다주택 중과 대상은 받을 수 없어요.</p>
+<h3>2027년에 바뀌는 것</h3><p>10년 이상 거주한 1세대 1주택을 30억 원 이하로 팔면 기본공제가 250만 원에서 2,500만 원으로 커져요. 2026년 5월 10일~12월 31일에 판 다주택도 2027년에 예정신고나 확정신고를 하면 낮춘 중과를 써요. 10월까지 판 집은 예정신고 기한이 2026년에 끝나서 2027년 5월 확정신고 때예요. 대상 주택을 정하는 시행령은 아직 나오지 않았어요.</p>
+<h3>2028년에 바뀌는 것</h3><p>1주택 공제는 2028년에 보유 연 2%와 거주 연 6%, 2029년부터 거주 연 8%로 바뀌어요(최대 80%). 그 밖의 주택은 거주 연 2%가 중심이에요. 공제 금액에 한도(2028년 20억 원, 그 뒤 10억 원)도 생겨요.</p>
+<h3>세율</h3><p>기본공제 250만 원을 빼고 6~45% 누진세율을 곱해요. 다주택 중과는 2주택 +20%p, 3주택 이상 +30%p예요. 2027년에 파는 집은 +5%p와 +10%p, 2028년은 +10%p와 +15%p로 낮아져요. 보유 2년 미만은 60~70% 세율과 비교해 큰 쪽을 써요. 양도소득세의 10%는 지방소득세예요.</p>
+
+<h2>기준값과 출처</h2>
+<div class="scroll"><table class="base"><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">출처</th><th scope="col">확인한 날</th></tr></thead><tbody><tr><th scope="row">기본세율</th><td>6~45% (8구간)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">소득세법</a> 제55조·제104조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">양도소득 기본공제</th><td>연 250만 원. 2027년부터 10년 이상 거주한 30억 원 이하 1주택은 2,500만 원</td><td><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829" rel="noopener" target="_blank">소득세법 제22151호 (2026-12-22 공포)</a> 제103조 제1항, 부칙 제13조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">1세대 1주택 비과세</th><td>2년 보유 (조정대상지역 취득은 2년 거주), 12억 원 이하</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">소득세법</a> 제89조, 시행령 제154조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">장기보유특별공제</th><td>일반 연 2% (최대 30%), 1주택 보유 4%+거주 4% (최대 80%)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">소득세법</a> 제95조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">다주택 중과</th><td>2주택 +20%p, 3주택 이상 +30%p</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">소득세법</a> 제104조. 유예 대상 여부는 직접 확인해야 해요</td><td class="date">2026-12-23</td></tr><tr><th scope="row">다주택 중과 한시 완화</th><td>2027년 양도 +5·+10%p, 2028년 양도 +10·+15%p</td><td><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829" rel="noopener" target="_blank">소득세법 제22151호 (2026-12-22 공포)</a> 제104조 제8항. 대상 주택은 시행령(미제정)</td><td class="date">2026-12-24</td></tr><tr><th scope="row">2026년 5월 10일~12월 31일 양도</th><td>2027년 이후 예정신고나 확정신고를 하면 +5·+10%p</td><td><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829" rel="noopener" target="_blank">소득세법 제22151호 (2026-12-22 공포)</a> 부칙 제14조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">지방소득세 중과</th><td>2주택 +2%p, 3주택 이상 +3%p (완화 없음)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">지방세법</a> 제103조의3 제10항</td><td class="date">2026-12-23</td></tr><tr><th scope="row">2028년 장기거주 소득공제</th><td>1주택 최대 80%, 한도 2028년 20억·2029년부터 10억 원</td><td><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=292829" rel="noopener" target="_blank">소득세법 제22151호 (2026-12-22 공포)</a> 제95조, 2028년 1월 1일 시행</td><td class="date">2026-12-23</td></tr><tr><th scope="row">단기 보유</th><td>1년 미만 70%, 2년 미만 60% (주택)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">소득세법</a> 제104조</td><td class="date">2026-12-23</td></tr></tbody></table></div>
+<h2>자주 묻는 질문</h2>
+<h3>언제까지 신고해야 하나요?</h3><p>예정신고는 판 날(잔금일)이 속한 달의 말일부터 2개월 안이에요. 기한을 넘기면 가산세가 붙어요.</p>
+<h3>중과 유예는 지금 어떻게 되나요?</h3><p>유예 적용은 계약일과 잔금일 요건이 복잡해서 계산에 넣지 않았어요. 해당될 것 같으면 ‘중과 배제·유예 대상’을 켜서 중과 없이 계산해 보고, 세무서나 세무사에게 확인하세요.</p>
+<h3>2027년에 팔면 세금이 줄어드나요?</h3><p>조정대상지역에 있는 다주택이라면 중과가 +20·+30%p에서 +5·+10%p로 낮아져 줄어들 수 있어요. 10년 이상 거주한 1주택도 기본공제가 커져요. 그 밖에는 2026년과 거의 같아요. 파는 날을 바꿔 넣어 비교해 보세요.</p>
+<h3>분양권·입주권·토지도 되나요?</h3><p>이 계산은 주택만 다뤄요. 분양권은 보유 기간에 따라 세율이 다르고, 토지는 장기보유 공제가 달라요.</p>
+</section>
+<!-- 광고 자리 2: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="2">광고 자리 2</div>
+
+<section class="text"><h2>이어서 계산하기</h2><ul class="rel"><li><a href="acquisition-tax.html">취득세 계산기<small>집 사면 취득세 얼마</small></a></li><li><a href="gift-tax.html">증여세 계산기<small>자녀에게 증여하면 세금 얼마</small></a></li><li><a href="brokerage.html">부동산 중개수수료 계산기<small>집 사고팔 때 중개수수료 얼마</small></a></li></ul></section>
+<section class="app"><img src="icons/realestatenote.png" alt="" width="60" height="60"><div><h2>부동산세금노트 앱</h2><p>언제 팔면 세금이 줄어드는지 날짜별로 비교하고, 신고 기한을 알림으로 받아요.</p><a href="https://play.google.com/store/apps/details?id=com.jjdev.realestate_tax_note&amp;referrer=utm_source%3Dwebcalc%26utm_medium%3Dweb%26utm_campaign%3Dtransfer-tax" rel="noopener" target="_blank">Google Play에서 설치</a></div></section>
+</main>
+<footer><a href="guides.html">안내 글</a><a href="about.html">사이트 안내·개인정보</a><p>세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p></footer>
+</div>
+<button type="button" id="bar" class="off" hidden><span class="bl"></span><span class="bv"></span></button>
+<script>(function (g) {
+'use strict';
+const WC = (g.WC = g.WC || {});
+const idiv = (a, b) => (a - (a % b)) / b + 0;
+const mulDiv = (factors, d) => {
+const p = factors.reduce((a, b) => a * b, 1);
+if (Math.abs(p) <= Number.MAX_SAFE_INTEGER) return idiv(p, d);
+return Number(factors.reduce((a, b) => a * BigInt(b), 1n) / BigInt(d));
+};
+const rateOf = (milli, amount) => mulDiv([amount, milli], 100000);
+const floorTo10 = (v) => Math.trunc((v + 1e-6) / 10) * 10;
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+const DAY = 86400000;
+const date = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+const parseDate = (s) => {
+const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+if (!m || +m[1] < 1900) return null; // Date.UTC는 0~99년을 1900년대로 바꾼다. 연도를 치는 중인 값도 거른다
+const d = date(+m[1], +m[2], +m[3]);
+return d.getUTCMonth() + 1 === +m[2] && d.getUTCDate() === +m[3] ? d : null;
+};
+const iso = (d) => d.toISOString().slice(0, 10);
+const lastDay = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+const addDays = (d, n) => new Date(d.getTime() + n * DAY);
+const daysBetween = (a, b) => Math.round((b - a) / DAY);
+const addMonths = (d, n, day) => {
+const total = d.getUTCFullYear() * 12 + d.getUTCMonth() + n;
+const y = Math.floor(total / 12);
+const m = total - y * 12 + 1;
+return date(y, m, Math.min(day || d.getUTCDate(), lastDay(y, m)));
+};
+const fullMonthsBetween = (a, b) => {
+let m = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+if (b.getUTCDate() < a.getUTCDate()) m -= 1;
+return m;
+};
+const fullYearsBetween = (a, b) => idiv(fullMonthsBetween(a, b), 12);
+const anniversary = (d, n) => addMonths(d, n * 12);
+const BRACKETS = [
+[14000000, 6000, 0],
+[50000000, 15000, 1260000],
+[88000000, 24000, 5760000],
+[150000000, 35000, 15440000],
+[300000000, 38000, 19940000],
+[500000000, 40000, 25940000],
+[1000000000, 42000, 35940000],
+[Infinity, 45000, 65940000],
+];
+const bracketOf = (base) => BRACKETS.find((b) => base <= b[0]);
+const incomeTax = (base) => {
+if (base <= 0) return 0;
+const b = bracketOf(base);
+return Math.max(0, rateOf(b[1], base) - b[2]);
+};
+WC.core = {
+idiv, mulDiv, rateOf, floorTo10, clamp,
+date, parseDate, iso, lastDay, addDays, daysBetween, addMonths,
+fullMonthsBetween, fullYearsBetween, anniversary,
+BRACKETS, bracketOf, incomeTax,
+};
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const C = WC.core;
+const { idiv, floorTo10 } = C;
+const R = {
+incomeBrackets: [[14000000, 6, 0], [50000000, 15, 1260000], [88000000, 24, 5760000], [150000000, 35, 15440000], [300000000, 38, 19940000], [500000000, 40, 25940000], [1000000000, 42, 35940000], [Infinity, 45, 65940000]],
+giftBrackets: [[100000000, 10, 0], [500000000, 20, 10000000], [1000000000, 30, 60000000], [3000000000, 40, 160000000], [Infinity, 50, 460000000]],
+firstHomeReliefCap: 2000000, firstHomeReliefCapSmall: 3000000, firstHomePriceCap: 1200000000, highPriceThreshold: 1200000000, basicDeduction: 2500000,
+surcharge2: 20, surcharge3: 30, oneHouseHoldPerYear: 4, oneHouseResidePerYear: 4, oneHouseMax: 80, generalPerYear: 2, generalMax: 30, giftFilingCreditPercent: 3,
+reliefs: [[20270101, 20271231, 5, 10], [20280101, 20281231, 10, 15]],
+reliefRetro: [20260510, 20261231, 5, 10],
+reliefMinHoldYears: 2, // 대상 주택은 시행령에 맡겼고 아직 없다. 정부 발표의 '보유 2년'을 쓴다
+longResideFrom: 20270101, longResideMonths: 120, longResidePriceCap: 3000000000, longResideDeduction: 25000000,
+ltdPeriods: [
+{ from: 20290101, oneHold: [0, 0], oneReside: [8, 80], genHold: [0, 0], genReside: [2, 30], cap: 1000000000 },
+{ from: 20280101, oneHold: [2, 20], oneReside: [6, 60], genHold: [1, 15], genReside: [2, 30], cap: 2000000000 },
+],
+};
+const ymdInt = (d) => d.getUTCFullYear() * 10000 + (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+const floorTo = (v, u) => v - (v % u);
+const progressive = (base, brackets, sur = 0) => {
+if (base <= 0) return 0;
+const b = brackets.find((x) => base <= x[0]);
+return idiv(base * (b[1] + sur), 100) - b[2];
+};
+const endOfMonthPlus = (d, n) => {
+const t = d.getUTCFullYear() * 12 + d.getUTCMonth() + n;
+const y = Math.floor(t / 12), m = t - y * 12 + 1;
+return C.date(y, m, C.lastDay(y, m));
+};
+const baseRateBp = (p) => {
+if (p <= 600000000) return 100;
+if (p > 900000000) return 300;
+return idiv((p * 200 - 90000000000) * 2 + 300000000, 600000000);
+};
+const acquisition = (i) => {
+const { price, method = 'purchase', homesAfter = 1, regulated = false, over85 = false, firstHome = false, firstHome300 = false, temporaryTwoHomes = false, giftSurcharge = false } = i;
+let rate, eduRate, ruralRate, surcharged = false;
+if (method === 'purchase') {
+const h = homesAfter;
+const heavy8 = regulated ? (h === 2 && !temporaryTwoHomes) : h === 3;
+const heavy12 = regulated ? h >= 3 : h >= 4;
+if (heavy12) { rate = 1200; eduRate = 40; ruralRate = 100; surcharged = true; }
+else if (heavy8) { rate = 800; eduRate = 40; ruralRate = 60; surcharged = true; }
+else { rate = baseRateBp(price); eduRate = 0; ruralRate = 20; }
+} else if (method === 'gift') {
+if (giftSurcharge) { rate = 1200; eduRate = 40; ruralRate = 100; surcharged = true; } else { rate = 350; eduRate = 30; ruralRate = 20; }
+} else { rate = 280; eduRate = 16; ruralRate = 20; }
+const acq = floorTo(idiv(price * rate, 10000), 10);
+const edu = method === 'purchase' && !surcharged ? floorTo(idiv(acq, 10), 10) : floorTo(idiv(price * eduRate, 10000), 10);
+const rural = over85 ? floorTo(idiv(price * ruralRate, 10000), 10) : 0;
+let relief = 0;
+if ((firstHome || firstHome300) && method === 'purchase' && homesAfter === 1 && price <= R.firstHomePriceCap) relief = Math.min(acq, firstHome300 ? R.firstHomeReliefCapSmall : R.firstHomeReliefCap); // 지특법 제36조의3 제1항 제1호·제2호
+return { rateBp: rate, acquisitionTax: acq, relief, educationTax: edu, ruralTax: rural, surcharged, total: acq - relief + edu + rural, eduRate, ruralRate };
+};
+const SALE = [[50000000, 60, 250000], [200000000, 50, 800000], [900000000, 40, null], [1200000000, 50, null], [1500000000, 60, null], [Infinity, 70, null]];
+const LEASE = [[50000000, 50, 200000], [100000000, 40, 300000], [600000000, 30, null], [1200000000, 40, null], [1500000000, 50, null], [Infinity, 60, null]];
+const brokerage = (type, price, monthlyRent = 0, withVat = false) => {
+let amount = price, converted = false;
+if (type === 'monthly') {
+amount = price + monthlyRent * 100;
+if (amount < 50000000) amount = price + monthlyRent * 70;
+converted = true;
+}
+const t = (type === 'sale' ? SALE : LEASE).find((x) => x[0] === Infinity || amount < x[0]);
+let fee = idiv(amount * t[1], 10000);
+const raw = fee;
+if (t[2] !== null && fee > t[2]) fee = t[2];
+const vat = withVat ? idiv(fee, 10) : 0;
+return { dealAmount: amount, converted, rateBp: t[1], cap: t[2], raw, fee, vat, total: fee + vat };
+};
+const GIFT_LIMIT = { spouse: 600000000, parentToAdult: 50000000, parentToMinor: 20000000, childToParent: 50000000, otherRelative: 10000000, other: 0 };
+const MARRIAGE_BIRTH = 100000000;
+const gift = ({ date, amount, relation, priorAmount = 0, priorTax = 0, priorDate = null, marriageBirth = 0, fileOnTime = true }) => {
+const total = amount + priorAmount;
+const limit = GIFT_LIMIT[relation];
+let mb = Math.min(marriageBirth, MARRIAGE_BIRTH);
+let deduction = Math.min(total, limit);
+const afterBasic = total - deduction;
+if (mb > afterBasic) mb = afterBasic;
+deduction += mb;
+let base = total - deduction;
+if (base < 500000) base = 0;
+const computed = progressive(base, R.giftBrackets);
+const credit = Math.min(priorTax, computed);
+const filing = fileOnTime ? idiv((computed - credit) * R.giftFilingCreditPercent, 100) : 0;
+const used = Math.min(total, limit);
+const first = priorAmount > 0 && priorDate ? priorDate : date;
+return {
+total, limit, deduction, marriageBirth: mb, taxBase: base, computed, priorTaxCredit: credit, filingCredit: filing, tax: computed - credit - filing,
+remainingDeduction: limit - used, renewalDate: C.anniversary(first, 10), deadline: endOfMonthPlus(date, 3),
+};
+};
+const transfer = (i) => {
+const { acquireDate, acquirePrice, transferDate, transferPrice, expenses = 0, residenceMonths = 0, oneHouse = true, regulatedAtAcquire = false, homes = 1, regulatedAtTransfer = false, heavyExempt = false, filedFrom2027 = false } = i;
+const day = ymdInt(transferDate);
+const hold = Math.max(0, C.fullYearsBetween(acquireDate, transferDate));
+const holdDays = C.daysBetween(acquireDate, transferDate);
+const resideYears = idiv(residenceMonths, 12);
+const deadline = endOfMonthPlus(transferDate, 2);
+const gain = Math.max(0, transferPrice - acquirePrice - expenses);
+const heldTwo = transferDate >= C.anniversary(acquireDate, 2);
+const residedTwo = residenceMonths >= 24;
+const exemptOk = oneHouse && heldTwo && (!regulatedAtAcquire || residedTwo);
+const heavy = !oneHouse && !heavyExempt && regulatedAtTransfer && homes >= 2;
+const fullSurcharge = !heavy ? 0 : homes >= 3 ? R.surcharge3 : R.surcharge2;
+const within = (x) => day >= x[0] && day <= x[1];
+const reliefHeld = heavy && transferDate >= C.anniversary(acquireDate, R.reliefMinHoldYears);
+const canFile2027 = reliefHeld && within(R.reliefRetro);
+const relief = !reliefHeld ? null : filedFrom2027 && canFile2027 ? R.reliefRetro : R.reliefs.find(within) || null;
+const surcharge = relief ? relief[homes >= 3 ? 3 : 2] : fullSurcharge;
+const out = (kind, o = {}) => ({ kind, holdingYears: hold, gain, taxableGain: 0, ltdPercent: 0, ltd: 0, taxBase: 0, incomeTax: 0, localTax: 0, total: 0, deadline, surcharge, fullSurcharge, relief: !!relief, canFile2027, totalWithoutRelief: null, longReside: false, basic: R.basicDeduction, ltdRule: 0, ltdCapped: false, residedTwo, exemptOk, ...o });
+let taxable = gain, kind = heavy ? 'heavy' : 'general';
+if (exemptOk) {
+if (transferPrice <= R.highPriceThreshold) return out('exempt');
+taxable = C.mulDiv([gain, transferPrice - R.highPriceThreshold], transferPrice);
+kind = 'highPriceOneHouse';
+}
+let ltdPct = 0, ltdHold = 0, ltdReside = 0;
+const period = R.ltdPeriods.find((x) => day >= x.from);
+if (hold >= 3 && !heavy && period) {
+const pct = (years, [per, max]) => Math.min(years * per, max);
+const one = exemptOk && residedTwo;
+ltdHold = pct(hold, one ? period.oneHold : period.genHold);
+ltdReside = residedTwo ? pct(resideYears, one ? period.oneReside : period.genReside) : 0;
+ltdPct = one ? ltdHold + ltdReside : Math.max(ltdHold, ltdReside);
+} else if (hold >= 3 && !heavy) {
+if (exemptOk && residedTwo) {
+ltdHold = Math.min(hold, 10) * R.oneHouseHoldPerYear;
+ltdReside = (resideYears >= 3 ? Math.min(resideYears, 10) : 2) * R.oneHouseResidePerYear;
+ltdPct = Math.min(ltdHold + ltdReside, R.oneHouseMax);
+} else ltdPct = Math.min(hold * R.generalPerYear, R.generalMax);
+}
+let ltd = idiv(taxable * ltdPct, 100);
+const ltdCapped = !!period && ltd > period.cap;
+if (ltdCapped) ltd = period.cap;
+const longReside = exemptOk && day >= R.longResideFrom && residenceMonths >= R.longResideMonths && transferPrice <= R.longResidePriceCap;
+const basic = longReside ? R.longResideDeduction : R.basicDeduction;
+const base = Math.max(0, taxable - ltd - basic);
+let tax = progressive(base, R.incomeBrackets, surcharge);
+let shortPct = 0, shortTax = 0;
+if (holdDays < 730) {
+shortPct = hold < 1 ? 70 : 60;
+shortTax = idiv(base * shortPct, 100);
+if (shortTax > tax) { tax = shortTax; kind = 'shortTerm'; }
+}
+let local = floorTo(idiv(tax, 10), 10), totalWithoutRelief = null;
+if (relief) {
+const fullTax = progressive(base, R.incomeBrackets, fullSurcharge);
+local = floorTo(idiv(fullTax, 10), 10);
+totalWithoutRelief = fullTax + local;
+}
+return out(kind, { longReside, basic, totalWithoutRelief, ltdRule: period ? period.from : 0, ltdCapped, taxableGain: taxable, ltdPercent: ltdPct, ltdHold, ltdReside, ltd, taxBase: base, incomeTax: tax, localTax: local, total: tax + local, shortPct, shortTax });
+};
+WC.realty = { R, acquisition, brokerage, gift, transfer, GIFT_LIMIT, endOfMonthPlus, progressive };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const comma = (v) => String(Math.abs(Math.round(v))).replace(/\B(?=(\d{3})+$)/g, ',');
+const won = (v) => (v < 0 ? '−' : '') + comma(v) + '원';
+const korean = (v) => {
+if (!v) return '';
+const eok = Math.floor(v / 1e8), man = Math.floor((v % 1e8) / 1e4), rest = v % 1e4;
+const parts = [];
+if (eok) parts.push(comma(eok) + '억');
+if (man) parts.push(comma(man) + '만');
+return parts.length ? parts.join(' ') + (rest ? ' ' + comma(rest) + '원' : ' 원') : comma(rest) + '원';
+};
+const ymd = (d) => `${d.getUTCFullYear()}년 ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+const trim = (n, digits) => String(+n.toFixed(digits));
+const milli = (m) => trim(m / 1000, 3) + '%';
+const bp = (b) => trim(b / 100, 2) + '%';
+const parseRate = (s, digits) => {
+const m = /^(\d{0,3})(?:\.(\d*))?$/.exec(String(s == null ? '' : s).trim());
+if (!m || (!m[1] && !m[2])) return null;
+return +(m[1] || 0) * 10 ** digits + +((m[2] || '') + '000').slice(0, digits);
+};
+const months = (n) => {
+const y = Math.floor(n / 12), m = n % 12;
+return [y ? y + '년' : '', m ? m + '개월' : ''].filter(Boolean).join(' ') || '0개월';
+};
+WC.fmt = { comma, won, korean, ymd, trim, milli, bp, parseRate, months };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const { won, ymd, korean, comma } = WC.fmt;
+WC.view = (v) => {
+if (!v.acquireDate || !v.transferDate || !v.acquirePrice || !v.transferPrice) return { need: '산 날과 판 날, 산 값과 판 값을 넣으면 양도소득세를 계산해요.' };
+if (v.transferDate < v.acquireDate) return { need: '파는 날이 산 날보다 빨라요. 날짜를 확인해 주세요.' };
+const one = v.situation === 'one';
+const C = WC.core;
+const lived = (until) => Math.min(+v.residenceMonths || 0, Math.max(0, C.fullMonthsBetween(v.acquireDate, until)));
+const input = {
+acquireDate: v.acquireDate, acquirePrice: v.acquirePrice, transferDate: v.transferDate, transferPrice: v.transferPrice, expenses: v.expenses,
+residenceMonths: lived(v.transferDate), oneHouse: one, regulatedAtAcquire: one && v.regulatedAtAcquire,
+homes: one ? 1 : +v.homes || 2, regulatedAtTransfer: !one && v.regulatedAtTransfer, heavyExempt: !one && v.heavyExempt,
+filedFrom2027: !one && !!v.filedFrom2027,
+};
+const r = WC.realty.transfer(input);
+const notes = [];
+const dueIn2026 = r.deadline.getUTCFullYear() < 2027; // 부칙 제14조제2항은 2027년 이후의 예정신고·확정신고에만 쓴다
+const kindText = { exempt: '1세대 1주택 비과세', highPriceOneHouse: '12억 넘는 부분만 과세', general: '일반 과세', heavy: '다주택 중과', shortTerm: '단기 보유 세율' }[r.kind];
+if ((one || r.ltdRule) && +v.residenceMonths > input.residenceMonths) notes.push(['warn', `거주 기간이 보유 기간보다 길어서 보유한 ${input.residenceMonths}개월까지만 넣었어요. 사기 전에 세입자로 산 기간은 빼세요.`]);
+if (r.kind === 'exempt') notes.push(['good', '1세대 1주택 비과세 요건(2년 보유, 조정지역이면 2년 거주)을 채운 12억 이하 거래라 세금이 없어요.']);
+if (one && !r.exemptOk) notes.push(['warn', '비과세 요건을 채우지 못해 일반 과세로 계산했어요. 보유 2년이 안 됐거나, 조정대상지역에서 취득했는데 거주가 2년이 안 된 경우예요.']);
+if (r.kind === 'shortTerm') notes.push(['warn', `보유 2년 미만이라 ${r.shortPct}% 세율이 기본세율보다 커서 그것을 적용했어요.`]);
+if (r.kind === 'heavy') notes.push(['warn', `다주택 중과로 기본세율에 ${r.surcharge}%p를 더했고 장기보유특별공제는 빠져요. 중과 배제·유예 대상인지 꼭 확인하세요.`]);
+if (r.relief) {
+notes.push(['info', `중과를 ${r.fullSurcharge}%p에서 ${r.surcharge}%p로 낮춘 한시 규정(소득세법 제104조 제8항)으로 계산했어요. 어떤 집이 대상인지 정하는 시행령이 아직 없어 2년 이상 보유한 집으로 봤어요. 대상이 아니면 세금은 ${won(r.totalWithoutRelief)}이에요.`]);
+notes.push(['info', '지방소득세의 중과(+2·3%p)는 아직 낮추지 않아서 원래 중과 세율로 계산했어요.']);
+} else if (r.canFile2027) {
+const later = WC.realty.transfer({ ...input, filedFrom2027: true });
+notes.push(['info', `2026년 5월 10일부터 12월 31일 사이에 판 집은 2027년 1월 1일 이후에 신고하면 낮춘 중과(+${later.surcharge}%p)를 쓸 수 있어요. 그러면 세금이 ${won(later.total)}이에요.${dueIn2026 ? '' : ` 신고 기한 ${ymd(r.deadline)}을 넘기면 가산세가 붙으니 2027년 1월 1일부터 기한 사이에 신고하세요.`}`]);
+}
+if (r.canFile2027 && dueIn2026) notes.push(['warn', `이 집은 예정신고 기한이 2026년(${ymd(r.deadline)})에 끝나서, 2027년에 신고하는 것은 5월 확정신고예요. 예정신고를 건너뛰면 가산세가 붙을 수 있으니 기한 안에 예정신고를 하고, 확정신고에서 낮춘 중과로 다시 계산하는 방법을 세무서에 확인하세요.`]);
+if (r.longReside) notes.push(['good', '10년 이상 거주하고 30억 원 이하로 판 1세대 1주택이라 기본공제를 2,500만 원으로 계산했어요. 가족 같은 특수관계인에게 팔면 250만 원이에요. 자세한 조건은 시행령이 나오면 확인하세요.']);
+if (r.ltdRule) notes.push(['info', `2028년부터는 보유보다 거주 기간을 더 쳐 주는 공제로 바뀌어요. 공제 금액은 ${r.ltdRule === 20280101 ? '20억' : '10억'} 원까지예요.${r.ltdCapped ? ' 이 계산은 한도에 걸렸어요.' : ''} 시행령에 따라 달라질 수 있어요.`]);
+const next = WC.realty.transfer({ ...input, transferDate: C.addDays(v.transferDate, 1), residenceMonths: lived(C.addDays(v.transferDate, 1)) });
+if (next.holdingYears > r.holdingYears && next.total !== r.total) notes.push(['warn', `파는 날이 산 날부터 꼭 ${next.holdingYears}년을 하루 앞둔 날이에요. 하루 차이로 세금이 ${won(next.total)}으로 달라지니, 보유 기간 세는 법을 세무서에 확인하고 잔금일을 정하세요.`]);
+notes.push(['info', `예정신고 기한은 ${ymd(r.deadline)}이에요 (양도한 달의 말일부터 2개월).${r.deadline.getUTCDay() % 6 ? '' : ' 이날이 주말이라 다음 평일까지 낼 수 있어요.'}`]);
+const ltdWhy = () => {
+if (!r.ltdPercent) return r.kind === 'heavy' || r.fullSurcharge ? '다주택 중과 대상은 빠져요' : r.holdingYears >= 3 ? '거주 2년이 안 돼 공제가 없어요' : '3년 이상 보유해야 생겨요';
+const cap = r.ltdCapped ? ', 한도 적용' : '';
+if (r.ltdRule) return `${r.ltdPercent}% (보유 ${r.ltdHold}%${r.ltdPercent === r.ltdHold + r.ltdReside ? ' + ' : '와 '}거주 ${r.ltdReside}%${r.ltdPercent === r.ltdHold + r.ltdReside ? '' : ' 중 높은 쪽'}${cap})`;
+return `${r.ltdPercent}%${r.ltdHold ? ` (보유 ${r.ltdHold}% + 거주 ${r.ltdReside}%)` : ' (보유 햇수 × 2%)'}`;
+};
+return {
+label: '내야 하는 세금 합계 (예상)',
+value: won(r.total),
+sub: `${kindText} · 보유 ${r.holdingYears}년 · 양도차익 ${korean(r.gain) || '0원'}`,
+cards: [['양도소득세', won(r.incomeTax)], ['지방소득세', won(r.localTax)], ['과세표준', won(r.taxBase)]],
+steps: [
+['양도차익', won(r.gain), `양도 금액 ${won(v.transferPrice)} − 취득 금액 ${won(v.acquirePrice)} − 필요경비 ${won(v.expenses)}`],
+...(r.kind === 'highPriceOneHouse' ? [['과세되는 양도차익', won(r.taxableGain), '× (양도 금액 − 12억) ÷ 양도 금액']] : []),
+['장기보유특별공제', '−' + won(r.ltd), ltdWhy()],
+['기본공제', '−' + won(Math.min(r.basic, r.taxableGain - r.ltd)), `연 ${comma(r.basic / 10000)}만 원${r.longReside ? ' (10년 이상 거주)' : ''}`],
+['과세표준', won(r.taxBase)],
+['양도소득세', won(r.incomeTax), r.kind === 'heavy' ? `기본세율 + 중과 ${r.surcharge}%p` : r.kind === 'shortTerm' ? `단기 보유 세율 ${r.shortPct}%` : '기본세율 6~45%'],
+['지방소득세', won(r.localTax), r.relief ? `중과를 낮추기 전(+${r.fullSurcharge}%p) 양도소득세의 10%` : '양도소득세의 10%'],
+['세금 합계', won(r.total), '', 1],
+],
+notes,
+};
+};
+})(globalThis);
+(function () {
+'use strict';
+const WC = globalThis.WC;
+const form = document.getElementById('calc');
+const out = document.getElementById('out');
+const bar = document.getElementById('bar');
+if (!form || !WC || !WC.view) return;
+const { comma, korean } = WC.fmt;
+const MAX = 1e10; // 100억 원
+const el = (tag, cls, text) => {
+const e = document.createElement(tag);
+if (cls) e.className = cls;
+if (text != null) e.textContent = text;
+return e;
+};
+const digits = (s) => s.replace(/[^\d]/g, '');
+const readOne = (i) => {
+const t = i.dataset.t, raw = i.value.trim();
+if (i.type === 'checkbox') return i.checked;
+if (t === 'money') return raw === '' ? ('null' in i.dataset ? null : 0) : Math.min(MAX, +digits(raw));
+if (t === 'int') return raw === '' ? null : +digits(raw);
+if (t === 'num') return raw === '' ? null : Math.max(0, parseFloat(raw) || 0);
+if (t === 'date') return WC.core.parseDate(raw);
+return raw;
+};
+const values = () => {
+const v = {};
+for (const i of form.querySelectorAll('[data-k]')) {
+if (i.closest('[data-list]')) continue;
+if (i.type === 'radio') { if (i.checked) v[i.dataset.k] = i.value; } else v[i.dataset.k] = readOne(i);
+}
+for (const l of form.querySelectorAll('[data-list]')) {
+v[l.dataset.list] = [...l.querySelectorAll('.row')].map((r) => Object.fromEntries([...r.querySelectorAll('[data-k]')].map((i) => [i.dataset.k, readOne(i)])));
+}
+return v;
+};
+const toggle = (v) => {
+for (const e of form.querySelectorAll('[data-show]')) {
+e.hidden = !e.dataset.show.split('&').every((c) => {
+const [k, want] = c.split('=');
+return want.split('|').includes(String(v[k]));
+});
+}
+};
+const formatMoney = (i) => {
+const before = i.value.slice(0, i.selectionStart ?? i.value.length).replace(/[^\d]/g, '').length;
+let d = digits(i.value).replace(/^0+(?=\d)/, '');
+if (+d > MAX) d = String(MAX);
+i.value = d === '' ? '' : comma(+d);
+let pos = 0, seen = 0;
+while (pos < i.value.length && seen < before) if (i.value[pos++] !== ',') seen++;
+if (document.activeElement === i) i.setSelectionRange(pos, pos);
+const read = i.closest('.f')?.querySelector('.read');
+if (read) read.textContent = +d >= 10000 ? korean(+d) : '';
+};
+const table = (t) => {
+const wrap = el(t.fold ? 'details' : 'div', 'tbl');
+wrap.append(el(t.fold ? 'summary' : 'h3', '', t.title));
+const tb = el('table'), hr = el('tr');
+t.head.forEach((h) => { const th = el('th', '', h); th.scope = 'col'; hr.append(th); });
+const head = el('thead'); head.append(hr);
+const body = el('tbody');
+t.rows.forEach((r, n) => {
+const tr = el('tr', t.mark === n ? 'on' : '');
+r.forEach((c, i) => { const td = el(i ? 'td' : 'th', '', c); if (!i) td.scope = 'row'; tr.append(td); });
+body.append(tr);
+});
+tb.append(head, body);
+wrap.append(tb);
+return wrap;
+};
+const draw = (r) => {
+const open = new Set([...out.querySelectorAll('details[open] > summary')].map((s) => s.textContent));
+out.textContent = '';
+out.classList.toggle('empty', !!r.need);
+bar.hidden = !!r.need;
+if (r.need) { out.append(el('p', 'need', r.need)); return; }
+out.append(el('p', 'label', r.label), el('p', 'value ' + (r.tone || ''), r.value));
+if (r.sub) out.append(el('p', 'sub', r.sub));
+const dl = el('dl', 'cards');
+for (const [l, x] of r.cards) { const d = el('div'); d.append(el('dt', '', l), el('dd', '', x)); dl.append(d); }
+out.append(dl);
+for (const [t, s] of r.notes) out.append(el('p', 'note ' + t, s));
+out.append(el('h3', '', '이렇게 계산했어요'));
+const ol = el('ol', 'steps');
+for (const [l, x, why, strong] of r.steps) {
+const li = el('li', strong ? 'strong' : '');
+const left = el('span', 'l', l);
+if (why) left.append(el('small', '', why));
+li.append(left, el('span', 'v', x === '−0원' ? '0원' : x));
+ol.append(li);
+}
+out.append(ol);
+for (const t of r.tables || []) {
+const e = table(t);
+if (open.has(t.title)) e.open = true;
+out.append(e);
+}
+bar.querySelector('.bl').textContent = r.label;
+const bv = bar.querySelector('.bv');
+bv.textContent = r.value;
+bv.className = 'bv ' + (r.tone || '');
+};
+const update = () => {
+const v = values();
+toggle(v);
+let r;
+try { r = WC.view(v); } catch (e) { console.error(e); r = { need: '계산하지 못했어요. 넣은 값을 확인해 주세요.' }; }
+draw(r);
+};
+const addRow = (list) => {
+const rows = list.querySelector('.rows');
+if (rows.children.length >= +list.dataset.max) return null;
+rows.append(list.querySelector('template').content.cloneNode(true));
+const row = rows.lastElementChild;
+const n = rows.children.length;
+row.querySelectorAll('[data-k]').forEach((i) => i.setAttribute('aria-label', `${n}번째 ${i.getAttribute('aria-label')}`));
+list.querySelector('.add').hidden = n >= +list.dataset.max;
+return row;
+};
+const setDefaults = () => {
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+for (const i of form.querySelectorAll('[data-default]')) {
+if (i.dataset.default === 'today') i.value = today;
+if (i.dataset.default === 'year' && +i.value === Math.min(2027, Math.max(2026, now.getFullYear()))) i.checked = true;
+}
+};
+const refreshMoney = () => form.querySelectorAll('[data-t=money]').forEach(formatMoney);
+const clear = () => {
+form.reset();
+form.querySelectorAll('.rows').forEach((r) => { r.textContent = ''; });
+form.querySelectorAll('.add').forEach((b) => { b.hidden = false; });
+setDefaults();
+refreshMoney();
+};
+const example = () => {
+const mode = form.querySelector('[data-k=mode]:checked')?.value;
+clear();
+if (mode) { const m = form.querySelector(`[data-k=mode][value="${mode}"]`); if (m) m.checked = true; }
+for (const i of form.querySelectorAll('[data-ex]')) {
+if (i.closest('template')) continue;
+if (i.type === 'checkbox') i.checked = true;
+else if (i.type === 'radio') i.checked = true;
+else i.value = i.dataset.ex;
+}
+for (const l of form.querySelectorAll('[data-list][data-exrows]')) {
+for (const data of JSON.parse(l.dataset.exrows)) {
+const row = addRow(l);
+for (const [k, x] of Object.entries(data)) row.querySelector(`[data-k=${k}]`).value = x;
+}
+}
+refreshMoney();
+update();
+};
+form.addEventListener('input', (e) => {
+if (e.target.dataset.t === 'money') formatMoney(e.target);
+if (e.target.dataset.t === 'int') e.target.value = digits(e.target.value);
+update();
+});
+form.addEventListener('change', update);
+form.addEventListener('submit', (e) => { e.preventDefault(); out.scrollIntoView({ behavior: 'smooth' }); });
+form.addEventListener('click', (e) => {
+const b = e.target.closest('button');
+if (!b) return;
+if (b.dataset.set) {
+const i = b.closest('.f').querySelector('[data-k]');
+i.value = b.dataset.set;
+if (i.dataset.t === 'money') formatMoney(i);
+} else if (b.classList.contains('add')) addRow(b.closest('[data-list]'))?.querySelector('[data-k]').focus();
+else if (b.classList.contains('del')) {
+const list = b.closest('[data-list]');
+b.closest('.row').remove();
+list.querySelector('.add').hidden = false;
+list.querySelector('.add').focus();
+} else if (b.id === 'ex') return example();
+else if (b.id === 'clear') clear();
+else return;
+update();
+});
+new IntersectionObserver(([x]) => bar.classList.toggle('off', x.isIntersecting || x.boundingClientRect.top < 0), { rootMargin: '0px 0px -90px 0px' }).observe(out);
+bar.addEventListener('click', () => out.scrollIntoView({ behavior: 'smooth' }));
+const q = new URLSearchParams(location.search);
+if (q.has('ads')) document.documentElement.classList.add('show-ads');
+setDefaults();
+const m = q.get('mode') && [...form.querySelectorAll('[data-k=mode]')].find((i) => i.value === q.get('mode'));
+if (m) m.checked = true;
+if (q.has('ex')) example(); else { refreshMoney(); update(); }
+})();</script>
+</body>
+</html>

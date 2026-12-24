@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jdjhaha4.github.io/sitemap.xml
+Sitemap: https://jdjhaha4.github.io/calc/sitemap.xml

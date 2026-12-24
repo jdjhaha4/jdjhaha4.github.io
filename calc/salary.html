@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>연봉 실수령액 계산기 2027 | 월급 세후 4대보험·소득세 - 바로셈</title>
+<meta name="description" content="연봉이나 월급을 넣으면 4대보험과 소득세를 뗀 한 달 실수령액을 계산합니다. 2027년 국민연금 5%와 간이세액표를 반영합니다.">
+<link rel="canonical" href="https://jdjhaha4.github.io/calc/salary.html">
+<meta property="og:url" content="https://jdjhaha4.github.io/calc/salary.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로셈">
+<meta property="og:title" content="연봉 실수령액 계산기 2027 | 월급 세후 4대보험·소득세 - 바로셈">
+<meta property="og:description" content="연봉이나 월급을 넣으면 4대보험과 소득세를 뗀 한 달 실수령액을 계산합니다. 2027년 국민연금 5%와 간이세액표를 반영합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#eef2f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230a6448%22%2F%3E%3Cpath%20d%3D%22M8%2012h16M8%2020h16%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#eef2f0;--paper:#fff;--ink:#15211c;--dim:#55635c;--line:#d5ddd8;--main:#0a6448;--soft:#e2efe8;--plus:#0a6448;--minus:#b02a1c;--warn:#fdeedd;--warnink:#7a3d00;--r:10px}*{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}[hidden]{display:none!important}a{color:var(--main)}h1,h2,h3{line-height:1.3;letter-spacing:-.02em;text-wrap:balance}:focus-visible{outline:3px solid #f0a429;outline-offset:2px}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}.top{padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.top .name{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.03em}.top .all{font-size:15px;padding:8px 0}h1{font-size:26px;margin:10px 0 6px}.lead{margin:0 0 18px;color:var(--dim);max-width:44em}.grid{display:grid;gap:18px}form{background:var(--paper);border-radius:var(--r);padding:16px;min-width:0}.tools{display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px}button{font:inherit;cursor:pointer}.tools button,.chips button,.add,.del{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:14px;min-height:36px}.tools button:hover,.chips button:hover,.add:hover,.del:hover{border-color:var(--main)}.f{margin:0 0 16px;min-width:0;border:0;padding:0}.f>label,.f>legend{display:block;font-weight:700;font-size:15px;padding:0;margin-bottom:6px}.in{display:flex;align-items:center;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;padding-right:12px}.in:focus-within{border-color:var(--main);box-shadow:0 0 0 3px var(--soft)}.in input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:18px;padding:11px 12px;text-align:right;font-variant-numeric:tabular-nums;outline:0;color:inherit}.in input::placeholder{color:#7d8a83}.in span{color:var(--dim);font-size:15px}input[type=date],select{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;color:inherit;min-height:50px}.read{margin:4px 2px 0;font-size:14px;color:var(--main);text-align:right}.read:empty{display:none}.help{margin:5px 2px 0;font-size:14px;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg label{flex:1 1 auto;position:relative}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:block;text-align:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;font-size:15px;background:#fff}.seg input:checked+span{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid #f0a429;outline-offset:2px}.check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px}.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--main)}.check small{display:block;color:var(--dim);font-size:14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}form details{border-top:1px solid var(--line)}form summary{padding:13px 2px;font-weight:700;cursor:pointer}form summary small{font-weight:400;color:var(--dim);font-size:14px;margin-left:6px}form details[open]{padding-bottom:4px}.row{display:flex;gap:8px;margin-bottom:8px;align-items:center}.row select{flex:1;min-width:0}.row .in{flex:1.2;min-width:0}.wide .row{flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}.wide .row select{flex:1 0 100%}.wide .row .in:nth-of-type(1){flex:1 0 100%}.del{flex:none}.side{min-width:0}#out{background:var(--paper);border-radius:var(--r) var(--r) 0 0;padding:20px 18px 28px;position:relative;--z:radial-gradient(circle at 8px 100%,#0000 6px,#000 6.5px) 0 0/16px 100%;-webkit-mask:var(--z);mask:var(--z)}#out.empty{color:var(--dim);text-align:center;padding:40px 18px 48px}#out p{margin:0}#out h3{font-size:16px;margin:22px 0 4px}.label{font-weight:700}.value{font-size:clamp(28px,9vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}.plus{color:var(--plus)}.minus{color:var(--minus)}.sub{color:var(--dim);font-size:15px}.cards{display:flex;flex-wrap:wrap;gap:0 14px;margin:16px 0 14px;border-block:1px dashed #a9b6af}.cards div{padding:10px 0;flex:1 1 auto}.cards dt{font-size:13px;color:var(--dim)}.cards dd{margin:0;font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}#out .note{font-size:14.5px;line-height:1.55;padding:9px 12px;border-radius:8px;background:#f1f4f2;margin-bottom:8px}#out .note.warn{background:var(--warn);color:var(--warnink)}#out .note.good{background:var(--soft);color:#07452f}.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #e8edea;font-size:15px}.steps small{display:block;color:var(--dim);font-size:13px;line-height:1.45}.steps .v{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.steps .strong{font-weight:700}.steps .strong small{font-weight:400}.tbl{margin-top:6px}.tbl summary{font-weight:700;padding:12px 0;cursor:pointer;border-bottom:1px solid #e8edea}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px 4px;border-bottom:1px solid #e8edea;text-align:right;font-weight:400}th:first-child{text-align:left}thead th{color:var(--dim);font-size:13px}tr.on{background:var(--soft)}tr.on th,tr.on td{font-weight:700}#bar{position:fixed;inset:auto 0 0;z-index:5;border:0;width:100%;background:var(--ink);color:#fff;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;transition:transform .18s}#bar.off{transform:translateY(110%);visibility:hidden}#bar .bl{font-size:14px}#bar .bv{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}#bar .bv.minus{color:#ffb4a8}#bar .bv.plus{color:#9be3c3}.text{max-width:720px;margin:34px 0 0}.text h2{font-size:20px;margin:30px 0 8px}.text h3{font-size:16px;margin:16px 0 2px}.text p{margin:0 0 10px}.scroll{overflow-x:auto;background:var(--paper);border-radius:var(--r);padding:4px 14px}.base td,.base th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;font-size:14.5px}.base tr:last-child>*{border-bottom:0}.base thead th{white-space:nowrap}.date{white-space:nowrap}.rel{list-style:none;padding:0;margin:0;background:var(--paper);border-radius:var(--r)}.rel li+li{border-top:1px solid #e8edea}.rel a{display:block;padding:13px 16px;text-decoration:none;color:var(--ink);font-weight:700}.rel a:hover{color:var(--main)}.rel small{display:block;font-weight:400;color:var(--dim);font-size:14px}.app{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:var(--r);padding:16px;margin-top:30px;max-width:720px}.app img{width:60px;height:60px;border-radius:14px;flex:none}.app h2{font-size:17px;margin:0 0 2px}.app p{margin:0;font-size:15px;color:var(--dim)}.app a{display:inline-block;margin-top:9px;background:var(--main);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px;font-size:15px}.near{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:var(--r);padding:11px 14px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}.near img{border-radius:9px;flex:none}.near small{display:block;font-weight:400;font-size:13px;color:var(--dim)}#out.empty+.near{display:none}.care{max-width:720px;font-size:14px;color:var(--dim);margin:26px 0 0}footer{margin-top:40px;border-top:1px solid var(--line);padding:18px 0 96px;font-size:14px;color:var(--dim)}footer a{margin-right:14px}.ad{display:none}.show-ads .ad{display:grid;place-items:center;min-height:250px;margin:28px 0;border:2px dashed #9aa8a0;border-radius:var(--r);color:var(--dim);max-width:720px;font-size:14px;text-align:center}.home h1{font-size:28px}.home h2{font-size:17px;margin:28px 0 8px}.home .eg{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:4px;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--main)}.home .eg small{font-size:13.5px}.home .eg b{white-space:nowrap}@media(max-width:599px){.base thead{display:none}.base tr{display:block;padding:10px 0;border-bottom:1px solid #e8edea}.base tr:last-child{border:0}.base td,.base th{display:block;padding:0;border:0}.base th{font-weight:700}.base .date::before{content:"확인한 날 "}.base .date{color:var(--dim)}.base.plain tr{display:flex}.base.plain tr>*{flex:1}}@media(min-width:860px){h1{font-size:32px}.home h1{font-size:34px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:24px}form{padding:22px}#out{padding:26px 26px 34px}#bar{display:none}.home .cols{columns:2;column-gap:24px}.home .cols section{break-inside:avoid;padding-top:28px}.home .cols h2{margin-top:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{form,#bar,.app,.near,footer,.rel{display:none}body{background:#fff}}.guide h2{font-size:20px;margin:26px 0 8px}.guide h3{font-size:16px;margin:16px 0 4px}.guide h4{font-size:15px;margin:12px 0 2px}.guide .meta{color:var(--dim);font-size:14px;margin:-4px 0 14px}.guide ul,.guide ol{margin:0 0 12px;padding-left:22px}.guide li{margin:3px 0}.guide blockquote{margin:12px 0;padding:8px 14px;background:var(--paper);border-left:4px solid var(--main);border-radius:var(--r);font-size:15px}.guide blockquote p{margin:4px 0}.guide pre{background:var(--paper);padding:12px 14px;border-radius:var(--r);overflow-x:auto;font-size:14px;line-height:1.6;white-space:pre-wrap}.gt{border-collapse:collapse;min-width:100%}.gt th,.gt td{overflow-wrap:normal;text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #e8edea;font-size:14px}.gt thead th{white-space:nowrap}.gt tr:last-child>*{border-bottom:0}.guide a{word-break:break-all}.guide .scroll{margin:0 0 14px}@media(max-width:599px){.guide .scroll{padding:4px 10px}.gt th,.gt td{font-size:13px;padding-right:8px}.gt tr>:last-child{padding-right:0}.gt thead th{white-space:normal}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"연봉 실수령액 계산기","description":"연봉이나 월급을 넣으면 4대보험과 소득세를 뗀 한 달 실수령액을 계산합니다. 2027년 국민연금 5%와 간이세액표를 반영합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-24","url":"https://jdjhaha4.github.io/calc/salary.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"명세서와 몇천 원 달라요.","acceptedAnswer":{"@type":"Answer","text":"회사는 공제 항목을 더 넣어 계산해요. 이 계산은 4대보험과 소득세만 뗐어요. 노조비, 대출 상환 같은 회사별 공제는 빠져 있어요."}},{"@type":"Question","name":"연봉 협상 때 어떻게 쓰나요?","acceptedAnswer":{"@type":"Answer","text":"연봉을 바꿔 보면 세금과 보험료 때문에 월급이 연봉 증가분의 약 80% 정도만 늘어나요. 올려 받는 금액의 실수령을 가늠해 보세요."}},{"@type":"Question","name":"연말정산은 들어 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 매달 떼는 금액만 계산해요. 1~2월에 돌려받거나 더 내는 돈은 연말정산 계산기로 따로 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"바로셈","item":"https://jdjhaha4.github.io/calc/"},{"@type":"ListItem","position":2,"name":"연봉 실수령액 계산기","item":"https://jdjhaha4.github.io/calc/salary.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="name" href="index.html">바로셈</a><a class="all" href="index.html">계산기 모두 보기</a></header>
+<main>
+<h1>연봉 실수령액 계산기</h1>
+<p class="lead">연봉이나 월급을 넣으면 매달 통장에 들어오는 돈을 계산해요. 비과세 식대와 부양가족도 넣을 수 있어요.</p>
+<div class="grid">
+<form id="calc" novalidate>
+<div class="tools"><button type="button" id="ex">예시 넣기</button><button type="button" id="clear">지우기</button></div>
+<fieldset class="f"><legend>무엇을 넣을까요</legend><div class="seg"><label><input type="radio" name="salary-mode" value="annual" data-k="mode" data-t="seg" checked><span>연봉</span></label><label><input type="radio" name="salary-mode" value="monthly" data-k="mode" data-t="seg"><span>월급(세전)</span></label></div></fieldset><div class="f"><label for="salary-amount">연봉 또는 월급 (세전)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="salary-amount" data-k="amount" data-t="money" data-ex="40000000" aria-describedby="salary-amount-h" placeholder="40,000,000" maxlength="16"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p><p class="help" id="salary-amount-h">연봉은 비과세를 포함한 1년 총액, 월급은 세금을 떼기 전 한 달 금액이에요.</p></div><fieldset class="f"><legend>적용할 해</legend><div class="seg"><label><input type="radio" name="salary-year" value="2026" data-k="year" data-t="seg" data-default="year" checked><span>2026년</span></label><label><input type="radio" name="salary-year" value="2027" data-k="year" data-t="seg" data-default="year"><span>2027년</span></label></div></fieldset><div class="f"><label for="salary-nonTaxable">월 비과세 금액 (식대 등)</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="salary-nonTaxable" data-k="nonTaxable" data-t="money" data-ex="200000" aria-describedby="salary-nonTaxable-h" placeholder="200,000" maxlength="16" value="200,000"><span aria-hidden="true">원</span></div><p class="read" aria-hidden="true"></p><p class="help" id="salary-nonTaxable-h">식대는 월 20만 원까지 비과세예요. 회사가 식대를 주지 않으면 0을 넣으세요.</p></div><div class="pair"><div class="f"><label for="salary-family">부양가족 (본인 포함)</label><select id="salary-family" data-k="family" data-t="select" name="family"><option value="1">1명</option><option value="2">2명</option><option value="3">3명</option><option value="4">4명</option><option value="5">5명</option><option value="6">6명</option><option value="7">7명</option><option value="8">8명</option><option value="9">9명</option><option value="10">10명</option><option value="11">11명</option></select></div><div class="f"><label for="salary-kids">그중 8~20세 자녀</label><select id="salary-kids" data-k="kids" data-t="select" name="kids"><option value="0">없음</option><option value="1">1명</option><option value="2">2명</option><option value="3">3명</option><option value="4">4명</option></select></div></div>
+<p class="help">입력한 값은 저장하거나 보내지 않아요.</p>
+</form>
+<div class="side"><section id="out" class="empty" aria-label="계산 결과"><p class="need">자바스크립트를 켜면 계산할 수 있어요.</p></section></div>
+</div>
+<p class="care">세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p>
+<!-- 광고 자리 1: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="1">광고 자리 1</div>
+<section class="text">
+<h2>계산 근거</h2>
+<h3>계산 순서</h3><p>월 세전 급여에서 비과세를 뺀 과세 급여로 국민연금·건강보험·장기요양보험·고용보험을 계산하고, 간이세액표로 소득세를 구해요. 소득세의 10%는 지방소득세예요.</p>
+<h3>연봉을 월급으로</h3><p>연봉을 12로 똑같이 나눠요. 상여금이나 퇴직금이 연봉 안에 들어 있으면 매달 받는 돈은 이보다 적어요.</p>
+
+<h2>기준값과 출처</h2>
+<div class="scroll"><table class="base"><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">출처</th><th scope="col">확인한 날</th></tr></thead><tbody><tr><th scope="row">국민연금</th><td>2026년 4.75%, 2027년 5% (기준소득월액 41만~659만 원)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95" rel="noopener" target="_blank">국민연금법</a> 제88조. 2026년부터 해마다 0.5%p씩 올라 13%까지</td><td class="date">2026-12-22</td></tr><tr><th scope="row">건강보험 (2027)</th><td>3.595%</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="noopener" target="_blank">국민건강보험법 시행령</a> 제44조. 보험료율의 절반</td><td class="date">2026-12-22</td></tr><tr><th scope="row">장기요양·고용보험 (2027)</th><td>장기요양 0.4997%, 고용보험 0.9%</td><td><a href="https://www.mohw.go.kr/board.es?mid=a10503000000&amp;bid=0027&amp;act=view&amp;list_no=1493144" rel="noopener" target="_blank">보건복지부 보도자료</a> 장기요양은 2026-12-22 국무회의 의결(공포 전). 고용보험은 1.0%로 올리는 개정안이 공포 전이라 현행 요율(보험료징수법 시행령 제12조)</td><td class="date">2026-12-24</td></tr><tr><th scope="row">소득세</th><td>간이세액표 (소득세법 시행령 별표 2)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="noopener" target="_blank">소득세법 시행령 별표 2</a> 2026-02-27 개정본. 2027년 새 표는 아직 없어요. 월 과세 급여와 부양가족 수로 정해져요</td><td class="date">2026-12-24</td></tr></tbody></table></div>
+<h2>자주 묻는 질문</h2>
+<h3>명세서와 몇천 원 달라요.</h3><p>회사는 공제 항목을 더 넣어 계산해요. 이 계산은 4대보험과 소득세만 뗐어요. 노조비, 대출 상환 같은 회사별 공제는 빠져 있어요.</p>
+<h3>연봉 협상 때 어떻게 쓰나요?</h3><p>연봉을 바꿔 보면 세금과 보험료 때문에 월급이 연봉 증가분의 약 80% 정도만 늘어나요. 올려 받는 금액의 실수령을 가늠해 보세요.</p>
+<h3>연말정산은 들어 있나요?</h3><p>아니요. 매달 떼는 금액만 계산해요. 1~2월에 돌려받거나 더 내는 돈은 연말정산 계산기로 따로 확인하세요.</p>
+</section>
+<!-- 광고 자리 2: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="2">광고 자리 2</div>
+<section class="text"><h2>함께 읽으면 좋은 글</h2><ul class="rel"><li><a href="guide-minimum-wage-2027.html">2027 최저임금 월급 계산: 시급 10,700원이면 월급은<small>2027년 최저시급 10,700원으로 주 40시간·주 15시간 근무자의 월급과 주휴수당, 4대보험 공제 후 금액을 계산해 정리했어요.</small></a></li><li><a href="guide-net-pay-2027.html">2027년 연봉 실수령액이 달라지는 이유<small>연봉이 그대로여도 2027년 1월 월급이 몇천 원에서 1만 8천 원쯤 줄어드는 이유를 국민연금·장기요양 요율과 연봉별 표로 정리했어요.</small></a></li></ul></section>
+<section class="text"><h2>이어서 계산하기</h2><ul class="rel"><li><a href="insurance.html">4대보험료 계산기<small>월급에서 4대보험 얼마 떼일까</small></a></li><li><a href="yearend.html">연말정산 환급 계산기<small>연말정산 때 얼마 돌려받을까</small></a></li><li><a href="weekly-pay.html">주휴수당·알바 급여 계산기<small>시급으로 한 달에 얼마 받을까</small></a></li></ul></section>
+<section class="app"><img src="icons/salarynote.png" alt="" width="60" height="60"><div><h2>급여노트 앱</h2><p>월급날마다 실수령을 기록하고, 연봉이 바뀌면 달라지는 금액을 비교해요.</p><a href="https://play.google.com/store/apps/details?id=com.jjdev.salary_note&amp;referrer=utm_source%3Dwebcalc%26utm_medium%3Dweb%26utm_campaign%3Dsalary" rel="noopener" target="_blank">Google Play에서 설치</a></div></section>
+</main>
+<footer><a href="guides.html">안내 글</a><a href="about.html">사이트 안내·개인정보</a><p>세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p></footer>
+</div>
+<button type="button" id="bar" class="off" hidden><span class="bl"></span><span class="bv"></span></button>
+<script>(function (g) {
+'use strict';
+const WC = (g.WC = g.WC || {});
+const idiv = (a, b) => (a - (a % b)) / b + 0;
+const mulDiv = (factors, d) => {
+const p = factors.reduce((a, b) => a * b, 1);
+if (Math.abs(p) <= Number.MAX_SAFE_INTEGER) return idiv(p, d);
+return Number(factors.reduce((a, b) => a * BigInt(b), 1n) / BigInt(d));
+};
+const rateOf = (milli, amount) => mulDiv([amount, milli], 100000);
+const floorTo10 = (v) => Math.trunc((v + 1e-6) / 10) * 10;
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+const DAY = 86400000;
+const date = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+const parseDate = (s) => {
+const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+if (!m || +m[1] < 1900) return null; // Date.UTC는 0~99년을 1900년대로 바꾼다. 연도를 치는 중인 값도 거른다
+const d = date(+m[1], +m[2], +m[3]);
+return d.getUTCMonth() + 1 === +m[2] && d.getUTCDate() === +m[3] ? d : null;
+};
+const iso = (d) => d.toISOString().slice(0, 10);
+const lastDay = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+const addDays = (d, n) => new Date(d.getTime() + n * DAY);
+const daysBetween = (a, b) => Math.round((b - a) / DAY);
+const addMonths = (d, n, day) => {
+const total = d.getUTCFullYear() * 12 + d.getUTCMonth() + n;
+const y = Math.floor(total / 12);
+const m = total - y * 12 + 1;
+return date(y, m, Math.min(day || d.getUTCDate(), lastDay(y, m)));
+};
+const fullMonthsBetween = (a, b) => {
+let m = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+if (b.getUTCDate() < a.getUTCDate()) m -= 1;
+return m;
+};
+const fullYearsBetween = (a, b) => idiv(fullMonthsBetween(a, b), 12);
+const anniversary = (d, n) => addMonths(d, n * 12);
+const BRACKETS = [
+[14000000, 6000, 0],
+[50000000, 15000, 1260000],
+[88000000, 24000, 5760000],
+[150000000, 35000, 15440000],
+[300000000, 38000, 19940000],
+[500000000, 40000, 25940000],
+[1000000000, 42000, 35940000],
+[Infinity, 45000, 65940000],
+];
+const bracketOf = (base) => BRACKETS.find((b) => base <= b[0]);
+const incomeTax = (base) => {
+if (base <= 0) return 0;
+const b = bracketOf(base);
+return Math.max(0, rateOf(b[1], base) - b[2]);
+};
+WC.core = {
+idiv, mulDiv, rateOf, floorTo10, clamp,
+date, parseDate, iso, lastDay, addDays, daysBetween, addMonths,
+fullMonthsBetween, fullYearsBetween, anniversary,
+BRACKETS, bracketOf, incomeTax,
+};
+})(globalThis);
+(function (g) {
+'use strict';
+let sum = 0;
+const lower = 'le 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k k'.split(' ').map((x) => (sum += parseInt(x, 36)));
+const rows = ',,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2w,33,3a,3h,3o,3v,42,49,4g,4n,4u,51,58,5f,5m,5t,60,67,6e,6l,6s,6y,75,7c,7j,7q,7x,84,8b,8i,8p,8w,93,9a,9h,9o,9v,a2,aa,al,av,b5,bg,bq,c0,cb,cl,cv,d6,dg,dq,e1,eb,el,ew,f6,fg 2y,fr 39,g1 3j,gb 3t,gm 44,gw 4e,h6 4o,hh 4z,hr 59,i1 5j,ic 5u,im 64,iw 6e,j7 6p,jh 6z,jr 79,k1 7j,kc 7u,km 84,kw 8e,l7 8p,lh 8z,lr 99,m2 9k,mc 9u,mm a4,mx af,n7 ap,nh az,ns ba,o2 bk,oc bu,os ca,pc cu,px df,qi e0,r2 ek,rn f5,s8 fq,ss ga,td gv,ty hg,ui i0,v3 il,vo j6,w8 jq,wt kb,xe kw,xy lg,yj m1,z4 mm,zo n6,109 nr,10u oc,11e ow 2w,11z ph 3g,12k q2 40,134 qm 4k,13p r7 53,14a rs 5n,14u sc 67,15f sx 6r,15z th 7b,16k u2 7v,175 un 8e,17p v7 8y,18a vs 9i,18v wd a2,19f wx am,1a0 xi b6,1al y3 bq,1b5 yn c9 2w,1bq z8 ct 3g,1cb zt dd 40,1cv 10d dx 4j,1dg 10y eh 53,1e1 11j f1 5n,1el 123 fk 67,1f6 12o g4 6r,1fr 139 go 7b,1gg 13t h8 7u,1hc 14e hs 8e,1i8 14z ic 8y,1j5 15j iw 9i,1k1 164 jf a2,1kx 16p jz am,1lt 179 kj b6,1mp 17u l3 bp,1nl 18f ln c9 2w,1oh 18z m7 ct 3g,1pd 19k mq dd 3z,1qa 1a4 na dx 4j,1r6 1ap nu eh 53,1s2 1ba oe f0 5n,1sy 1bu oy fk 67,1tu 1cf pi g4 6r,1uq 1d0 q2 go 7b,1vm 1dk ql h8 7u,1wi 1e5 r5 hs 8e,1xf 1eq rp ic 8y,1yb 1fa s9 iv 9i,1z7 1fv st jf a2,203 1gn td jz am,20z 1hj tw kj b5,21v 1if ug l3 bp,22r 1jb v0 ln c9 2w,23o 1k8 vk m6 ct 3f,24k 1l4 w4 mq dd 3z,25g 1m0 wo na dx 4j,26c 1mw x8 nu eh 53,278 1ns xr oe f0 5n,284 1oo yb oy fk 67,290 1pk yv pi g4 6r,29w 1qg zf q1 go 7a,2at 1rd zz ql h8 7u,2bp 1s9 10j r5 hs 8e,2cl 1t5 112 rp ib 8y,2dh 1u1 11m s9 iv 9i,2ed 1ux 126 st jf a2,2f9 1vt 12q tc jz al,2g5 1wp 13a tw kj b5,2h1 1xl 13u ug l3 bp,2hy 1yi 14d v0 lm c9 2v,2iu 1ze 14x vk m6 ct 3f,2jq 20a 15h w4 mq dd 3z,2km 216 161 wo na dx 4j,2li 222 16l x7 nu eg 53,2me 22y 175 xr oe f0 5n,2na 23u 17p yb oy fk 67,2o7 24r 188 yv ph g4 6q,2p3 25n 18s zf q1 go 7a,2pz 26j 19c zz ql h8 7u,2qw 27g 19x 10j r6 hs 8f,2ru 28e 1ai 114 rr id 90,2ss 29c 1b3 11q sc iz 9l,2tr 2ab 1bo 12b sx jk a6,2up 2b9 1c9 12w ti k5 ar,2vn 2c7 1cv 13h u4 kq bd,2wl 2d5 1dg 142 up lb by,2xk 2e4 1e1 14n va lw cj 35,2yi 2f2 1em 159 vv mi d4 3r,2zv 2g0 1f7 15u wg n3 dp 4c,329 2gy 1ft 16f x2 no eb 4x,34m 2hw 1gk 170 xn o9 ew 5i,370 2iv 1hh 17l y8 ou fh 63,39e 2jt 1ie 187 yt pg g2 6p,3br 2kr 1jb 18s ze q1 gn 7a,3e5 2lp 1k8 19d 100 qm h9 7v,3gi 2mo 1l5 19y 10l r7 hu 8g,3iw 2nm 1m2 1aj 116 rs if 91,3la 2ok 1mz 1b5 11r se j0 9n,3nn 2pi 1nw 1bq 12c sz jl a8,3q1 2qh 1ot 1cb 12y tk k7 at,3se 2rf 1pq 1cw 13j u5 ks be,3us 2sd 1qn 1dh 144 uq ld bz,3x5 2tb 1rk 1e3 14p vc ly cl 37,3zj 2u9 1sh 1eo 15a vx mj d6 3s,41x 2v8 1te 1f9 15v wi n4 dr 4d,44a 2w6 1ub 1fu 16h x3 nq ec 4z,46o 2x4 1v8 1gn 172 xo ob ex 5k,491 2y2 1w4 1hj 17n ya ow fj 65,4bf 2z1 1x1 1ig 188 yv ph g4 6q,4ds 316 1xy 1jd 18t zg q2 gp 7b,4g6 33k 1yv 1ka 19f 101 qo ha 7x,4ik 35y 1zs 1l7 1a0 10m r9 hv 8i,4kx 38b 20p 1m4 1al 118 ru ih 93,4nb 3ap 21m 1n1 1b6 11t sf j2 9o,4po 3d2 22j 1ny 1br 12e t0 jn a9,4s2 3fg 23g 1ov 1cd 12z tm k8 av,4uf 3ht 24d 1ps 1cy 13k u7 kt bg,4wt 3k7 25a 1qp 1dj 146 us lf c1,4z7 3ml 267 1rm 1e4 14r vd m0 cm 39,51k 3oy 274 1sj 1ep 15c vy ml d7 3u,53y 3rc 281 1tg 1fb 15x wk n6 dt 4f,56b 3tp 28y 1ud 1fw 16i x5 nr ee 50,58p 3w3 29v 1va 1gp 173 xq oc ez 5l,5b2 3yg 2as 1w7 1hm 17p yb oy fk 67,5dg 40u 2bp 1x4 1ij 18a yw pj g5 6s,5fu 438 2cm 1y1 1jg 18v zi q4 gr 7d,5i7 45l 2dj 1yy 1kd 19g 103 qp hc 7y,5kl 47z 2eg 1zv 1la 1a1 10o ra hx 8j,5my 4ac 2fd 20s 1m7 1an 119 rw ii 95,5qj 4dx 2gq 225 1nk 1bi 125 sr je a0,5va 4io 2ik 23z 1pe 1cp 13b ty kk b7,601 4nf 2ke 25t 1r8 1dv 14i v4 lr cd 30,64s 4s6 2m8 27n 1t2 1f2 15o wb mx dk 46,69j 4wx 2o2 29h 1uw 1gb 16v xh o4 eq 5d,6ea 51o 2pw 2bb 1wq 1i5 181 yn pa fw 6j,6j2 56g 2rq 2d5 1yk 1jz 197 zu qg h3 7p,6nt 5b7 2tk 2ez 20e 1lt 1ae 110 rn i9 8w,6sk 5fy 2ve 2gt 228 1nn 1bk 127 st jg a2,6xb 5kp 2x8 2in 242 1ph 1cq 13d tz km b8,722 5pg 2z2 2kh 25w 1rb 1dx 14j v6 ls cf,76t 5u7 33g 2mb 27q 1t5 1f3 15q wc mz dl,7d3 5yy 381 2o5 29k 1uz 1ge 16w xj o5 es,7jw 63q 3cm 2pz 2be 1wt 1i8 183 yp pc fy,7qo 68h 3h7 2rs 2d7 1ym 1k1 199 zv qi h4,7xh 6d8 3ls 2tm 2f1 20g 1lv 1af 112 ro ib,849 6hz 3qd 2vg 2gv 22a 1np 1bm 128 sv jh,8b2 6mq 3uq 2x7 2im 241 1pg 1cq 13d tz km,8hu 6rh 3z3 2yy 2kd 25s 1r7 1dv 14h v4 lq,8on 6w9 43f 32z 2m4 27j 1sy 1ez 15l w8 mu,8vf 710 47s 37b 2nu 299 1uo 1g3 16p xc ny,928 75r 4c4 3bo 2pl 2b0 1wf 1hu 17u yg p3,990 7bk 4gh 3g0 2rb 2cq 1y5 1jk 18y zk q7,9ft 7id 4kt 3kd 2t2 2eh 1zw 1lb 1a2 10p rb,9ml 7p5 4p6 3op 2ut 2g8 21n 1n2 1b6 11t sf,9te 7vy 4ti 3t2 2wj 2hy 23d 1os 1cb 12x tk,a06 82q 4xv 3xe 2ya 2jp 254 1qj 1df 141 uo,a6z 89j 527 41q 31a 2lf 26u 1s9 1ej 156 vs,adr 8gb 56j 463 35m 2n6 28l 1u0 1fn 16a ww,akk 8n4 5aw 4af 39z 2ow 2ab 1vq 1h5 17e y1,arc 8tw 5f8 4es 3eb 2qn 2c2 1xh 1iw 18i z5,ay5 90p 5jl 4j4 3io 2se 2dt 1z8 1kn 19m 109,b4x 97h 5nx 4nh 3n0 2u4 2fj 20y 1md 1ar 11d,bbq 9ea 5sa 4rt 3rd 2vv 2ha 22p 1o4 1bv 12h,bii 9l2 5wm 4w6 3vp 2xl 2j0 24f 1pu 1cz 13m,bpb 9rv 60z 50i 402 2zl 2kr 266 1rl 1e3 14q,bw3 9yn 65b 54v 44e 33y 2mi 27x 1tc 1f8 15u,c2w a5g 69n 597 48q 38a 2o8 29n 1v2 1gh 16y,cnc ai1 6i2 5hl 4h5 3go 2rl 2d0 1yf 1ju 194,cur ape 6mt 5md 4lw 3lg 2ti 2ex 20c 1lr 1ac,d26 aws 6rk 5r4 4qn 3q7 2ve 2gt 228 1nn 1bk,d9l b45 6wb 5vv 4ve 3uy 2xa 2ip 244 1pj 1cs,dh0 bbj 712 60m 505 3zp 2z8 2km 261 1rg 1e0,dof biw 75u 65d 54x 44g 340 2mi 27x 1tc 1f8,dvu bqa 7bo 6a4 59o 497 38r 2of 29u 1v9 1go,e39 bxn 7ih 6ev 5ef 4dy 3di 2qb 2bq 1x5 1ik,eao c51 7p9 6jn 5j6 4iq 3i9 2s8 2dn 1z2 1kh,ei3 cce 7w2 6oe 5nx 4nh 3n0 2u4 2fj 20y 1md,epi cjs 82u 6t5 5so 4s8 3rr 2w1 2hg 22v 1oa,ewx cr5 89n 6xw 5xg 4wz 3wj 2xx 2jc 24r 1q6,f4c cyj 8gf 72n 627 51q 41a 30t 2l9 26o 1s3,fbr d5w 8n8 77e 66y 56h 461 35k 2n5 28k 1tz,fj6 dda 8u0 7dx 6bp 5b8 4as 3ab 2p1 2ag 1vv,fql dkn 90t 7kq 6gg 5g0 4fj 3f3 2qy 2cd 1xs,fy0 ds1 97l 7ri 6l7 5kr 4ka 3ju 2su 2e9 1zo,g5f dze 9ee 7yb 6py 5pi 4p1 3ol 2ur 2g6 21l,gcu e6s 9l6 853 6uq 5u9 4tt 3tc 2wn 2i2 23h,gk9 ee5 9rz 8bw 6zh 5z0 4yk 3y3 2yk 2jz 25e,gro elj 9yr 8io 748 63r 53b 42u 32e 2lv 27a,gz3 esw a5k 8ph 79e 68j 582 47m 375 2ns 297,h6i f0a acc 8w9 7g6 6da 5ct 4cd 3bw 2po 2b3,hdx f7n aj5 932 7mz 6i1 5hk 4h4 3gn 2rl 2d0,hlc ff1 apx 99u 7tr 6ms 5mb 4lv 3le 2th 2ew,hsr fme awq 9gn 80k 6rj 5r3 4qm 3q6 2ve 2gt,i06 fts b3i 9nf 87c 6wa 5vu 4vd 3ux 2xa 2ip,i7l g15 bab 9u8 8e5 711 60l 504 3zo 2z7 2kl,if0 g8j bh3 a10 8kx 75t 65c 54w 44f 33z 2mi,imf gfw bnw a7t 8rq 7bn 6a3 59n 496 38q 2oe,itu gna buo ael 8yi 7if 6eu 5ee 4dx 3dh 2qb,j19 gun c1h ale 95b 7p8 6jm 5j5 4ip 3i8 2s7,j8o h21 c89 as6 9c3 7w0 6od 5nw 4ng 3mz 2u4,jg3 h9e cf2 ayz 9iw 82t 6t4 5sn 4s7 3rq 2w0,jni hgs clu b5r 9po 89l 6xv 5xe 4wy 3wh 2xx,jux ho5 csn bck 9wh 8ge 72m 626 51p 419 30s,k2c hvj czf bjc a39 8n6 77d 66x 56g 460 35j,ka4 i3a d6l bqi aaf 8uc 7e9 6bx 5bh 4b0 3ak,khx ib1 ddr bxo ahl 91i 7lf 6gy 5gh 4g1 3fk,kpp iis dkx c4u aor 98o 7sl 6lz 5li 4l2 3kl,kxi iqj ds3 cc0 avx 9fu 7zr 6qz 5qj 4q2 3pm,lc8 j58 e67 cq4 ba1 9ty 8dv 6xs 5vj 4v3 3um,lk1 jcz edd cxa bh7 a14 8l1 74y 60k 503 3zn,lrt jkq ekj d4g bod a8a 8s7 7c4 65k 554 44n,lzm jsh erp dbm bvj afg 8zd 7ja 6al 5a5 49o,m7e k08 eyv dis c2p amm 96j 7qg 6fm 5f5 4ep,mf7 k7z f61 dpy c9v ats 9dp 7xm 6km 5k6 4jp,mmz kfq fd7 dx4 ch1 b0y 9kv 84s 6pn 5p6 4oq,mus knh fkd e4a co7 b84 9s1 8by 6vv 5u7 4tq,n2k kv8 frj ebg cvd bfa 9z7 8j4 731 5z8 4yr,nad l2z fyp eim d2j bmg a6d 8qa 7a7 648 53s,ni5 laq g5v eps d9p btm adj 8xg 7hd 699 58s,npy lih gd1 ewy dgv c0s akp 94m 7oj 6e9 5dt,nxq lq8 gk7 f44 do1 c7y arv 9bs 7vp 6ja 5it,o5j lxz grd fba dv7 cf4 az1 9iy 82v 6ob 5nu,odb m5q gyj fig e2d cma b67 9q4 8a1 6ty 5sv,ol4 mdh h5p fpm e9j ctg bdd 9xa 8h7 714 5xv,osw ml8 hcv fws egp d0m bkj a4g 8od 78a 62w,p0p msz hk1 g3y env d7s brp abm 8vj 7fg 67w,p8h n0q hr7 gb4 ev1 dey byv ais 92p 7mm 6cx,pga n8h hyd gia f27 dm4 c61 apy 99v 7ts 6hy,po2 ng8 i5j gpg f9d dta cd7 ax4 9h1 80y 6my,pvv nnz icp gwm fgj e0g ckd b4a 9o7 884 6s1,q3n nvq ijv h3s fnp e7m crj bbg 9vd 8fa 6z7,qbg o3h ir1 hay fuv ees cyp bim a2j 8mg 76d,qj8 ob8 iy7 hi4 g21 ely d5v bps a9p 8tm 7dj,qr1 oiz j5d hpa g97 et4 dd1 bwy agv 90s 7kp,qyt oqq jcj hwg ggd f0a dk7 c44 ao1 97y 7rv,r6m oyh jjp i3m gnj f7g drd cba av7 9f4 7z1,ree p68 jqv ias gup fem dyj cig b2d 9ma 867,rm7 pdz jy1 ihy h1v fls e5p cpm b9j 9tg 8dd,rtz plq k57 ip4 h91 fsy ecv cws bgp a0m 8kj,s1s pth kcd iwa hg7 g04 ek1 d3y bnv a7s 8rp,s9k q18 kjj j3g hnd g7a er7 db4 bv1 aey 8yv,shd q8z kqp jam huj geg eyd dia c27 am4 961,sp5 qgq kxv jhs i1p glm f5j dpg c9d ata 9d7,swy qoh l51 joy i8v gss fcp dwm cgj b0g 9kd,t4q qw8 lc7 jw4 ig1 gzy fjv e3s cnp b7m 9rj,tcj r3z ljd k3a in7 h74 fr1 eay cuv bes 9yp,tkb rbq lqj kag iud hea fy7 ei4 d21 bly a5v,ts4 rjh lxp khm j1j hlg g5d epa d97 bt4 ad1,tzw rr8 m4v kos j8p hsm gcj ewg dgd c0a ak7,u7p ryz mc1 kvy jfv hzs gjp f3m dnj c7g ard,ufh s6q mj7 l34 jn1 i6y gqv fas dup cem ayj,una seh mqd laa ju7 ie4 gy1 fhy e1v cls b5p,uv2 sm8 mxj lhg k1d ila h57 fp4 e91 csy bcv,v2v stz n4p lom k8j isg hcd fwa eg7 d04 bk1,van t1q nbv lvs kfp izm hjj g3g end d7a br7,vig t9h nj1 m2y kmv j6s hqp gam euj deg byd,vq8 th8 nq7 ma4 ku1 jdy hxv ghs f1p dlm c5j,vy1 toz nxd mha l17 jl4 i51 goy f8v dss ccp,w5t twq o4j mog l8d jsa ic7 gw4 fg1 dzy cjv,wdm u4h obp mvm lfj jzg ijd h3a fn7 e74 cr1,wle uc8 oiv n2s lmp k6m iqj hag fud eea cy7,wt7 ujz oq1 n9y ltv kds ixp hhm g1j elg d5d,x0z urq ox7 nh4 m11 kky j4v hos g8p esm dcj,x8s uzh p4d noa m87 ks4 jc1 hvy gfv ezs djp,xgk v78 pbj nvg mfd kza jj7 i34 gn1 f6y dqv,xod vez pip o2m mmj l6g jqd iaa gu7 fe4 dy1,xw5 vmq ppv o9s mtp ldm jxj ihg h1d fla e57,y3y vuh px1 ogy n0v lks k4p iom h8j fsg ecd,ybq w28 q47 oo4 n81 lry kbv ivs hfp fzm ejj,yjj w9z qbd ova nf7 lz4 kj1 j2y hmv g6s eqp,yrb whq qij p2g nmd m6a kq7 ja4 hu1 gdy exv,10am y10 spm r9j ptg odd mxa lh7 k14 il1 h4y,10pg yfs t3w rnt q7q orn nbk lvh kfe izb hj8,10xp ynm tb8 rv5 qf2 oyz niw m2t kmq j6n hqk,11aa yvg tik s2h qme p6b nq8 ma5 ku2 jdz hxw,11mw z3a tpw s9t qtq pdn nxk mhh l1e jlb i58,11zi zb4 tx8 sh5 r12 pkz o4w mot l8q jsn ick,12c3 ziy u4k soh r8e psb oc8 mw5 lg2 jzz ijw,12op zqs ubw svt rfq pzn ojk n3h lne k7b ir8,131a zym uj8 t35 rn2 q6z oqw nat luq ken iyk,13dw 106g uqk tah rue qeb oy8 ni5 m22 klz j5w,13qi 10ea uxw tht s1q qln p5k nph m9e ktb jd8,1433 10m4 v58 tp5 s92 qsz pcw nwt mgq l0n jkk,14fp 10ty vck twh sge r0b pk8 o45 mo2 l7z jrw,14sa 114t vjw u3t snq r7n prk obh mve lfb jz8,154w 11hc vr8 ub5 sv2 rez pyw oit n2q lmn k6k,15hi 11tw vyk uih t2e rmb q68 oq5 na2 ltz kdw,15u3 126f w5w upt t9q rtn qdk oxh nhe m1b kl8,166p 12iy wd8 ux5 th2 s0z qkw p4t noq m8n ksk,16ja 12vh wkk v4h toe s8b qs8 pc5 nw2 mfz kzw,16vw 1380 wrw vbt tvq sfn qzk pjh o3e mnb l78,178i 13kk wz8 vj5 u32 smz r6w pqt oaq mun lek,17l3 13x3 x6k vqh uae sub re8 py5 oi2 n1z llw,17xp 149m xdw vxt uhq t1n rlk q5h ope n9b lt8,18aa 14m5 xl8 w55 up2 t8z rsw qct owq ngn m0k,18mw 14yo xsk wch uwe tgb s08 qk5 p42 nnz m7w,18zi 15b8 xzw wjt v3q tnn s7k qrh pbe nvb mf8,19c3 15nr y78 wr5 vb2 tuz sew qyt piq o2n mmk,19op 160a yek wyh vie u2b sm8 r65 pq2 o9z mtw,1a1a 16ct ylw x5t vpq u9n stk rdh pxe ohb n18,1adw 16pc yt8 xd5 vx2 ugz t0w rkt q4q oon n8k,1aqi 171w z0k xkh w4e uob t88 rs5 qc2 ovz nfw,1b33 17ef z7w xrt wbq uvn tfk rzh qje p3b nn8,1bfp 17qy zf8 xz5 wj2 v2z tmw s6t qqq pan nuk,1bsa 183h zmk y6h wqe vab tu8 se5 qy2 phz o1w,1c4w 18g0 ztw ydt wxq vhn u1k slh r5e ppb o98,1chi 18sk 1018 yl5 x52 voz u8w sst rcq pwn ogk,1cu3 1953 108k ysh xce vwb ug8 t05 rk2 q3z onw,1d6p 19hm 10fw yzt xjq w3n unk t7h rre qbb ov8,1dja 19u5 10n8 z75 xr2 waz uuw tet ryq qin p2k,1dvw 1a6o 10uk zeh xye wib v28 tm5 s62 qpz p9w,1e8i 1aj8 1150 zlt y5q wpn v9k tth sde qxb ph8,1el3 1avr 11gq zt5 yd2 wwz vgw u0t skq r4n pok,1exp 1b8a 11sg 100h yke x4b vo8 u85 ss2 rbz pvw,1faa 1bkt 1247 107t yrq xbn vvk ufh sze rjb q38,1fmw 1bxc 12fx 10f5 yz2 xiz w2w umt t6q rqn qak,1fzi 1c9w 12ro 10mh z6e xqb wa8 uu5 te2 rxz qhw,1gc3 1cmf 133e 10tt zdq xxn whk v1h tle s5b qp8,1gop 1cyy 13f4 113s zl2 y4z wow v8t tsq scn qwk,1h1a 1dbh 13qv 11fj zse ycb ww8 vg5 u02 sjz r3w,1hdw 1do0 142l 11r9 zzq yjn x3k vnh u7e srb rb8,1hqi 1e0k 14ec 1230 1072 yqz xaw vut ueq syn rik,1i33 1ed3 14q2 12eq 10ee yyb xi8 w25 um2 t5z rpw,1ifp 1epm 151s 12qg 10lq z5n xpk w9h ute tdb rx8,1isa 1f25 15dj 1327 10t2 zcz xww wgt v0q tkn s4k,1j4w 1feo 15p9 13dx 112l zkb y48 wo5 v82 trz sbw,1jhi 1fr8 1610 13po 11ec zrn ybk wvh vfe tzb sj8,1ju3 1g3r 16cq 141e 11q2 zyz yiw x2t vmq u6n sqk,1k6p 1gga 16og 14d4 121s 106b yq8 xa5 vu2 udz sxw,1kja 1gst 1707 14ov 12dj 10dn yxk xhh w1e ulb t58,1kvw 1h5c 17bx 150l 12p9 10kz z4w xot w8q usn tck,1l8i 1hhw 17no 15cc 1310 10sb zc8 xw5 wg2 uzz tjw,1ll3 1huf 17ze 15o2 13cq 111e zjk y3h wne v7b tr8,1lxp 1i6y 18b4 15zs 13og 11d4 zqw yat wuq ven tyk,1maa 1ijh 18mv 16bj 1407 11ov zy8 yi5 x22 vlz u5w,1mmw 1iw0 18yl 16n9 14bx 120l 105k yph x9e vtb ud8,1mzi 1j8k 19ac 16z0 14no 12cc 10cw ywt xgq w0n ukk,1nc3 1jl3 19m2 17aq 14ze 12o2 10k8 z45 xo2 w7z urw,1nop 1jxm 19xs 17mg 15b4 12zs 10rk zbh xve wfb uz8,1o1a 1ka5 1a9j 17y7 15mv 13bj 1107 zit y2q wmn v6k,1odw 1kmo 1al9 189x 15yl 13n9 11bx zq5 ya2 wtz vdw,1oqi 1kz8 1ax0 18lo 16ac 13z0 11no zxh yhe x1b vl8,1p33 1lbr 1b8q 18xe 16m2 14aq 11ze 104t yoq x8n vsk,1pfp 1loa 1bkg 1994 16xs 14mg 12b4 10c5 yw2 xfz vzw,1psa 1m0t 1bw7 19kv 179j 14y7 12mv 10jh z3e xnb w78,1q4w 1mdc 1c7x 19wl 17l9 159x 12yl 10qt zaq xun wek,1qhi 1mpw 1cjo 1a8c 17x0 15lo 13ac 10z0 zi2 y1z wlw,1qu3 1n2f 1cve 1ak2 188q 15xe 13m2 11aq zpe y9b wt8,1r6p 1ney 1d74 1avs 18kg 1694 13xs 11mg zwq ygn x0k,1rja 1nrh 1div 1b7j 18w7 16kv 149j 11y7 1042 ynz x7w,1rvw 1o40 1dul 1bj9 197x 16wl 14l9 129x 10be yvb xf8,1s8i 1ogk 1e6c 1bv0 19jo 178c 14x0 12lo 10iq z2n xmk,1sl3 1ot3 1ei2 1c6q 19ve 17k2 158q 12xe 10q2 z9z xtw,1sxp 1p5m 1ets 1cig 1a74 17vs 15kg 1394 10xs zhb y18,1taa 1pi5 1f5j 1cu7 1aiv 187j 15w7 13kv 119j zon y8k,1tmw 1puo 1fh9 1d5x 1aul 18j9 167x 13wl 11l9 zvz yfw,1tzi 1q78 1ft0 1dho 1b6c 18v0 16jo 148c 11x0 103b yn8,1uc3 1qjr 1g4q 1dte 1bi2 196q 16ve 14k2 128q 10an yuk,1uop 1qwa 1ggg 1e54 1bts 19ig 1774 14vs 12kg 10hz z1w,1v1a 1r8t 1gs7 1egv 1c5j 19u7 17iv 157j 12w7 10pb z98,1vdw 1rlc 1h3x 1esl 1ch9 1a5x 17ul 15j9 137x 10wn zgk,1vqi 1rxw 1hfo 1f4c 1ct0 1aho 186c 15v0 13jo 118c znw,1w33 1saf 1hre 1fg2 1d4q 1ate 18i2 166q 13ve 11k2 zv8,1wfp 1smy 1i34 1frs 1dgg 1b54 18ts 16ig 1474 11vs 102k,1wsa 1szh 1iev 1g3j 1ds7 1bgv 195j 16u7 14iv 127j 109w,1x4w 1tc0 1iql 1gf9 1e3x 1bsl 19h9 175x 14ul 12j9 10h8,1xhi 1tok 1j2c 1gr0 1efo 1c4c 19t0 17ho 156c 12v0 10ok,1xu3 1u13 1je2 1h2q 1ere 1cg2 1a4q 17te 15i2 136q 10vw,1y6p 1udm 1jps 1heg 1f34 1crs 1agg 1854 15ts 13ig 1174,1yja 1uq5 1k1j 1hq7 1fev 1d3j 1as7 18gv 165j 13u7 11iv,1yvw 1v2o 1kd9 1i1x 1fql 1df9 1b3x 18sl 16h9 145x 11ul,1z8i 1vf8 1kp0 1ido 1g2c 1dr0 1bfo 194c 16t0 14ho 126c,1zl3 1vrr 1l0q 1ipe 1ge2 1e2q 1bre 19g2 174q 14te 12i2,1zxp 1w4a 1lcg 1j14 1gps 1eeg 1c34 19rs 17gg 1554 12ts,20aa 1wgt 1lo7 1jcv 1h1j 1eq7 1cev 1a3j 17s7 15gv 135j,20mw 1wtc 1lzx 1jol 1hd9 1f1x 1cql 1af9 183x 15sl 13h9,20zi 1x5w 1mbo 1k0c 1hp0 1fdo 1d2c 1ar0 18fo 164c 13t0,21c3 1xif 1mne 1kc2 1i0q 1fpe 1de2 1b2q 18re 16g2 144q,21op 1xuy 1mz4 1kns 1icg 1g14 1dps 1beg 1934 16rs 14gg,221a 1y7h 1nav 1kzj 1io7 1gcv 1e1j 1bq7 19ev 173j 14s7,22dw 1yk0 1nml 1lb9 1izx 1gol 1ed9 1c1x 19ql 17f9 153x,22qi 1ywk 1nyc 1ln0 1jbo 1h0c 1ep0 1cdo 1a2c 17r0 15fo,2333 1z93 1oa2 1lyq 1jne 1hc2 1f0q 1cpe 1ae2 182q 15re,23fp 1zlm 1ols 1mag 1jz4 1hns 1fcg 1d14 1aps 18eg 1634,23sa 1zy5 1oxj 1mm7 1kav 1hzj 1fo7 1dcv 1b1j 18q7 16ev,244w 20ao 1p99 1mxx 1kml 1ib9 1fzx 1dol 1bd9 191x 16ql,24hi 20n8 1pl0 1n9o 1kyc 1in0 1gbo 1e0c 1bp0 19do 172c,24u3 20zr 1pwq 1nle 1la2 1iyq 1gne 1ec2 1c0q 19pe 17e2,256p 21ca 1q8g 1nx4 1lls 1jag 1gz4 1ens 1ccg 1a14 17ps,25ja 21ot 1qk7 1o8v 1lxj 1jm7 1hav 1ezj 1co7 1acv 181j,25vw 221c 1qvx 1okl 1m99 1jxx 1hml 1fb9 1czx 1aol 18d9,268i 22dw 1r7o 1owc 1ml0 1k9o 1hyc 1fn0 1dbo 1b0c 18p0,26l3 22qf 1rje 1p82 1mwq 1kle 1ia2 1fyq 1dne 1bc2 190q,26xp 232y 1rv4 1pjs 1n8g 1kx4 1ils 1gag 1dz4 1bns 19cg,27aa 23fh 1s6v 1pvj 1nk7 1l8v 1ixj 1gm7 1eav 1bzj 19o7,27mw 23s0 1sil 1q79 1nvx 1lkl 1j99 1gxx 1eml 1cb9 19zx,27zu 244w 1suo 1qjc 1o80 1lwo 1jlc 1ha0 1eyo 1cnc 1ac0,28cu 24ht 1t6s 1qvg 1ok4 1m8s 1jxg 1hm4 1fas 1czg 1ao4,28pu 24ur 1tix 1r7l 1ow9 1mkx 1k9l 1hy9 1fmx 1dbl 1b09,292u 257o 1tv2 1rjq 1p8e 1mx2 1klq 1iae 1fz2 1dnq 1bce,29fu 25km 1u77 1rvv 1pkj 1n97 1kxv 1imj 1gb7 1dzv 1boj,29su 25xk 1ujc 1s80 1pwo 1nlc 1la0 1iyo 1gnc 1ec0 1c0o,2a5u 26ah 1uvg 1sk4 1q8s 1nxg 1lm4 1jas 1gzg 1eo4 1ccs,2aiu 26nf 1v7l 1sw9 1qkx 1o9l 1ly9 1jmx 1hbl 1f09 1cox,2avu 270c 1vjq 1t8e 1qx2 1olq 1mae 1jz2 1hnq 1fce 1d12,2b8u 27da 1vvv 1tkj 1r97 1oxv 1mmj 1kb7 1hzv 1foj 1dd7,2blu 27q8 1w80 1two 1rlc 1pa0 1myo 1knc 1ic0 1g0o 1dpc,2byu 2835 1wk4 1u8s 1rxg 1pm4 1nas 1kzg 1io4 1gcs 1e1g,2cbu 28g3 1ww9 1ukx 1s9l 1py9 1nmx 1lbl 1j09 1gox 1edl,2cou 28t0 1x8e 1ux2 1slq 1qae 1nz2 1lnq 1jce 1h12 1epq,2d1u 295y 1xkj 1v97 1sxv 1qmj 1ob7 1lzv 1joj 1hd7 1f1v,2deu 29iw 1xwo 1vlc 1ta0 1qyo 1onc 1mc0 1k0o 1hpc 1fe0,2dru 29vt 1y8s 1vxg 1tm4 1ras 1ozg 1mo4 1kcs 1i1g 1fq4,2e4u 2a8r 1ykx 1w9l 1ty9 1rmx 1pbl 1n09 1kox 1idl 1g29,2ehu 2alo 1yx2 1wlq 1uae 1rz2 1pnq 1nce 1l12 1ipq 1gee,2euu 2aym 1z97 1wxv 1umj 1sb7 1pzv 1noj 1ld7 1j1v 1gqj,2f7u 2bbk 1zlc 1xa0 1uyo 1snc 1qc0 1o0o 1lpc 1je0 1h2o,2fku 2boh 1zxg 1xm4 1vas 1szg 1qo4 1ocs 1m1g 1jq4 1hes,2fxu 2c1f 209l 1xy9 1vmx 1tbl 1r09 1oox 1mdl 1k29 1hqx,2gau 2cec 20lq 1yae 1vz2 1tnq 1rce 1p12 1mpq 1kee 1i32,2gnu 2cra 20xv 1ymj 1wb7 1tzv 1roj 1pd7 1n1v 1kqj 1if7,2h0u 2d48 21a0 1yyo 1wnc 1uc0 1s0o 1ppc 1ne0 1l2o 1irc,2hdu 2dh5 21m4 1zas 1wzg 1uo4 1scs 1q1g 1nq4 1les 1j3g,2hqu 2du3 21y9 1zmx 1xbl 1v09 1sox 1qdl 1o29 1lqx 1jfl,2i3u 2e70 22ae 1zz2 1xnq 1vce 1t12 1qpq 1oee 1m32 1jrq,2igu 2ejy 22mj 20b7 1xzv 1voj 1td7 1r1v 1oqj 1mf7 1k3v,2itu 2eww 22yo 20nc 1yc0 1w0o 1tpc 1re0 1p2o 1mrc 1kg0,2j6u 2f9t 23as 20zg 1yo4 1wcs 1u1g 1rq4 1pes 1n3g 1ks4,2jju 2fmr 23mx 21bl 1z09 1wox 1udl 1s29 1pqx 1nfl 1l49,2jwu 2fzo 23z2 21nq 1zce 1x12 1upq 1see 1q32 1nrq 1lge,2k9u 2gcm 24b7 21zv 1zoj 1xd7 1v1v 1sqj 1qf7 1o3v 1lsj,2kmu 2gpk 24nc 22c0 200o 1xpc 1ve0 1t2o 1qrc 1og0 1m4o,2kzu 2h2h 24zg 22o4 20cs 1y1g 1vq4 1tes 1r3g 1os4 1mgs,2lcu 2hff 25bl 2309 20ox 1ydl 1w29 1tqx 1rfl 1p49 1msx,2lpu 2hsc 25nq 23ce 2112 1ypq 1wee 1u32 1rrq 1pge 1n52,2m2u 2i5a 25zv 23oj 21d7 1z1v 1wqj 1uf7 1s3v 1psj 1nh7,2mfu 2ii8 26c0 240o 21pc 1ze0 1x2o 1urc 1sg0 1q4o 1ntc,2msu 2iv5 26o4 24cs 221g 1zq4 1xes 1v3g 1ss4 1qgs 1o5g,2n5u 2j83 2709 24ox 22dl 2029 1xqx 1vfl 1t49 1qsx 1ohl,2niu 2jl0 27ce 2512 22pq 20ee 1y32 1vrq 1tge 1r52 1otq,2o1c 2jxy 27oj 25d7 231v 20qj 1yf7 1w3v 1tsj 1rh7 1p5v,2okb 2kaw 280o 25pc 23e0 212o 1yrc 1wg0 1u4o 1rtc 1pi0,2p39 2knt 28cs 261g 23q4 21es 1z3g 1ws4 1ugs 1s5g 1pu4,2pm8 2l0r 28ox 26dl 2429 21qx 1zfl 1x49 1usx 1shl 1q69,2q56 2ldo 2912 26pq 24ee 2232 1zrq 1xge 1v52 1stq 1qie,2qo5 2lqm 29d7 271v 24qj 22f7 203v 1xsj 1vh7 1t5v 1quj,2r73 2m3k 29pc 27e0 252o 22rc 20g0 1y4o 1vtc 1ti0 1r6o,2rq2 2mgh 2a1g 27q4 25es 233g 20s4 1ygs 1w5g 1tu4 1ris,2s90 2mtf 2adl 2829 25qx 23fl 2149 1ysx 1whl 1u69 1rux,2srz 2n6c 2apq 28ee 2632 23rq 21ge 1z52 1wtq 1uie 1s72,2tax 2nja 2b1v 28qj 26f7 243v 21sj 1zh7 1x5v 1uuj 1sj7,2ttw 2o1w 2be0 292o 26rc 24g0 224o 1ztc 1xi0 1v6o 1svc,2ucu 2okr 2bq4 29es 273g 24s4 22gs 205g 1xu4 1vis 1t7g,2uvt 2p3m 2c29 29qx 27fl 2549 22sx 20hl 1y69 1vux 1tjl,2ver 2pmh 2cee 2a32 27rq 25ge 2352 20tq 1yie 1w72 1tvq,2vxq 2q5c 2cqj 2af7 283v 25sj 23h7 215v 1yuj 1wj7 1u7v,2wgo 2qo7 2d2o 2arc 28g0 264o 23tc 21i0 1z6o 1wvc 1uk0,2wzn 2r72 2des 2b3g 28s4 26gs 245g 21u4 1zis 1x7g 1uw4,2xil 2rpx 2dqx 2bfl 2949 26sx 24hl 2269 1zux 1xjl 1v89,2y1k 2s8s 2e32 2brq 29ge 2752 24tq 22ie 2072 1xvq 1vke,2yki 2srn 2ef7 2c3v 29sj 27h7 255v 22uj 20j7 1y7v 1vwj,2z3h 2tai 2erc 2cg0 2a4o 27tc 25i0 236o 20vc 1yk0 1w8o,2zmf 2ttd 2f3g 2cs4 2ags 285g 25u4 23is 217g 1yw4 1wks,305e 2uc8 2ffl 2d49 2asx 28hl 2669 23ux 21jl 1z89 1wwx,30oc 2uv3 2frq 2dge 2b52 28tq 26ie 2472 21vq 1zke 1x92,317b 2vdy 2g3v 2dsj 2bh7 295v 26uj 24j7 227v 1zwj 1xl7,31q9 2vwt 2gg0 2e4o 2btc 29i0 276o 24vc 22k0 208o 1xxc,3298 2wfo 2gs4 2egs 2c5g 29u4 27is 257g 22w4 20ks 1y9g,32s6 2wyj 2h49 2esx 2chl 2a69 27ux 25jl 2389 20wx 1yll,33b5 2xhe 2hge 2f52 2ctq 2aie 2872 25vq 23ke 2192 1yxq,33u3 2y09 2hsj 2fh7 2d5v 2auj 28j7 267v 23wj 21l7 1z9v,34d2 2yj4 2i4o 2ftc 2di0 2b6o 28vc 26k0 248o 21xc 1zm0,34w0 2z1z 2igs 2g5g 2du4 2bis 297g 26w4 24ks 229g 1zy4,35ez 2zku 2isx 2ghl 2e69 2bux 29jl 2789 24wx 22ll 20a9,35xx 303p 2j52 2gtq 2eie 2c72 29vq 27ke 2592 22xq 20me,36gw 30mk 2jh7 2h5v 2euj 2cj7 2a7v 27wj 25l7 239v 20yj,36zu 315f 2jtc 2hi0 2f6o 2cvc 2ak0 288o 25xc 23m0 21ao,37it 31oa 2k5g 2hu4 2fis 2d7g 2aw4 28ks 269g 23y4 21ms,381r 3275 2khl 2i69 2fux 2djl 2b89 28wx 26ll 24a9 21yx'.split(',').map((r) => {
+const v = r ? r.split(' ').map((x) => parseInt(x, 36) * 10) : [];
+while (v.length < 11) v.push(0);
+return v;
+});
+g.WC.taxTable = { lower, rows, at10M: [1507400, 1431570, 1200840, 1170840, 1140840, 1110840, 1080840, 1050840, 1020840, 990840, 960840] };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const { idiv, floorTo10, clamp, date } = WC.core;
+const RATES = [
+{ from: date(2026, 1, 1), minWage: 10320, pension: 0.0475, pensionMin: 400000, pensionMax: 6370000, health: 0.03595, care: 0.004724, employment: 0.009 },
+{ from: date(2026, 7, 1), minWage: 10320, pension: 0.0475, pensionMin: 410000, pensionMax: 6590000, health: 0.03595, care: 0.004724, employment: 0.009 },
+{ from: date(2027, 1, 1), minWage: 10700, pension: 0.05, pensionMin: 410000, pensionMax: 6590000, health: 0.03595, care: 0.004997, employment: 0.009 },
+];
+const ratesFor = (d) => {
+let r = RATES[0];
+for (const e of RATES) if (e.from <= d) r = e;
+return r;
+};
+const socialInsurance = (taxable, r) => {
+const base = clamp(idiv(taxable, 1000) * 1000, r.pensionMin, r.pensionMax);
+return {
+pension: floorTo10(base * r.pension),
+health: floorTo10(taxable * r.health),
+care: floorTo10(taxable * r.care),
+employment: floorTo10(taxable * r.employment),
+};
+};
+const freelancePercent = (payDate) => (payDate < date(2027, 1, 1) ? 3 : 2);
+const freelanceTax = (taxable, percent) => {
+const income = floorTo10(taxable * (percent / 100));
+return { income, local: floorTo10(income * 0.1) };
+};
+const childDeduction = (n) => (n <= 0 ? 0 : n === 1 ? 20830 : 45830 + (n - 2) * 33330);
+const byFamily = (row, family) =>
+family <= 11 ? row[family - 1] : Math.max(0, row[10] - (row[9] - row[10]) * (family - 11));
+const tableTax = (monthly, family) => {
+const t = WC.taxTable;
+if (monthly < t.lower[0] * 1000) return 0;
+if (monthly < 10000000) {
+const k = idiv(monthly, 1000);
+let lo = 0, hi = t.lower.length - 1;
+while (lo < hi) {
+const mid = (lo + hi + 1) >> 1;
+if (t.lower[mid] <= k) lo = mid; else hi = mid - 1;
+}
+return byFamily(t.rows[lo], family);
+}
+const top = byFamily(t.at10M, family);
+if (monthly === 10000000) return top;
+let extra;
+if (monthly <= 14000000) extra = (monthly - 10000000) * 0.98 * 0.35 + 25000;
+else if (monthly <= 28000000) extra = 1397000 + (monthly - 14000000) * 0.98 * 0.38;
+else if (monthly <= 30000000) extra = 6610600 + (monthly - 28000000) * 0.98 * 0.4;
+else if (monthly <= 45000000) extra = 7394600 + (monthly - 30000000) * 0.4;
+else if (monthly <= 87000000) extra = 13394600 + (monthly - 45000000) * 0.42;
+else extra = 31034600 + (monthly - 87000000) * 0.45;
+return floorTo10(top + extra);
+};
+const withholding = (monthly, dependents, children) => {
+const family = Math.max(1, dependents || 1);
+return Math.max(0, tableTax(monthly, family) - childDeduction(clamp(children || 0, 0, family - 1)));
+};
+WC.pay = { RATES, ratesFor, socialInsurance, freelancePercent, freelanceTax, withholding, childDeduction, HOURS_PER_MONTH: 209, WEEKS_PER_MONTH: 4.345 };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const P = WC.pay;
+const { idiv, floorTo10, clamp } = WC.core;
+const netPay = ({ monthlyGross, nonTaxable = 200000, dependents = 1, children = 0 }, rates) => {
+const taxable = clamp(monthlyGross - nonTaxable, 0, monthlyGross);
+const ins = P.socialInsurance(taxable, rates);
+const income = P.withholding(taxable, dependents, children);
+const local = floorTo10(income * 0.1);
+const insurance = ins.pension + ins.health + ins.care + ins.employment;
+const total = insurance + income + local;
+return { monthlyGross, taxable, ...ins, insurance, income, local, total, monthlyNet: monthlyGross - total, annualNet: (monthlyGross - total) * 12 };
+};
+const fromAnnual = (annual) => idiv(annual, 12);
+WC.salary = { netPay, fromAnnual };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const comma = (v) => String(Math.abs(Math.round(v))).replace(/\B(?=(\d{3})+$)/g, ',');
+const won = (v) => (v < 0 ? '−' : '') + comma(v) + '원';
+const korean = (v) => {
+if (!v) return '';
+const eok = Math.floor(v / 1e8), man = Math.floor((v % 1e8) / 1e4), rest = v % 1e4;
+const parts = [];
+if (eok) parts.push(comma(eok) + '억');
+if (man) parts.push(comma(man) + '만');
+return parts.length ? parts.join(' ') + (rest ? ' ' + comma(rest) + '원' : ' 원') : comma(rest) + '원';
+};
+const ymd = (d) => `${d.getUTCFullYear()}년 ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+const trim = (n, digits) => String(+n.toFixed(digits));
+const milli = (m) => trim(m / 1000, 3) + '%';
+const bp = (b) => trim(b / 100, 2) + '%';
+const parseRate = (s, digits) => {
+const m = /^(\d{0,3})(?:\.(\d*))?$/.exec(String(s == null ? '' : s).trim());
+if (!m || (!m[1] && !m[2])) return null;
+return +(m[1] || 0) * 10 ** digits + +((m[2] || '') + '000').slice(0, digits);
+};
+const months = (n) => {
+const y = Math.floor(n / 12), m = n % 12;
+return [y ? y + '년' : '', m ? m + '개월' : ''].filter(Boolean).join(' ') || '0개월';
+};
+WC.fmt = { comma, won, korean, ymd, trim, milli, bp, parseRate, months };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const { won, trim } = WC.fmt;
+WC.view = (v) => {
+const annual = v.mode === 'annual';
+if (!v.amount) return { need: `${annual ? '연봉' : '월급'}을 넣으면 한 달에 통장에 들어오는 돈을 계산해요.` };
+const year = +v.year;
+const rates = WC.pay.ratesFor(WC.core.date(year, 12, 31));
+const gross = annual ? WC.salary.fromAnnual(v.amount) : v.amount;
+const family = +v.family || 1, kids = Math.min(+v.kids || 0, family - 1);
+const r = WC.salary.netPay({ monthlyGross: gross, nonTaxable: v.nonTaxable, dependents: family, children: kids }, rates);
+if (gross <= 0 || r.monthlyNet < 0) return { need: '급여가 떼는 보험료보다 적어요. 금액을 끝까지 넣었는지 확인해 주세요.' };
+const ratio = trim((r.monthlyNet / gross) * 100, 1);
+const notes = [['info', '연봉에 퇴직금이 들어 있는 계약이면 12로 나눈 월급이 달라져요. 이 계산은 연봉을 12로 똑같이 나눈 월급을 써요.']];
+if (year === 2027) notes.push(['info', '2027년 고용보험료율을 0.9%에서 1.0%로 올리는 개정안은 아직 공포되지 않아 0.9%로 계산했어요. 간이세액표도 2027년에 바뀔 수 있어요.']);
+if (r.taxable < 1000000) notes.push(['info', '월 과세 급여가 적으면 간이세액표에서 소득세가 0원에 가까워요.']);
+if (gross - v.nonTaxable < 0) notes.push(['warn', '비과세 금액이 월급보다 커요. 비과세는 월급 안에서만 인정돼요.']);
+return {
+label: '한 달 실수령액 (예상)',
+value: won(r.monthlyNet),
+sub: `세전 월급 ${won(gross)}에서 ${won(r.total)}을 뗀 금액 · 연 ${won(r.annualNet)}`,
+cards: [['4대보험', won(r.insurance)], ['소득세·지방세', won(r.income + r.local)], ['실수령 비율', ratio + '%']],
+steps: [
+annual ? ['월 세전 급여', won(gross), `연봉 ${won(v.amount)} ÷ 12`] : ['월 세전 급여', won(gross)],
+['비과세 (식대 등)', won(Math.min(v.nonTaxable, gross)), '세금·보험료를 매기지 않는 부분'],
+['과세 대상 월급', won(r.taxable), '세전 − 비과세'],
+['국민연금', '−' + won(r.pension), `${trim(rates.pension * 100, 3)}% · 기준소득월액 ${won(rates.pensionMin)}~${won(rates.pensionMax)}`],
+['건강보험', '−' + won(r.health), trim(rates.health * 100, 3) + '%'],
+['장기요양보험', '−' + won(r.care), trim(rates.care * 100, 4) + '%'],
+['고용보험', '−' + won(r.employment), trim(rates.employment * 100, 3) + '%'],
+['소득세', '−' + won(r.income), `간이세액표 · 가족 ${family}명, 8~20세 자녀 ${kids}명`],
+['지방소득세', '−' + won(r.local), '소득세 × 10%'],
+['한 달 실수령액', won(r.monthlyNet), '', 1],
+],
+notes,
+};
+};
+})(globalThis);
+(function () {
+'use strict';
+const WC = globalThis.WC;
+const form = document.getElementById('calc');
+const out = document.getElementById('out');
+const bar = document.getElementById('bar');
+if (!form || !WC || !WC.view) return;
+const { comma, korean } = WC.fmt;
+const MAX = 1e10; // 100억 원
+const el = (tag, cls, text) => {
+const e = document.createElement(tag);
+if (cls) e.className = cls;
+if (text != null) e.textContent = text;
+return e;
+};
+const digits = (s) => s.replace(/[^\d]/g, '');
+const readOne = (i) => {
+const t = i.dataset.t, raw = i.value.trim();
+if (i.type === 'checkbox') return i.checked;
+if (t === 'money') return raw === '' ? ('null' in i.dataset ? null : 0) : Math.min(MAX, +digits(raw));
+if (t === 'int') return raw === '' ? null : +digits(raw);
+if (t === 'num') return raw === '' ? null : Math.max(0, parseFloat(raw) || 0);
+if (t === 'date') return WC.core.parseDate(raw);
+return raw;
+};
+const values = () => {
+const v = {};
+for (const i of form.querySelectorAll('[data-k]')) {
+if (i.closest('[data-list]')) continue;
+if (i.type === 'radio') { if (i.checked) v[i.dataset.k] = i.value; } else v[i.dataset.k] = readOne(i);
+}
+for (const l of form.querySelectorAll('[data-list]')) {
+v[l.dataset.list] = [...l.querySelectorAll('.row')].map((r) => Object.fromEntries([...r.querySelectorAll('[data-k]')].map((i) => [i.dataset.k, readOne(i)])));
+}
+return v;
+};
+const toggle = (v) => {
+for (const e of form.querySelectorAll('[data-show]')) {
+e.hidden = !e.dataset.show.split('&').every((c) => {
+const [k, want] = c.split('=');
+return want.split('|').includes(String(v[k]));
+});
+}
+};
+const formatMoney = (i) => {
+const before = i.value.slice(0, i.selectionStart ?? i.value.length).replace(/[^\d]/g, '').length;
+let d = digits(i.value).replace(/^0+(?=\d)/, '');
+if (+d > MAX) d = String(MAX);
+i.value = d === '' ? '' : comma(+d);
+let pos = 0, seen = 0;
+while (pos < i.value.length && seen < before) if (i.value[pos++] !== ',') seen++;
+if (document.activeElement === i) i.setSelectionRange(pos, pos);
+const read = i.closest('.f')?.querySelector('.read');
+if (read) read.textContent = +d >= 10000 ? korean(+d) : '';
+};
+const table = (t) => {
+const wrap = el(t.fold ? 'details' : 'div', 'tbl');
+wrap.append(el(t.fold ? 'summary' : 'h3', '', t.title));
+const tb = el('table'), hr = el('tr');
+t.head.forEach((h) => { const th = el('th', '', h); th.scope = 'col'; hr.append(th); });
+const head = el('thead'); head.append(hr);
+const body = el('tbody');
+t.rows.forEach((r, n) => {
+const tr = el('tr', t.mark === n ? 'on' : '');
+r.forEach((c, i) => { const td = el(i ? 'td' : 'th', '', c); if (!i) td.scope = 'row'; tr.append(td); });
+body.append(tr);
+});
+tb.append(head, body);
+wrap.append(tb);
+return wrap;
+};
+const draw = (r) => {
+const open = new Set([...out.querySelectorAll('details[open] > summary')].map((s) => s.textContent));
+out.textContent = '';
+out.classList.toggle('empty', !!r.need);
+bar.hidden = !!r.need;
+if (r.need) { out.append(el('p', 'need', r.need)); return; }
+out.append(el('p', 'label', r.label), el('p', 'value ' + (r.tone || ''), r.value));
+if (r.sub) out.append(el('p', 'sub', r.sub));
+const dl = el('dl', 'cards');
+for (const [l, x] of r.cards) { const d = el('div'); d.append(el('dt', '', l), el('dd', '', x)); dl.append(d); }
+out.append(dl);
+for (const [t, s] of r.notes) out.append(el('p', 'note ' + t, s));
+out.append(el('h3', '', '이렇게 계산했어요'));
+const ol = el('ol', 'steps');
+for (const [l, x, why, strong] of r.steps) {
+const li = el('li', strong ? 'strong' : '');
+const left = el('span', 'l', l);
+if (why) left.append(el('small', '', why));
+li.append(left, el('span', 'v', x === '−0원' ? '0원' : x));
+ol.append(li);
+}
+out.append(ol);
+for (const t of r.tables || []) {
+const e = table(t);
+if (open.has(t.title)) e.open = true;
+out.append(e);
+}
+bar.querySelector('.bl').textContent = r.label;
+const bv = bar.querySelector('.bv');
+bv.textContent = r.value;
+bv.className = 'bv ' + (r.tone || '');
+};
+const update = () => {
+const v = values();
+toggle(v);
+let r;
+try { r = WC.view(v); } catch (e) { console.error(e); r = { need: '계산하지 못했어요. 넣은 값을 확인해 주세요.' }; }
+draw(r);
+};
+const addRow = (list) => {
+const rows = list.querySelector('.rows');
+if (rows.children.length >= +list.dataset.max) return null;
+rows.append(list.querySelector('template').content.cloneNode(true));
+const row = rows.lastElementChild;
+const n = rows.children.length;
+row.querySelectorAll('[data-k]').forEach((i) => i.setAttribute('aria-label', `${n}번째 ${i.getAttribute('aria-label')}`));
+list.querySelector('.add').hidden = n >= +list.dataset.max;
+return row;
+};
+const setDefaults = () => {
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+for (const i of form.querySelectorAll('[data-default]')) {
+if (i.dataset.default === 'today') i.value = today;
+if (i.dataset.default === 'year' && +i.value === Math.min(2027, Math.max(2026, now.getFullYear()))) i.checked = true;
+}
+};
+const refreshMoney = () => form.querySelectorAll('[data-t=money]').forEach(formatMoney);
+const clear = () => {
+form.reset();
+form.querySelectorAll('.rows').forEach((r) => { r.textContent = ''; });
+form.querySelectorAll('.add').forEach((b) => { b.hidden = false; });
+setDefaults();
+refreshMoney();
+};
+const example = () => {
+const mode = form.querySelector('[data-k=mode]:checked')?.value;
+clear();
+if (mode) { const m = form.querySelector(`[data-k=mode][value="${mode}"]`); if (m) m.checked = true; }
+for (const i of form.querySelectorAll('[data-ex]')) {
+if (i.closest('template')) continue;
+if (i.type === 'checkbox') i.checked = true;
+else if (i.type === 'radio') i.checked = true;
+else i.value = i.dataset.ex;
+}
+for (const l of form.querySelectorAll('[data-list][data-exrows]')) {
+for (const data of JSON.parse(l.dataset.exrows)) {
+const row = addRow(l);
+for (const [k, x] of Object.entries(data)) row.querySelector(`[data-k=${k}]`).value = x;
+}
+}
+refreshMoney();
+update();
+};
+form.addEventListener('input', (e) => {
+if (e.target.dataset.t === 'money') formatMoney(e.target);
+if (e.target.dataset.t === 'int') e.target.value = digits(e.target.value);
+update();
+});
+form.addEventListener('change', update);
+form.addEventListener('submit', (e) => { e.preventDefault(); out.scrollIntoView({ behavior: 'smooth' }); });
+form.addEventListener('click', (e) => {
+const b = e.target.closest('button');
+if (!b) return;
+if (b.dataset.set) {
+const i = b.closest('.f').querySelector('[data-k]');
+i.value = b.dataset.set;
+if (i.dataset.t === 'money') formatMoney(i);
+} else if (b.classList.contains('add')) addRow(b.closest('[data-list]'))?.querySelector('[data-k]').focus();
+else if (b.classList.contains('del')) {
+const list = b.closest('[data-list]');
+b.closest('.row').remove();
+list.querySelector('.add').hidden = false;
+list.querySelector('.add').focus();
+} else if (b.id === 'ex') return example();
+else if (b.id === 'clear') clear();
+else return;
+update();
+});
+new IntersectionObserver(([x]) => bar.classList.toggle('off', x.isIntersecting || x.boundingClientRect.top < 0), { rootMargin: '0px 0px -90px 0px' }).observe(out);
+bar.addEventListener('click', () => out.scrollIntoView({ behavior: 'smooth' }));
+const q = new URLSearchParams(location.search);
+if (q.has('ads')) document.documentElement.classList.add('show-ads');
+setDefaults();
+const m = q.get('mode') && [...form.querySelectorAll('[data-k=mode]')].find((i) => i.value === q.get('mode'));
+if (m) m.checked = true;
+if (q.has('ex')) example(); else { refreshMoney(); update(); }
+})();</script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>자동차세 계산기 | 배기량·차령별 세금, 1월 연납 할인 - 바로셈</title>
+<meta name="description" content="배기량과 최초 등록일을 넣으면 1년 자동차세와 지방교육세를 계산합니다. 오래된 차 할인과 1월·3월·6월·9월 연납 할인 금액을 비교합니다.">
+<link rel="canonical" href="https://jdjhaha4.github.io/calc/car-tax.html">
+<meta property="og:url" content="https://jdjhaha4.github.io/calc/car-tax.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바로셈">
+<meta property="og:title" content="자동차세 계산기 | 배기량·차령별 세금, 1월 연납 할인 - 바로셈">
+<meta property="og:description" content="배기량과 최초 등록일을 넣으면 1년 자동차세와 지방교육세를 계산합니다. 오래된 차 할인과 1월·3월·6월·9월 연납 할인 금액을 비교합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#eef2f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230a6448%22%2F%3E%3Cpath%20d%3D%22M8%2012h16M8%2020h16%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#eef2f0;--paper:#fff;--ink:#15211c;--dim:#55635c;--line:#d5ddd8;--main:#0a6448;--soft:#e2efe8;--plus:#0a6448;--minus:#b02a1c;--warn:#fdeedd;--warnink:#7a3d00;--r:10px}*{box-sizing:border-box}html{color-scheme:light;-webkit-text-size-adjust:100%;scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}[hidden]{display:none!important}a{color:var(--main)}h1,h2,h3{line-height:1.3;letter-spacing:-.02em;text-wrap:balance}:focus-visible{outline:3px solid #f0a429;outline-offset:2px}.wrap{max-width:1040px;margin:0 auto;padding:0 16px}.top{padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}.top .name{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.03em}.top .all{font-size:15px;padding:8px 0}h1{font-size:26px;margin:10px 0 6px}.lead{margin:0 0 18px;color:var(--dim);max-width:44em}.grid{display:grid;gap:18px}form{background:var(--paper);border-radius:var(--r);padding:16px;min-width:0}.tools{display:flex;gap:8px;justify-content:flex-end;margin-bottom:6px}button{font:inherit;cursor:pointer}.tools button,.chips button,.add,.del{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:14px;min-height:36px}.tools button:hover,.chips button:hover,.add:hover,.del:hover{border-color:var(--main)}.f{margin:0 0 16px;min-width:0;border:0;padding:0}.f>label,.f>legend{display:block;font-weight:700;font-size:15px;padding:0;margin-bottom:6px}.in{display:flex;align-items:center;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;padding-right:12px}.in:focus-within{border-color:var(--main);box-shadow:0 0 0 3px var(--soft)}.in input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:18px;padding:11px 12px;text-align:right;font-variant-numeric:tabular-nums;outline:0;color:inherit}.in input::placeholder{color:#7d8a83}.in span{color:var(--dim);font-size:15px}input[type=date],select{width:100%;font:inherit;font-size:17px;padding:11px 12px;border:1.5px solid #9aa8a0;border-radius:8px;background:#fff;color:inherit;min-height:50px}.read{margin:4px 2px 0;font-size:14px;color:var(--main);text-align:right}.read:empty{display:none}.help{margin:5px 2px 0;font-size:14px;color:var(--dim)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg label{flex:1 1 auto;position:relative}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.seg span{display:block;text-align:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;font-size:15px;background:#fff}.seg input:checked+span{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid #f0a429;outline-offset:2px}.check{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:15px}.check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--main)}.check small{display:block;color:var(--dim);font-size:14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;align-items:start}form details{border-top:1px solid var(--line)}form summary{padding:13px 2px;font-weight:700;cursor:pointer}form summary small{font-weight:400;color:var(--dim);font-size:14px;margin-left:6px}form details[open]{padding-bottom:4px}.row{display:flex;gap:8px;margin-bottom:8px;align-items:center}.row select{flex:1;min-width:0}.row .in{flex:1.2;min-width:0}.wide .row{flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}.wide .row select{flex:1 0 100%}.wide .row .in:nth-of-type(1){flex:1 0 100%}.del{flex:none}.side{min-width:0}#out{background:var(--paper);border-radius:var(--r) var(--r) 0 0;padding:20px 18px 28px;position:relative;--z:radial-gradient(circle at 8px 100%,#0000 6px,#000 6.5px) 0 0/16px 100%;-webkit-mask:var(--z);mask:var(--z)}#out.empty{color:var(--dim);text-align:center;padding:40px 18px 48px}#out p{margin:0}#out h3{font-size:16px;margin:22px 0 4px}.label{font-weight:700}.value{font-size:clamp(28px,9vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}.plus{color:var(--plus)}.minus{color:var(--minus)}.sub{color:var(--dim);font-size:15px}.cards{display:flex;flex-wrap:wrap;gap:0 14px;margin:16px 0 14px;border-block:1px dashed #a9b6af}.cards div{padding:10px 0;flex:1 1 auto}.cards dt{font-size:13px;color:var(--dim)}.cards dd{margin:0;font-weight:700;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}#out .note{font-size:14.5px;line-height:1.55;padding:9px 12px;border-radius:8px;background:#f1f4f2;margin-bottom:8px}#out .note.warn{background:var(--warn);color:var(--warnink)}#out .note.good{background:var(--soft);color:#07452f}.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #e8edea;font-size:15px}.steps small{display:block;color:var(--dim);font-size:13px;line-height:1.45}.steps .v{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.steps .strong{font-weight:700}.steps .strong small{font-weight:400}.tbl{margin-top:6px}.tbl summary{font-weight:700;padding:12px 0;cursor:pointer;border-bottom:1px solid #e8edea}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px 4px;border-bottom:1px solid #e8edea;text-align:right;font-weight:400}th:first-child{text-align:left}thead th{color:var(--dim);font-size:13px}tr.on{background:var(--soft)}tr.on th,tr.on td{font-weight:700}#bar{position:fixed;inset:auto 0 0;z-index:5;border:0;width:100%;background:var(--ink);color:#fff;padding:11px 16px calc(11px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;transition:transform .18s}#bar.off{transform:translateY(110%);visibility:hidden}#bar .bl{font-size:14px}#bar .bv{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;color:#fff}#bar .bv.minus{color:#ffb4a8}#bar .bv.plus{color:#9be3c3}.text{max-width:720px;margin:34px 0 0}.text h2{font-size:20px;margin:30px 0 8px}.text h3{font-size:16px;margin:16px 0 2px}.text p{margin:0 0 10px}.scroll{overflow-x:auto;background:var(--paper);border-radius:var(--r);padding:4px 14px}.base td,.base th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;font-size:14.5px}.base tr:last-child>*{border-bottom:0}.base thead th{white-space:nowrap}.date{white-space:nowrap}.rel{list-style:none;padding:0;margin:0;background:var(--paper);border-radius:var(--r)}.rel li+li{border-top:1px solid #e8edea}.rel a{display:block;padding:13px 16px;text-decoration:none;color:var(--ink);font-weight:700}.rel a:hover{color:var(--main)}.rel small{display:block;font-weight:400;color:var(--dim);font-size:14px}.app{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:var(--r);padding:16px;margin-top:30px;max-width:720px}.app img{width:60px;height:60px;border-radius:14px;flex:none}.app h2{font-size:17px;margin:0 0 2px}.app p{margin:0;font-size:15px;color:var(--dim)}.app a{display:inline-block;margin-top:9px;background:var(--main);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:8px;font-size:15px}.near{display:flex;gap:12px;align-items:center;background:var(--soft);border-radius:var(--r);padding:11px 14px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}.near img{border-radius:9px;flex:none}.near small{display:block;font-weight:400;font-size:13px;color:var(--dim)}#out.empty+.near{display:none}.care{max-width:720px;font-size:14px;color:var(--dim);margin:26px 0 0}footer{margin-top:40px;border-top:1px solid var(--line);padding:18px 0 96px;font-size:14px;color:var(--dim)}footer a{margin-right:14px}.ad{display:none}.show-ads .ad{display:grid;place-items:center;min-height:250px;margin:28px 0;border:2px dashed #9aa8a0;border-radius:var(--r);color:var(--dim);max-width:720px;font-size:14px;text-align:center}.home h1{font-size:28px}.home h2{font-size:17px;margin:28px 0 8px}.home .eg{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:4px;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--main)}.home .eg small{font-size:13.5px}.home .eg b{white-space:nowrap}@media(max-width:599px){.base thead{display:none}.base tr{display:block;padding:10px 0;border-bottom:1px solid #e8edea}.base tr:last-child{border:0}.base td,.base th{display:block;padding:0;border:0}.base th{font-weight:700}.base .date::before{content:"확인한 날 "}.base .date{color:var(--dim)}.base.plain tr{display:flex}.base.plain tr>*{flex:1}}@media(min-width:860px){h1{font-size:32px}.home h1{font-size:34px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:24px}form{padding:22px}#out{padding:26px 26px 34px}#bar{display:none}.home .cols{columns:2;column-gap:24px}.home .cols section{break-inside:avoid;padding-top:28px}.home .cols h2{margin-top:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{form,#bar,.app,.near,footer,.rel{display:none}body{background:#fff}}.guide h2{font-size:20px;margin:26px 0 8px}.guide h3{font-size:16px;margin:16px 0 4px}.guide h4{font-size:15px;margin:12px 0 2px}.guide .meta{color:var(--dim);font-size:14px;margin:-4px 0 14px}.guide ul,.guide ol{margin:0 0 12px;padding-left:22px}.guide li{margin:3px 0}.guide blockquote{margin:12px 0;padding:8px 14px;background:var(--paper);border-left:4px solid var(--main);border-radius:var(--r);font-size:15px}.guide blockquote p{margin:4px 0}.guide pre{background:var(--paper);padding:12px 14px;border-radius:var(--r);overflow-x:auto;font-size:14px;line-height:1.6;white-space:pre-wrap}.gt{border-collapse:collapse;min-width:100%}.gt th,.gt td{overflow-wrap:normal;text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #e8edea;font-size:14px}.gt thead th{white-space:nowrap}.gt tr:last-child>*{border-bottom:0}.guide a{word-break:break-all}.guide .scroll{margin:0 0 14px}@media(max-width:599px){.guide .scroll{padding:4px 10px}.gt th,.gt td{font-size:13px;padding-right:8px}.gt tr>:last-child{padding-right:0}.gt thead th{white-space:normal}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"자동차세 계산기","description":"배기량과 최초 등록일을 넣으면 1년 자동차세와 지방교육세를 계산합니다. 오래된 차 할인과 1월·3월·6월·9월 연납 할인 금액을 비교합니다.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-24","url":"https://jdjhaha4.github.io/calc/car-tax.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"연납하고 차를 팔면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"판 날 뒤의 세금은 날수로 계산해 돌려받아요. 폐차해도 같아요."}},{"@type":"Question","name":"연납은 매년 신청해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"전년에 연납한 차는 보통 1월에 할인된 납부서가 와요. 차를 바꿨으면 새로 신청해야 해요. 자동이체로는 연납되지 않으니 직접 내야 해요."}},{"@type":"Question","name":"고지서와 몇십 원 달라요.","acceptedAnswer":{"@type":"Answer","text":"10원 미만을 버리는 순서와 날수 때문에 조금 다를 수 있어요. 정확한 금액은 위택스에서 확인하세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"바로셈","item":"https://jdjhaha4.github.io/calc/"},{"@type":"ListItem","position":2,"name":"자동차세 계산기","item":"https://jdjhaha4.github.io/calc/car-tax.html"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="name" href="index.html">바로셈</a><a class="all" href="index.html">계산기 모두 보기</a></header>
+<main>
+<h1>자동차세 계산기</h1>
+<p class="lead">배기량과 차의 나이로 1년 자동차세를 계산하고, 1월에 한꺼번에 내면 얼마나 줄어드는지 보여 줘요.</p>
+<div class="grid">
+<form id="calc" novalidate>
+<div class="tools"><button type="button" id="ex">예시 넣기</button><button type="button" id="clear">지우기</button></div>
+<fieldset class="f"><legend>차 종류</legend><div class="seg"><label><input type="radio" name="car-tax-kind" value="engine" data-k="kind" data-t="seg" checked><span>휘발유·경유·LPG·하이브리드</span></label><label><input type="radio" name="car-tax-kind" value="electric" data-k="kind" data-t="seg"><span>전기·수소</span></label></div></fieldset><div class="f" data-show="kind=engine"><label for="car-tax-cc">배기량</label><div class="in"><input type="text" autocomplete="off" inputmode="numeric" id="car-tax-cc" data-k="cc" data-t="int" data-ex="1998" placeholder="1998" maxlength="4"><span aria-hidden="true">cc</span></div><div class="chips"><button type="button" data-set="998">998 (경차)</button><button type="button" data-set="1598">1,598</button><button type="button" data-set="1998">1,998</button><button type="button" data-set="2497">2,497</button><button type="button" data-set="2996">2,996</button></div></div><div class="f"><label for="car-tax-reg">최초 등록일</label><input type="date" min="1970-01-01" max="2060-12-31" id="car-tax-reg" data-k="reg" data-t="date" data-ex="2022-03-10" aria-describedby="car-tax-reg-h"><p class="help" id="car-tax-reg-h">자동차등록증에 있어요. 중고차도 처음 등록한 날을 넣어요. 만든 해와 등록한 해가 다르면 만든 해의 12월 31일을 넣으세요.</p></div><fieldset class="f"><legend>어느 해 세금인가요</legend><div class="seg"><label><input type="radio" name="car-tax-year" value="2026" data-k="year" data-t="seg" data-default="year" checked><span>2026년</span></label><label><input type="radio" name="car-tax-year" value="2027" data-k="year" data-t="seg" data-default="year" data-ex="1"><span>2027년</span></label></div></fieldset>
+<p class="help">입력한 값은 저장하거나 보내지 않아요.</p>
+</form>
+<div class="side"><section id="out" class="empty" aria-label="계산 결과"><p class="need">자바스크립트를 켜면 계산할 수 있어요.</p></section></div>
+</div>
+<p class="care">세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p>
+<!-- 광고 자리 1: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="1">광고 자리 1</div>
+<section class="text">
+<h2>계산 근거</h2>
+<h3>기본 세액</h3><p>자가용 승용차는 배기량(cc)에 cc당 세액을 곱해요. 1,000cc 이하는 80원, 1,600cc 이하는 140원, 그보다 크면 200원이고 전체 배기량에 한 가지 세액을 곱해요.</p>
+<h3>오래된 차 할인</h3><p>차령 3년째부터 해마다 5%씩 줄고 12년째부터는 50%예요. 하반기에 등록한 차는 상반기 세금을 계산할 때 차령을 한 해 적게 봐요.</p>
+<h3>지방교육세</h3><p>자동차세의 30%를 함께 내요.</p>
+<h3>연납</h3><p>미리 내면 아직 지나지 않은 기간의 세금에서 5%를 빼 줘요. 1월에 내면 2월부터 12월까지에 해당해서 1년 세금의 약 4.6%예요.</p>
+<h3>배기량별 1년 세금 (지방교육세 포함)</h3><div class="scroll"><table class="base plain"><thead><tr><th scope="col">배기량</th><th scope="col">새 차</th><th scope="col">차령 5년</th><th scope="col">차령 12년 이상</th></tr></thead><tbody><tr><th scope="row">998cc</th><td>103,780원</td><td>88,200원</td><td>51,880원</td></tr><tr><th scope="row">1,598cc</th><td>290,820원</td><td>247,200원</td><td>145,400원</td></tr><tr><th scope="row">1,998cc</th><td>519,480원</td><td>441,540원</td><td>259,740원</td></tr><tr><th scope="row">2,996cc</th><td>778,960원</td><td>662,100원</td><td>389,480원</td></tr></tbody></table></div>
+<h2>기준값과 출처</h2>
+<div class="scroll"><table class="base"><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">출처</th><th scope="col">확인한 날</th></tr></thead><tbody><tr><th scope="row">cc당 세액</th><td>1,000cc 이하 80원, 1,600cc 이하 140원, 초과 200원</td><td><a href="https://state.gwd.go.kr/portal/administration/non-taxReceipt/localTaxes/carproperty" rel="noopener" target="_blank">강원특별자치도</a> 지방세법 제127조 제1항 제1호</td><td class="date">2026-12-23</td></tr><tr><th scope="row">전기·수소차</th><td>1년 100,000원</td><td><a href="https://state.gwd.go.kr/portal/administration/non-taxReceipt/localTaxes/carproperty" rel="noopener" target="_blank">강원특별자치도</a> 지방세법 제127조 제1항 제3호</td><td class="date">2026-12-23</td></tr><tr><th scope="row">차령 할인</th><td>3년째부터 해마다 5%, 최대 50%</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">지방세법</a> 제127조 제1항 제2호</td><td class="date">2026-12-23</td></tr><tr><th scope="row">차령 세는 법</th><td>과세연도 − 등록 연도 + 1 (7월 이후 등록한 차의 1기분은 +1 없음)</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="noopener" target="_blank">지방세법 시행령</a> 제122조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">지방교육세</th><td>자동차세의 30%</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95" rel="noopener" target="_blank">지방세법</a> 제151조</td><td class="date">2026-12-23</td></tr><tr><th scope="row">연납 할인</th><td>남은 기간 세금의 5%</td><td><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9" rel="noopener" target="_blank">지방세법 시행령</a> 제125조 제3항·제6항</td><td class="date">2026-12-23</td></tr><tr><th scope="row">내는 때</th><td>6월 16~30일, 12월 16~31일. 연납은 1·3·6·9월 16일부터 말일</td><td><a href="https://110.go.kr/data/counselView.do?curPage=6&amp;num=A01_660057" rel="noopener" target="_blank">국민권익위원회 국민콜 110</a> 지방세법 제128조</td><td class="date">2026-12-23</td></tr></tbody></table></div>
+<h2>자주 묻는 질문</h2>
+<h3>연납하고 차를 팔면 어떻게 되나요?</h3><p>판 날 뒤의 세금은 날수로 계산해 돌려받아요. 폐차해도 같아요.</p>
+<h3>연납은 매년 신청해야 하나요?</h3><p>전년에 연납한 차는 보통 1월에 할인된 납부서가 와요. 차를 바꿨으면 새로 신청해야 해요. 자동이체로는 연납되지 않으니 직접 내야 해요.</p>
+<h3>고지서와 몇십 원 달라요.</h3><p>10원 미만을 버리는 순서와 날수 때문에 조금 다를 수 있어요. 정확한 금액은 위택스에서 확인하세요.</p>
+</section>
+<!-- 광고 자리 2: 승인 뒤 이 안에 광고 코드를 넣는다 -->
+<div class="ad" data-slot="2">광고 자리 2</div>
+
+<section class="text"><h2>이어서 계산하기</h2><ul class="rel"><li><a href="transit.html">대중교통 환급 계산기<small>버스·지하철 이용하면 환급 얼마</small></a></li><li><a href="yearend.html">연말정산 환급 계산기<small>연말정산 때 얼마 돌려받을까</small></a></li><li><a href="date.html">날짜·디데이·만 나이 계산기<small>며칠 남았을까, 만 몇 살일까</small></a></li></ul></section>
+<section class="app"><img src="icons/transitnote.png" alt="" width="60" height="60"><div><h2>교통비노트 앱</h2><p>차 대신 대중교통을 타는 날이 많다면, K-패스와 모두의카드 환급을 비교해 보세요.</p><a href="https://play.google.com/store/apps/details?id=com.jjdev.transit_note&amp;referrer=utm_source%3Dwebcalc%26utm_medium%3Dweb%26utm_campaign%3Dcar-tax" rel="noopener" target="_blank">Google Play에서 설치</a></div></section>
+</main>
+<footer><a href="guides.html">안내 글</a><a href="about.html">사이트 안내·개인정보</a><p>세무·법률·의료 판단을 대신하지 않는 참고용 예상이에요. 실제 금액은 회사, 은행, 국세청, 고용센터 같은 담당 기관에서 확인하세요.</p></footer>
+</div>
+<button type="button" id="bar" class="off" hidden><span class="bl"></span><span class="bv"></span></button>
+<script>(function (g) {
+'use strict';
+const WC = (g.WC = g.WC || {});
+const idiv = (a, b) => (a - (a % b)) / b + 0;
+const mulDiv = (factors, d) => {
+const p = factors.reduce((a, b) => a * b, 1);
+if (Math.abs(p) <= Number.MAX_SAFE_INTEGER) return idiv(p, d);
+return Number(factors.reduce((a, b) => a * BigInt(b), 1n) / BigInt(d));
+};
+const rateOf = (milli, amount) => mulDiv([amount, milli], 100000);
+const floorTo10 = (v) => Math.trunc((v + 1e-6) / 10) * 10;
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+const DAY = 86400000;
+const date = (y, m, d) => new Date(Date.UTC(y, m - 1, d));
+const parseDate = (s) => {
+const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+if (!m || +m[1] < 1900) return null; // Date.UTC는 0~99년을 1900년대로 바꾼다. 연도를 치는 중인 값도 거른다
+const d = date(+m[1], +m[2], +m[3]);
+return d.getUTCMonth() + 1 === +m[2] && d.getUTCDate() === +m[3] ? d : null;
+};
+const iso = (d) => d.toISOString().slice(0, 10);
+const lastDay = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+const addDays = (d, n) => new Date(d.getTime() + n * DAY);
+const daysBetween = (a, b) => Math.round((b - a) / DAY);
+const addMonths = (d, n, day) => {
+const total = d.getUTCFullYear() * 12 + d.getUTCMonth() + n;
+const y = Math.floor(total / 12);
+const m = total - y * 12 + 1;
+return date(y, m, Math.min(day || d.getUTCDate(), lastDay(y, m)));
+};
+const fullMonthsBetween = (a, b) => {
+let m = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + (b.getUTCMonth() - a.getUTCMonth());
+if (b.getUTCDate() < a.getUTCDate()) m -= 1;
+return m;
+};
+const fullYearsBetween = (a, b) => idiv(fullMonthsBetween(a, b), 12);
+const anniversary = (d, n) => addMonths(d, n * 12);
+const BRACKETS = [
+[14000000, 6000, 0],
+[50000000, 15000, 1260000],
+[88000000, 24000, 5760000],
+[150000000, 35000, 15440000],
+[300000000, 38000, 19940000],
+[500000000, 40000, 25940000],
+[1000000000, 42000, 35940000],
+[Infinity, 45000, 65940000],
+];
+const bracketOf = (base) => BRACKETS.find((b) => base <= b[0]);
+const incomeTax = (base) => {
+if (base <= 0) return 0;
+const b = bracketOf(base);
+return Math.max(0, rateOf(b[1], base) - b[2]);
+};
+WC.core = {
+idiv, mulDiv, rateOf, floorTo10, clamp,
+date, parseDate, iso, lastDay, addDays, daysBetween, addMonths,
+fullMonthsBetween, fullYearsBetween, anniversary,
+BRACKETS, bracketOf, incomeTax,
+};
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const C = WC.core;
+const R = {
+perCc: [[1000, 80], [1600, 140], [Infinity, 200]],
+electric: 100000, eduPercent: 30, ageStep: 5, ageFrom: 3, ageMax: 12, prepayPercent: 5, onceMax: 100000,
+};
+const floor10 = (v) => C.floorTo10(v);
+const calc = ({ year, kind, cc = 0, reg }) => {
+const per = kind === 'electric' ? 0 : R.perCc.find((x) => cc <= x[0])[1];
+const base = kind === 'electric' ? R.electric : cc * per;
+const ry = reg.getUTCFullYear(), late = reg.getUTCMonth() >= 6;
+const ages = [year - ry + (late ? 0 : 1), year - ry + 1];
+const cuts = ages.map((n) => (kind === 'electric' || n < R.ageFrom ? 0 : (Math.min(n, R.ageMax) - 2) * R.ageStep));
+let half = cuts.map((c) => (base / 2) * (100 - c) / 100);
+const total = C.daysBetween(C.date(year, 1, 1), C.date(year + 1, 1, 1));
+let partDays = null;
+if (ry === year) {
+const end = late ? C.date(year, 12, 31) : C.date(year, 6, 30);
+partDays = C.daysBetween(reg, end) + 1;
+half = late ? [0, (base * partDays) / total] : [(base * partDays) / total, base / 2];
+}
+const bill = (v) => { const tax = floor10(v); const edu = kind === 'electric' || tax ? floor10((tax * R.eduPercent) / 100) : 0; return { tax, edu, sum: tax + edu }; };
+const parts = half.map(bill);
+const aged = cuts[0] > 0 || cuts[1] > 0;
+const h1Days = C.daysBetween(C.date(year, 1, 1), C.date(year, 7, 1));
+const rest = (from) => { // from월 1일부터 12월 31일까지의 세액
+const days = C.daysBetween(C.date(year, from, 1), C.date(year + 1, 1, 1));
+if (!aged) return (base * days) / total;
+const h2Days = total - h1Days;
+return days > h2Days ? (half[0] * (days - h2Days)) / h1Days + half[1] : (half[1] * days) / h2Days;
+};
+const k = R.prepayPercent / 100;
+const yearSum = parts[0].sum + parts[1].sum;
+const prepay = ry === year ? [] : [
+['1월', bill(half[0] + half[1] - rest(2) * k).sum],
+['3월', bill(half[0] + half[1] - rest(4) * k).sum],
+['6월', parts[0].sum + bill(half[1] - half[1] * k).sum],
+['9월', parts[0].sum + bill(half[1] - rest(10) * k).sum],
+].map(([when, pay]) => ({ when, pay, save: yearSum - pay }));
+return { base, per, ages, cuts, parts, partDays, total, yearSum, tax: parts[0].tax + parts[1].tax, edu: parts[0].edu + parts[1].edu, prepay, once: half[0] + half[1] <= R.onceMax };
+};
+WC.cartax = { R, calc };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const comma = (v) => String(Math.abs(Math.round(v))).replace(/\B(?=(\d{3})+$)/g, ',');
+const won = (v) => (v < 0 ? '−' : '') + comma(v) + '원';
+const korean = (v) => {
+if (!v) return '';
+const eok = Math.floor(v / 1e8), man = Math.floor((v % 1e8) / 1e4), rest = v % 1e4;
+const parts = [];
+if (eok) parts.push(comma(eok) + '억');
+if (man) parts.push(comma(man) + '만');
+return parts.length ? parts.join(' ') + (rest ? ' ' + comma(rest) + '원' : ' 원') : comma(rest) + '원';
+};
+const ymd = (d) => `${d.getUTCFullYear()}년 ${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일`;
+const trim = (n, digits) => String(+n.toFixed(digits));
+const milli = (m) => trim(m / 1000, 3) + '%';
+const bp = (b) => trim(b / 100, 2) + '%';
+const parseRate = (s, digits) => {
+const m = /^(\d{0,3})(?:\.(\d*))?$/.exec(String(s == null ? '' : s).trim());
+if (!m || (!m[1] && !m[2])) return null;
+return +(m[1] || 0) * 10 ** digits + +((m[2] || '') + '000').slice(0, digits);
+};
+const months = (n) => {
+const y = Math.floor(n / 12), m = n % 12;
+return [y ? y + '년' : '', m ? m + '개월' : ''].filter(Boolean).join(' ') || '0개월';
+};
+WC.fmt = { comma, won, korean, ymd, trim, milli, bp, parseRate, months };
+})(globalThis);
+(function (g) {
+'use strict';
+const WC = g.WC;
+const { won, comma, ymd } = WC.fmt;
+WC.view = (v) => {
+const electric = v.kind === 'electric';
+if (!v.reg || (!electric && !v.cc)) return { need: electric ? '최초 등록일을 넣으면 자동차세를 계산해요.' : '배기량과 최초 등록일을 넣으면 자동차세를 계산해요.' };
+const year = +v.year;
+if (v.reg.getUTCFullYear() > year) return { need: `최초 등록일이 ${year}년보다 늦어요. 날짜나 연도를 확인해 주세요.` };
+if (!electric && (v.cc < 300 || v.cc > 9999)) return { need: '배기량은 300~9,999cc로 넣어 주세요. 자동차등록증에 적혀 있어요.' };
+const r = WC.cartax.calc({ year, kind: v.kind, cc: v.cc, reg: v.reg });
+const [a, b] = r.parts, jan = r.prepay[0];
+const isNew = r.partDays !== null;
+const cut = r.cuts[0] === r.cuts[1] ? `${r.cuts[0]}%` : `1기 ${r.cuts[0]}%, 2기 ${r.cuts[1]}%`;
+const notes = [];
+if (jan) notes.push(['good', `1월에 한꺼번에 내면(연납) ${won(jan.pay)}이라 ${won(jan.save)}을 아껴요. 1월 16일부터 31일까지 위택스에서 신청해요(서울은 이택스도 돼요).${year === 2027 ? ' 2027년은 31일이 일요일이라 2월 1일까지 낼 수 있어요.' : ''}`]);
+if (isNew) notes.push(['info', `${year}년에 새로 등록한 차라 ${ymd(v.reg)}부터 날수만큼 계산했어요.`]);
+if (r.once && !isNew) notes.push(['info', '1년 세금이 10만 원 이하인 차는 6월에 한꺼번에 고지될 수 있어요. 그러면 12월분에서 5%를 빼 줘요. 연납은 1월과 3월에만 신청할 수 있어요.']);
+if (electric) notes.push(['info', '전기차와 수소차는 배기량이 없어 1년에 10만 원이고, 오래 타도 줄어들지 않아요. 하이브리드는 배기량으로 계산하니 앞의 항목을 고르세요.']);
+notes.push(['info', '자가용 승용차의 표준세율이에요. 지방자치단체가 조례로 세율을 다르게 정할 수 있고, 장애인·다자녀 감면은 넣지 않았어요. 중고로 산 해에는 가진 날수만큼 나눠 내요.']);
+return {
+label: `${year}년 자동차세 (예상)`,
+value: won(r.yearSum),
+sub: `${electric ? '전기·수소차' : `${comma(v.cc)}cc`} · ${isNew ? '올해 새 차' : `차령 ${r.ages[1]}년`} · 지방교육세 포함`,
+cards: [['6월에 내는 돈', won(a.sum)], ['12월에 내는 돈', won(b.sum)], ['1월에 한꺼번에 내면', jan ? won(jan.pay) : '내년부터']],
+steps: [
+['기본 세액', won(r.base), electric ? '그 밖의 승용차 정액' : `${comma(v.cc)}cc × ${r.per}원`],
+...(electric ? [] : [['오래된 차 할인', cut, r.cuts[1] ? `차령 ${r.ages[1]}년: 3년째부터 해마다 5%씩, 최대 50%` : '차령 3년째부터 생겨요']]),
+['1기분 자동차세 (6월)', won(a.tax), isNew && a.tax ? `${r.partDays}일분` : isNew ? '등록 전이라 없어요' : '1~6월'],
+['2기분 자동차세 (12월)', won(b.tax), isNew && !a.tax ? `${r.partDays}일분` : '7~12월'],
+['지방교육세', won(r.edu), '자동차세의 30%'],
+['1년 합계', won(r.yearSum), '', 1],
+],
+tables: r.prepay.length ? [{ title: '언제 연납하면 얼마나 아낄까', head: ['신청하는 달', '1년에 내는 돈', '아끼는 돈'], rows: r.prepay.slice(0, r.once ? 2 : 4).map((x) => [x.when, won(x.pay), won(x.save)]), mark: 0 }] : [],
+notes,
+};
+};
+})(globalThis);
+(function () {
+'use strict';
+const WC = globalThis.WC;
+const form = document.getElementById('calc');
+const out = document.getElementById('out');
+const bar = document.getElementById('bar');
+if (!form || !WC || !WC.view) return;
+const { comma, korean } = WC.fmt;
+const MAX = 1e10; // 100억 원
+const el = (tag, cls, text) => {
+const e = document.createElement(tag);
+if (cls) e.className = cls;
+if (text != null) e.textContent = text;
+return e;
+};
+const digits = (s) => s.replace(/[^\d]/g, '');
+const readOne = (i) => {
+const t = i.dataset.t, raw = i.value.trim();
+if (i.type === 'checkbox') return i.checked;
+if (t === 'money') return raw === '' ? ('null' in i.dataset ? null : 0) : Math.min(MAX, +digits(raw));
+if (t === 'int') return raw === '' ? null : +digits(raw);
+if (t === 'num') return raw === '' ? null : Math.max(0, parseFloat(raw) || 0);
+if (t === 'date') return WC.core.parseDate(raw);
+return raw;
+};
+const values = () => {
+const v = {};
+for (const i of form.querySelectorAll('[data-k]')) {
+if (i.closest('[data-list]')) continue;
+if (i.type === 'radio') { if (i.checked) v[i.dataset.k] = i.value; } else v[i.dataset.k] = readOne(i);
+}
+for (const l of form.querySelectorAll('[data-list]')) {
+v[l.dataset.list] = [...l.querySelectorAll('.row')].map((r) => Object.fromEntries([...r.querySelectorAll('[data-k]')].map((i) => [i.dataset.k, readOne(i)])));
+}
+return v;
+};
+const toggle = (v) => {
+for (const e of form.querySelectorAll('[data-show]')) {
+e.hidden = !e.dataset.show.split('&').every((c) => {
+const [k, want] = c.split('=');
+return want.split('|').includes(String(v[k]));
+});
+}
+};
+const formatMoney = (i) => {
+const before = i.value.slice(0, i.selectionStart ?? i.value.length).replace(/[^\d]/g, '').length;
+let d = digits(i.value).replace(/^0+(?=\d)/, '');
+if (+d > MAX) d = String(MAX);
+i.value = d === '' ? '' : comma(+d);
+let pos = 0, seen = 0;
+while (pos < i.value.length && seen < before) if (i.value[pos++] !== ',') seen++;
+if (document.activeElement === i) i.setSelectionRange(pos, pos);
+const read = i.closest('.f')?.querySelector('.read');
+if (read) read.textContent = +d >= 10000 ? korean(+d) : '';
+};
+const table = (t) => {
+const wrap = el(t.fold ? 'details' : 'div', 'tbl');
+wrap.append(el(t.fold ? 'summary' : 'h3', '', t.title));
+const tb = el('table'), hr = el('tr');
+t.head.forEach((h) => { const th = el('th', '', h); th.scope = 'col'; hr.append(th); });
+const head = el('thead'); head.append(hr);
+const body = el('tbody');
+t.rows.forEach((r, n) => {
+const tr = el('tr', t.mark === n ? 'on' : '');
+r.forEach((c, i) => { const td = el(i ? 'td' : 'th', '', c); if (!i) td.scope = 'row'; tr.append(td); });
+body.append(tr);
+});
+tb.append(head, body);
+wrap.append(tb);
+return wrap;
+};
+const draw = (r) => {
+const open = new Set([...out.querySelectorAll('details[open] > summary')].map((s) => s.textContent));
+out.textContent = '';
+out.classList.toggle('empty', !!r.need);
+bar.hidden = !!r.need;
+if (r.need) { out.append(el('p', 'need', r.need)); return; }
+out.append(el('p', 'label', r.label), el('p', 'value ' + (r.tone || ''), r.value));
+if (r.sub) out.append(el('p', 'sub', r.sub));
+const dl = el('dl', 'cards');
+for (const [l, x] of r.cards) { const d = el('div'); d.append(el('dt', '', l), el('dd', '', x)); dl.append(d); }
+out.append(dl);
+for (const [t, s] of r.notes) out.append(el('p', 'note ' + t, s));
+out.append(el('h3', '', '이렇게 계산했어요'));
+const ol = el('ol', 'steps');
+for (const [l, x, why, strong] of r.steps) {
+const li = el('li', strong ? 'strong' : '');
+const left = el('span', 'l', l);
+if (why) left.append(el('small', '', why));
+li.append(left, el('span', 'v', x === '−0원' ? '0원' : x));
+ol.append(li);
+}
+out.append(ol);
+for (const t of r.tables || []) {
+const e = table(t);
+if (open.has(t.title)) e.open = true;
+out.append(e);
+}
+bar.querySelector('.bl').textContent = r.label;
+const bv = bar.querySelector('.bv');
+bv.textContent = r.value;
+bv.className = 'bv ' + (r.tone || '');
+};
+const update = () => {
+const v = values();
+toggle(v);
+let r;
+try { r = WC.view(v); } catch (e) { console.error(e); r = { need: '계산하지 못했어요. 넣은 값을 확인해 주세요.' }; }
+draw(r);
+};
+const addRow = (list) => {
+const rows = list.querySelector('.rows');
+if (rows.children.length >= +list.dataset.max) return null;
+rows.append(list.querySelector('template').content.cloneNode(true));
+const row = rows.lastElementChild;
+const n = rows.children.length;
+row.querySelectorAll('[data-k]').forEach((i) => i.setAttribute('aria-label', `${n}번째 ${i.getAttribute('aria-label')}`));
+list.querySelector('.add').hidden = n >= +list.dataset.max;
+return row;
+};
+const setDefaults = () => {
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+for (const i of form.querySelectorAll('[data-default]')) {
+if (i.dataset.default === 'today') i.value = today;
+if (i.dataset.default === 'year' && +i.value === Math.min(2027, Math.max(2026, now.getFullYear()))) i.checked = true;
+}
+};
+const refreshMoney = () => form.querySelectorAll('[data-t=money]').forEach(formatMoney);
+const clear = () => {
+form.reset();
+form.querySelectorAll('.rows').forEach((r) => { r.textContent = ''; });
+form.querySelectorAll('.add').forEach((b) => { b.hidden = false; });
+setDefaults();
+refreshMoney();
+};
+const example = () => {
+const mode = form.querySelector('[data-k=mode]:checked')?.value;
+clear();
+if (mode) { const m = form.querySelector(`[data-k=mode][value="${mode}"]`); if (m) m.checked = true; }
+for (const i of form.querySelectorAll('[data-ex]')) {
+if (i.closest('template')) continue;
+if (i.type === 'checkbox') i.checked = true;
+else if (i.type === 'radio') i.checked = true;
+else i.value = i.dataset.ex;
+}
+for (const l of form.querySelectorAll('[data-list][data-exrows]')) {
+for (const data of JSON.parse(l.dataset.exrows)) {
+const row = addRow(l);
+for (const [k, x] of Object.entries(data)) row.querySelector(`[data-k=${k}]`).value = x;
+}
+}
+refreshMoney();
+update();
+};
+form.addEventListener('input', (e) => {
+if (e.target.dataset.t === 'money') formatMoney(e.target);
+if (e.target.dataset.t === 'int') e.target.value = digits(e.target.value);
+update();
+});
+form.addEventListener('change', update);
+form.addEventListener('submit', (e) => { e.preventDefault(); out.scrollIntoView({ behavior: 'smooth' }); });
+form.addEventListener('click', (e) => {
+const b = e.target.closest('button');
+if (!b) return;
+if (b.dataset.set) {
+const i = b.closest('.f').querySelector('[data-k]');
+i.value = b.dataset.set;
+if (i.dataset.t === 'money') formatMoney(i);
+} else if (b.classList.contains('add')) addRow(b.closest('[data-list]'))?.querySelector('[data-k]').focus();
+else if (b.classList.contains('del')) {
+const list = b.closest('[data-list]');
+b.closest('.row').remove();
+list.querySelector('.add').hidden = false;
+list.querySelector('.add').focus();
+} else if (b.id === 'ex') return example();
+else if (b.id === 'clear') clear();
+else return;
+update();
+});
+new IntersectionObserver(([x]) => bar.classList.toggle('off', x.isIntersecting || x.boundingClientRect.top < 0), { rootMargin: '0px 0px -90px 0px' }).observe(out);
+bar.addEventListener('click', () => out.scrollIntoView({ behavior: 'smooth' }));
+const q = new URLSearchParams(location.search);
+if (q.has('ads')) document.documentElement.classList.add('show-ads');
+setDefaults();
+const m = q.get('mode') && [...form.querySelectorAll('[data-k=mode]')].find((i) => i.value === q.get('mode'));
+if (m) m.checked = true;
+if (q.has('ex')) example(); else { refreshMoney(); update(); }
+})();</script>
+</body>
+</html>
